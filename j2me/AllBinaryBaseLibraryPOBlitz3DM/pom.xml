@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMBlitz3D</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMBlitz3D</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryBlitz3DM</module>
+        <module>../TempBaseJavaLibraryBlitz3DM</module>
+        
+        <module>../../allbinary_src/LogBlitz3DM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcBlitz3DM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryBlitz3DM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryBlitz3DM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryBlitz3DM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryBlitz3DM</module>
+
+        <module>../ExceptionHTMLJavaLibraryBlitz3DM</module>
+        <module>../J2MEExceptionLibraryBlitz3DM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryBlitz3DM</module>
+        <module>../J2MEUtilJavaLibraryBlitz3DM</module>
+        <module>../J2MEColorJavaLibraryBlitz3DM</module>
+        <module>../EventJ2MELibraryBlitz3DM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryBlitz3DM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryBlitz3DM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryBlitz3DM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryBlitz3DM</module>-->
+        <module>../logging/LoggingNoneBlitz3DM</module>
+        <module>../logging/LoggingJ2MEAllBlitz3DM</module>
+        <module>../logging/LoggingJ2MEExceptionBlitz3DM</module>
+        <!--<module>../logging/LoggingAndroidAllBlitz3DM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionBlitz3DM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryBlitz3DM</module>
+        
+        <module>../lib/BaseMathLibraryBlitz3DM</module>
+        <module>../lib/BasicMathLibraryBlitz3DM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryBlitz3DM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryBlitz3DM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryBlitz3DM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryBlitz3DM</module>
+        <module>../time/TimeJavaLibraryBlitz3DM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryBlitz3DM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryBlitz3DM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryBlitz3DM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryBlitz3DM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryBlitz3DM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOBlitz3DM</module>
+
+        <module>../lib/TrigBaseLibraryBlitz3DM</module>
+
+    </modules>
+
+</project>
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPBlitz3D</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPBlitz3D</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryBlitz3DP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryBlitz3DM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryBlitz3DM</module>        
+
+        <module>../data/DataTableInterfacesBlitz3DM</module>
+        
+        <module>../QueueJavaLibraryBlitz3DM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryBlitz3DM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryBlitz3DM</module>
+
+        <module>../JavaUtilLibraryBlitz3DM</module>
+        <module>../NullInitInfoJavaLibraryBlitz3DM</module>        
+        <module>../InitInfoJavaLibraryBlitz3DM</module>
+        <module>../PreLoaderHttpJavaLibraryBlitz3DM</module>
+        
+        <module>../TagsBaseJavaLibraryBlitz3DM</module>
+        <module>../CustomLoaderJavaLibraryBlitz3DM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryBlitz3DM</module>
+        <module>../logic/data/file/FileJavaLibraryBlitz3DM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryBlitz3DM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryBlitz3DM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryBlitz3DM</module>
+
+        <module>../VisualStyleJavaLibraryBlitz3DM</module>
+
+        <module>../ConfigurationJavaLibraryBlitz3DM</module>
+
+        <module>../VisualTransformBaseJavaLibraryBlitz3DM</module>
+
+        <module>../CategoryBaseJavaLibraryBlitz3DM</module>
+        <module>../CategoryJavaLibraryBlitz3DM</module>
+
+        <module>../UserJavaLibraryBlitz3DM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryBlitz3DM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryBlitz3DM</module>
+        <module>../PaymentGatewayJavaLibraryBlitz3DM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryBlitz3DM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryBlitz3DM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryBlitz3DM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryBlitz3DM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryBlitz3DM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryBlitz3DM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryBlitz3DM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryBlitz3DM</module>
+        <module>../data/EntityVisualTransformJavaLibraryBlitz3DM</module>
+        <module>../data/EntityUserJavaLibraryBlitz3DM</module>
+        <module>../data/EntityWorkflowJavaLibraryBlitz3DM</module>
+
+        <module>../SMTPConfigurationJavaLibraryBlitz3DM</module>
+        <module>../SMTPBaseJavaLibraryBlitz3DM</module>
+
+        <module>../VisualTransformJavaLibraryBlitz3DM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryBlitz3DM</module>
+        <module>../GatewayJavaLibraryBlitz3DM</module>
+        
+        <module>../WorkflowBaseJavaLibraryBlitz3DM</module>
+        <module>../WorkflowJavaLibraryBlitz3DM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryBlitz3DM</module>
+        <module>../BlisketPreVOJavaLibraryBlitz3DM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryBlitz3DM</module>
+
+        <module>../UserCommerceJavaLibraryBlitz3DM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryBlitz3DM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryBlitz3DM</module>
+        <module>../BlisketBaseJavaLibraryBlitz3DM</module>
+
+        <module>../logging/LoggingGAEAllBlitz3DM</module>
+        <module>../BlisketJavaLibraryBlitz3DM</module>
+        
+    </modules>
+
+</project>
+

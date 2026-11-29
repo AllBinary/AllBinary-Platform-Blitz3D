@@ -1,0 +1,87 @@
+; jpackage org.allbinary.logic.communication.log
+; jclass LogUtil extends Object
+Global LogUtil__sinit% = 0
+Global LogUtil__sv_instance% = 0
+Function LogUtil__sget_instance%()
+    LogUtil__clinit()
+    Return LogUtil__sv_instance
+    Return 0
+End Function
+Function LogUtil__sset_instance%(v%)
+    LogUtil__clinit()
+    LogUtil__sv_instance = v
+    Return v
+    Return 0
+End Function
+Function LogUtil__clinit%()
+    If (LogUtil__sinit <> 0) Then
+        Return 0
+    EndIf
+    LogUtil__sinit = 1
+    Object__clinit()
+    LogUtil__sv_instance = LogUtil__new_0()
+    Return 0
+    Return 0
+End Function
+Function LogUtil__initFields%(this%)
+    Return 0
+    Return 0
+End Function
+Function LogUtil__s_getInstance_0%()
+    LogUtil__clinit()
+    Return LogUtil__sget_instance()
+    Return 0
+    Return 0
+End Function
+Function LogUtil__init_0%(this%)
+    Object__init_0(this)
+    If (jexc <> 0) Then
+        Return 0
+    EndIf
+    LogUtil__initFields(this)
+    Return 0
+    Return 0
+End Function
+Function LogUtil__new_0%()
+    Local this%
+    LogUtil__clinit()
+    this = jnew(jcid_LogUtil, jsize_LogUtil)
+    LogUtil__init_0(this)
+    If (jexc <> 0) Then
+        Return 0
+    EndIf
+    Return this
+    Return 0
+End Function
+Function LogUtil__m_putP_1__pO%(this%, p_log%)
+    Local l_log%
+    l_log = p_log
+    Return 0
+    Return 0
+End Function
+Function LogUtil__m_putF_3__pSOS%(this%, p_specialMessage%, p_anyType%, p_functionName%)
+    Local l_specialMessage%, l_anyType%, l_functionName%
+    l_specialMessage = p_specialMessage
+    l_anyType = p_anyType
+    l_functionName = p_functionName
+    Return 0
+    Return 0
+End Function
+Function LogUtil__m_putFS_3__pSSS%(this%, p_specialMessage%, p_className%, p_functionName%)
+    Local l_specialMessage%, l_className%, l_functionName%
+    l_specialMessage = p_specialMessage
+    l_className = p_className
+    l_functionName = p_functionName
+    Return 0
+    Return 0
+End Function
+Function LogUtil__m_put_4__pSOSO%(this%, p_specialMessage%, p_anyType%, p_functionName%, p_exception%)
+    Local l_specialMessage%, l_anyType%, l_functionName%, l_exception%
+    l_specialMessage = p_specialMessage
+    l_anyType = p_anyType
+    l_functionName = p_functionName
+    l_exception = p_exception
+    Return 0
+    Return 0
+End Function
+

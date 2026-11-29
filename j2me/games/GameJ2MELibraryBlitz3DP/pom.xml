@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMBlitz3D</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMBlitz3D</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryBlitz3DM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryBlitz3DM</module>
+        <!--
+        <module>../../../../working_thirdpartyblitz3d/security/BouncyCastleDESJavaLibraryBlitz3DM</module>
+        <module>../../../../working_thirdpartyblitz3d/communication/XmlRpc/XmlRpcJavaLibraryBlitz3DM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryBlitz3DM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryBlitz3DM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryBlitz3DM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryBlitz3DM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryBlitz3DM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryBlitz3DM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryBlitz3DM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryBlitz3DM</module>
+
+        <module>../../DebugJavaLibraryBlitz3DM</module>             
+        <module>../../ResourceLibraryBlitz3DM</module>
+        <module>../../ResourceJ2MEJavaLibraryBlitz3DM</module>
+        <!--<module>../../AndroidResourceLibraryBlitz3DM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryBlitz3DM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryBlitz3DM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryBlitz3DM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryBlitz3DM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryBlitz3DM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryBlitz3DM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryBlitz3DM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryBlitz3DM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryBlitz3DM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryBlitz3DM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryBlitz3DM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryBlitz3DM</module>
+
+        <module>../../games/GameInputLibraryBlitz3DM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryBlitz3DM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryBlitz3DM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryBlitz3DM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryBlitz3DM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryBlitz3DM</module>   
+        <module>../../games/GameConfigurationJavaLibraryBlitz3DM</module>
+
+        <module>../../games/GameIntermissionLibraryBlitz3DM</module>
+
+        <module>../../GroupLibraryBlitz3DM</module>
+
+        <module>../../input/NoSensorJavaLibraryBlitz3DM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryBlitz3DM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryBlitz3DM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryBlitz3DM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryBlitz3DM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryBlitz3DM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryBlitz3DM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryBlitz3DM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryBlitz3DM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryBlitz3DM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryBlitz3DM</module>
+        <module>../../input/MotionGestureJavaLibraryBlitz3DM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryBlitz3DM</module>
+
+        <module>../../games/GameInputPersistanceLibraryBlitz3DM</module>
+        <module>../../games/GameInputNoPersistanceLibraryBlitz3DM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryBlitz3DM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryBlitz3DM</module>
+        <module>../../input/NoGyroSensorJavaLibraryBlitz3DM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryBlitz3DM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryBlitz3DM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryBlitz3DM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryBlitz3DM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryBlitz3DM</module>
+        <module>../../media/sound/SoundJ2MELibraryBlitz3DM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryBlitz3DM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryBlitz3DM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryBlitz3DM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryBlitz3DM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryBlitz3DM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryBlitz3DM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryBlitz3DM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryBlitz3DM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryBlitz3DM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryBlitz3DM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryBlitz3DM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryBlitz3DM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryBlitz3DM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryBlitz3DM</module>
+        <module>../../games/GameResourceJavaLibraryBlitz3DM</module>
+        <module>../../games/GameSoundsJavaLibraryBlitz3DM</module>
+
+        <module>../../input/TouchInputLibraryBlitz3DP</module>
+
+        <module>../../media/MediaDataBlitz3DM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryBlitz3DM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryBlitz3DM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryBlitz3DM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryBlitz3DM</module>
+
+        <module>../../FullScreenNoneJavaLibraryBlitz3DM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryBlitz3DM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryBlitz3DM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryBlitz3DM</module>
+
+        <module>../../lib/TrigJ2MELibraryBlitz3DM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryBlitz3DM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryBlitz3DM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryBlitz3DM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryBlitz3DM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryBlitz3DM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryBlitz3DM</module>
+
+        <module>../GameNotificationJavaLibraryBlitz3DM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryBlitz3DM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryBlitz3DM</module>
+        <module>../SWTJavaLibraryBlitz3DM</module>
+        <module>../GameJ2MELibraryBlitz3DM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOBlitz3DM</module>
+        -->
+    
+    </modules>
+
+</project>
+

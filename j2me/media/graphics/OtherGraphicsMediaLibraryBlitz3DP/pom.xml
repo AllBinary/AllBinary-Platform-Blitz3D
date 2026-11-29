@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPBlitz3D</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPBlitz3D</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryBlitz3DM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryBlitz3DM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryBlitz3DM</module>
+
+        <module>../../graphics/VectorJavaLibraryBlitz3DM</module>
+
+        <module>../../graphics/BoundsJavaLibraryBlitz3DM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryBlitz3DM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryBlitz3DM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryBlitz3DM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryBlitz3DM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workblitz3d/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryBlitz3DM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workblitz3d/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryBlitz3DM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryBlitz3DM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryBlitz3DM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryBlitz3DM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryBlitz3DM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryBlitz3DM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workblitz3d/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryBlitz3DM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryBlitz3DM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryBlitz3DM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryBlitz3DM</module>
+
+    </modules>
+
+</project>
+

@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMBlitz3D</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMBlitz3D</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryBlitz3DM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryBlitz3DM</module>
+
+        <module>../../../physics/MovementJavaLibraryBlitz3DM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryBlitz3DM</module>
+        <module>../../games/PickupGameJavaLibraryBlitz3DM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryBlitz3DM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryBlitz3DM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryBlitz3DM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryBlitz3DM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryBlitz3DM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryBlitz3DM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryBlitz3DM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryBlitz3DM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryBlitz3DM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryBlitz3DM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryBlitz3DM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryBlitz3DM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryBlitz3DM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryBlitz3DM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryBlitz3DM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryBlitz3DM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryBlitz3DM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryBlitz3DM</module>
+        <module>../../games/CollisionLibraryBlitz3DM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryBlitz3DM</module>
+
+        <module>../../games/PickupLayerJavaLibraryBlitz3DM</module>
+
+        <module>../../games/DamageGameJavaLibraryBlitz3DM</module>
+        <module>../../games/DropJavaLibraryBlitz3DM</module>
+        <module>../../games/WeaponLayerJavaLibraryBlitz3DM</module>
+
+        <module>../../games/CombatGameJavaLibraryBlitz3DM</module>
+        <module>../../games/LifeJavaLibraryBlitz3DM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryBlitz3DM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryBlitz3DM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryBlitz3DM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryBlitz3DM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryBlitz3DM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryBlitz3DM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryBlitz3DM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryBlitz3DM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackBlitz3DP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workblitz3d/j2me/games/strategy/rts/RTSGameJavaLibraryBlitz3DP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryBlitz3DP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryBlitz3DM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryBlitz3DM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryBlitz3DM</module>
+
+        <module>../../input/TrackingEventJavaLibraryBlitz3DM</module>
+        <module>../../../game/behavior/BehaviorLibraryBlitz3DP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryBlitz3DP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryBlitz3DM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryBlitz3DM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryBlitz3DM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryBlitz3DM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+
