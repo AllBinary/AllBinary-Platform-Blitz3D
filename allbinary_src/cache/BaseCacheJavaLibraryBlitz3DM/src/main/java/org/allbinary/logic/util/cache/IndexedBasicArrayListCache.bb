@@ -64,7 +64,7 @@ Function IndexedBasicArrayListCache__new_0%()
     Return 0
 End Function
 Function IndexedBasicArrayListCache__m_init_1__pI%(this%, p_size%)
-    Local l_size%, l_index%, jfirst_N66691%
+    Local l_size%, l_index%, jfirst_N67157%
     l_size = p_size
     If (IndexedBasicArrayListCache__uget_size(this) < l_size) Then
         jm_ensureCapacity_1__hI(IndexedBasicArrayListCache__uget_list(this), l_size)
@@ -72,12 +72,12 @@ Function IndexedBasicArrayListCache__m_init_1__pI%(this%, p_size%)
             Return 0
         EndIf
         l_index = (l_size - 1)
-        jfirst_N66691 = 1
+        jfirst_N67157 = 1
         Repeat
-            If (Not jfirst_N66691) Then
+            If (Not jfirst_N67157) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N66691 = 0
+            jfirst_N67157 = 0
             If (Not (l_index >= IndexedBasicArrayListCache__uget_size(this))) Then
                 Exit
             EndIf

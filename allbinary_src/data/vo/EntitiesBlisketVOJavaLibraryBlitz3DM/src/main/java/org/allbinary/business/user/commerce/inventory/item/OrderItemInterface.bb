@@ -1,0 +1,24 @@
+; jpackage org.allbinary.business.user.commerce.inventory.item
+; jinterface OrderItemInterface extends ItemInterface
+; jabstract OrderItemInterface setGroup_1
+; jabstract OrderItemInterface setTax_1
+; jabstract OrderItemInterface setShippingType_1
+; jabstract OrderItemInterface setShippingCost_1
+; jabstract OrderItemInterface setShippingAddress_1
+; jabstract OrderItemInterface setSpecial_1
+; jabstract OrderItemInterface getGroup_0
+; jabstract OrderItemInterface getTax_0
+; jabstract OrderItemInterface getShippingType_0
+; jabstract OrderItemInterface getShippingCost_0
+; jabstract OrderItemInterface getShippingAddress_0
+; jabstract OrderItemInterface getSpecial_0
+Global OrderItemInterface__sinit% = 0
+Function OrderItemInterface__clinit%()
+    If (OrderItemInterface__sinit <> 0) Then
+        Return 0
+    EndIf
+    OrderItemInterface__sinit = 1
+    Return 0
+    Return 0
+End Function
+

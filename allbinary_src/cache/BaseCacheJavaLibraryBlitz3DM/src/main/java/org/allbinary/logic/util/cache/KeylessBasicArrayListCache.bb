@@ -79,19 +79,19 @@ Function KeylessBasicArrayListCache__m_get_0%(this%)
     Return 0
 End Function
 Function KeylessBasicArrayListCache__m_clear_0%(this%)
-    Local l_basicArrayList%, l_index%, jfirst_N67358%
+    Local l_basicArrayList%, l_index%, jfirst_N68422%
     IndexedBasicArrayListCache__m_clear_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_basicArrayList = 0
     l_index = (jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1)
-    jfirst_N67358 = 1
+    jfirst_N68422 = 1
     Repeat
-        If (Not jfirst_N67358) Then
+        If (Not jfirst_N68422) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N67358 = 0
+        jfirst_N68422 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -111,7 +111,7 @@ Function KeylessBasicArrayListCache__m_clear_0%(this%)
     Return 0
 End Function
 Function KeylessBasicArrayListCache__m_log_0%(this%)
-    Local l_stringBuffer%, l_S_LABEL%, l_basicArrayList%, l_index%, jfirst_N67752%
+    Local l_stringBuffer%, l_S_LABEL%, l_basicArrayList%, l_index%, jfirst_N68816%
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
         Return 0
@@ -127,12 +127,12 @@ Function KeylessBasicArrayListCache__m_log_0%(this%)
     l_S_LABEL = jr_str(jls_4c456cc99bc5edac)
     l_basicArrayList = 0
     l_index = (jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1)
-    jfirst_N67752 = 1
+    jfirst_N68816 = 1
     Repeat
-        If (Not jfirst_N67752) Then
+        If (Not jfirst_N68816) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N67752 = 0
+        jfirst_N68816 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

@@ -58,7 +58,7 @@ Function BasicUserRoles__s_getInstance_0%()
     Return 0
 End Function
 Function BasicUserRoles__m_getRole_1__pS%(this%, p_role%)
-    Local l_role%, l_roleVector%, l_size%, l_index%, jfirst_N66306%, l_userRole%
+    Local l_role%, l_roleVector%, l_size%, l_index%, jfirst_N66691%, l_userRole%
     l_role = p_role
     l_roleVector = jm_getAll_0(this)
     If (jexc <> 0) Then
@@ -69,12 +69,12 @@ Function BasicUserRoles__m_getRole_1__pS%(this%, p_role%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N66306 = 1
+    jfirst_N66691 = 1
     Repeat
-        If (Not jfirst_N66306) Then
+        If (Not jfirst_N66691) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N66306 = 0
+        jfirst_N66691 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

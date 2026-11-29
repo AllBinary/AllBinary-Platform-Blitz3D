@@ -75,7 +75,7 @@ Function StringMaker__m_appendchar_1__pC%(this%, p_c%)
     Return 0
 End Function
 Function StringMaker__m_appendCharArray_3__pAII%(this%, p_charArray%, p_start%, p_end%)
-    Local l_charArray%, l_start%, l_end%, l_index%, jfirst_N66354%
+    Local l_charArray%, l_start%, l_end%, l_index%, jfirst_N67312%
     l_charArray = p_charArray
     l_start = p_start
     l_end = p_end
@@ -84,12 +84,12 @@ Function StringMaker__m_appendCharArray_3__pAII%(this%, p_charArray%, p_start%, 
         Return 0
     EndIf
     l_index = l_start
-    jfirst_N66354 = 1
+    jfirst_N67312 = 1
     Repeat
-        If (Not jfirst_N66354) Then
+        If (Not jfirst_N67312) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N66354 = 0
+        jfirst_N67312 = 0
         If (Not (l_index < l_end)) Then
             Exit
         EndIf

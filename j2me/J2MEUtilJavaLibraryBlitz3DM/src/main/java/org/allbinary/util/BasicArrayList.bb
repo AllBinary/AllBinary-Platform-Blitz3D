@@ -169,16 +169,16 @@ Function BasicArrayList__m_removeAt_1__pI%(this%, p_index%)
     Return 0
 End Function
 Function BasicArrayList__m_remove_1__pO%(this%, p_anyType%)
-    Local l_anyType%, l_index%, jfirst_N68471%, l_numMoved%, jfirst_N68069%, jt_0%
+    Local l_anyType%, l_index%, jfirst_N69308%, l_numMoved%, jfirst_N68906%, jt_0%
     l_anyType = p_anyType
     If (l_anyType = 0) Then
         l_index = 0
-        jfirst_N68471 = 1
+        jfirst_N69308 = 1
         Repeat
-            If (Not jfirst_N68471) Then
+            If (Not jfirst_N69308) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N68471 = 0
+            jfirst_N69308 = 0
             If (Not (l_index < BasicArrayList__uget_currentIndex(this))) Then
                 Exit
             EndIf
@@ -202,12 +202,12 @@ Function BasicArrayList__m_remove_1__pO%(this%, p_anyType%)
         EndIf
     Else
         l_index = 0
-        jfirst_N68069 = 1
+        jfirst_N68906 = 1
         Repeat
-            If (Not jfirst_N68069) Then
+            If (Not jfirst_N68906) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N68069 = 0
+            jfirst_N68906 = 0
             If (Not (l_index < BasicArrayList__uget_currentIndex(this))) Then
                 Exit
             EndIf
@@ -239,7 +239,7 @@ Function BasicArrayList__m_remove_1__pO%(this%, p_anyType%)
     Return 0
 End Function
 Function BasicArrayList__m_removeAll2_1__pO%(this%, p_list%)
-    Local l_list%, l_result%, l_size%, l_index%, jfirst_N68958%
+    Local l_list%, l_result%, l_size%, l_index%, jfirst_N69795%
     l_list = p_list
     l_result = 1
     l_size = jm_size_0(l_list)
@@ -247,12 +247,12 @@ Function BasicArrayList__m_removeAll2_1__pO%(this%, p_list%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N68958 = 1
+    jfirst_N69795 = 1
     Repeat
-        If (Not jfirst_N68958) Then
+        If (Not jfirst_N69795) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N68958 = 0
+        jfirst_N69795 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -269,7 +269,7 @@ Function BasicArrayList__m_removeAll2_1__pO%(this%, p_list%)
     Return 0
 End Function
 Function BasicArrayList__m_addAll2_1__pO%(this%, p_list%)
-    Local l_list%, l_listSize%, l_index%, jfirst_N69273%
+    Local l_list%, l_listSize%, l_index%, jfirst_N70110%
     l_list = p_list
     jm_ensureCapacity_1__hU(this, (BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list)))
     If (jexc <> 0) Then
@@ -277,12 +277,12 @@ Function BasicArrayList__m_addAll2_1__pO%(this%, p_list%)
     EndIf
     l_listSize = jgetf_currentIndex(l_list)
     l_index = 0
-    jfirst_N69273 = 1
+    jfirst_N70110 = 1
     Repeat
-        If (Not jfirst_N69273) Then
+        If (Not jfirst_N70110) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69273 = 0
+        jfirst_N70110 = 0
         If (Not (l_index < l_listSize)) Then
             Exit
         EndIf
@@ -356,16 +356,16 @@ Function BasicArrayList__m_trimToSize_0%(this%)
     Return 0
 End Function
 Function BasicArrayList__m_indexOf_1__pO%(this%, p_anyType%)
-    Local l_anyType%, l_i%, jfirst_N70584%, jfirst_N70435%
+    Local l_anyType%, l_i%, jfirst_N71421%, jfirst_N71272%
     l_anyType = p_anyType
     If (l_anyType = 0) Then
         l_i = 0
-        jfirst_N70584 = 1
+        jfirst_N71421 = 1
         Repeat
-            If (Not jfirst_N70584) Then
+            If (Not jfirst_N71421) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N70584 = 0
+            jfirst_N71421 = 0
             If (Not (l_i < BasicArrayList__uget_currentIndex(this))) Then
                 Exit
             EndIf
@@ -378,12 +378,12 @@ Function BasicArrayList__m_indexOf_1__pO%(this%, p_anyType%)
         EndIf
     Else
         l_i = 0
-        jfirst_N70435 = 1
+        jfirst_N71272 = 1
         Repeat
-            If (Not jfirst_N70435) Then
+            If (Not jfirst_N71272) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N70435 = 0
+            jfirst_N71272 = 0
             If (Not (l_i < BasicArrayList__uget_currentIndex(this))) Then
                 Exit
             EndIf
@@ -400,16 +400,16 @@ Function BasicArrayList__m_indexOf_1__pO%(this%, p_anyType%)
     Return 0
 End Function
 Function BasicArrayList__m_lastIndexOf_1__pO%(this%, p_anyType%)
-    Local l_anyType%, l_i%, jfirst_N70977%, jfirst_N70819%
+    Local l_anyType%, l_i%, jfirst_N71814%, jfirst_N71656%
     l_anyType = p_anyType
     If (l_anyType = 0) Then
         l_i = (BasicArrayList__uget_currentIndex(this) - 1)
-        jfirst_N70977 = 1
+        jfirst_N71814 = 1
         Repeat
-            If (Not jfirst_N70977) Then
+            If (Not jfirst_N71814) Then
                 l_i = (l_i - 1)
             EndIf
-            jfirst_N70977 = 0
+            jfirst_N71814 = 0
             If (Not (l_i >= 0)) Then
                 Exit
             EndIf
@@ -422,12 +422,12 @@ Function BasicArrayList__m_lastIndexOf_1__pO%(this%, p_anyType%)
         EndIf
     Else
         l_i = (BasicArrayList__uget_currentIndex(this) - 1)
-        jfirst_N70819 = 1
+        jfirst_N71656 = 1
         Repeat
-            If (Not jfirst_N70819) Then
+            If (Not jfirst_N71656) Then
                 l_i = (l_i - 1)
             EndIf
-            jfirst_N70819 = 0
+            jfirst_N71656 = 0
             If (Not (l_i >= 0)) Then
                 Exit
             EndIf
@@ -519,14 +519,14 @@ Function BasicArrayList__m_set_2__pIO%(this%, p_index%, p_element%)
     Return 0
 End Function
 Function BasicArrayList__m_clear_0%(this%)
-    Local l_i%, jfirst_N72019%
+    Local l_i%, jfirst_N72856%
     l_i = 0
-    jfirst_N72019 = 1
+    jfirst_N72856 = 1
     Repeat
-        If (Not jfirst_N72019) Then
+        If (Not jfirst_N72856) Then
             l_i = (l_i + 1)
         EndIf
-        jfirst_N72019 = 0
+        jfirst_N72856 = 0
         If (Not (l_i < BasicArrayList__uget_currentIndex(this))) Then
             Exit
         EndIf
@@ -585,7 +585,7 @@ Function BasicArrayList__m_toArrayType_1__pA%(this%, p_objectArray%)
     Return 0
 End Function
 Function BasicArrayList__m_clone_0%(this%)
-    Local l_size%, l_list%, l_anyType%, l_index%, jfirst_N72958%
+    Local l_size%, l_list%, l_anyType%, l_index%, jfirst_N73795%
     l_size = jm_size_0(this)
     If (jexc <> 0) Then
         Return 0
@@ -596,12 +596,12 @@ Function BasicArrayList__m_clone_0%(this%)
     EndIf
     l_anyType = 0
     l_index = 0
-    jfirst_N72958 = 1
+    jfirst_N73795 = 1
     Repeat
-        If (Not jfirst_N72958) Then
+        If (Not jfirst_N73795) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N72958 = 0
+        jfirst_N73795 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -622,7 +622,7 @@ Function BasicArrayList__m_clone_0%(this%)
     Return 0
 End Function
 Function BasicArrayList__m_toString_0%(this%)
-    Local l_COMMA_SEP%, l_stringBuffer%, l_index%, jfirst_N73260%
+    Local l_COMMA_SEP%, l_stringBuffer%, l_index%, jfirst_N74097%
     l_COMMA_SEP = jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())
     If (jexc <> 0) Then
         Return 0
@@ -632,12 +632,12 @@ Function BasicArrayList__m_toString_0%(this%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N73260 = 1
+    jfirst_N74097 = 1
     Repeat
-        If (Not jfirst_N73260) Then
+        If (Not jfirst_N74097) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N73260 = 0
+        jfirst_N74097 = 0
         If (Not (l_index < BasicArrayList__uget_currentIndex(this))) Then
             Exit
         EndIf

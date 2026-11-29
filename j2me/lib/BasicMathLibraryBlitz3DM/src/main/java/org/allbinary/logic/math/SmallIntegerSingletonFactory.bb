@@ -126,16 +126,16 @@ Function SmallIntegerSingletonFactory__m_getMinAllowed_0%(this%)
     Return 0
 End Function
 Function SmallIntegerSingletonFactory__m_initWithRange_2__pII%(this%, p_value%, p_negativeValue%)
-    Local l_value%, l_negativeValue%, l_index%, jfirst_N67325%, jfirst_N67486%
+    Local l_value%, l_negativeValue%, l_index%, jfirst_N68466%, jfirst_N68627%
     l_value = p_value
     l_negativeValue = p_negativeValue
     l_index = (l_value - 1)
-    jfirst_N67325 = 1
+    jfirst_N68466 = 1
     Repeat
-        If (Not jfirst_N67325) Then
+        If (Not jfirst_N68466) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N67325 = 0
+        jfirst_N68466 = 0
         If (Not (l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))) Then
             Exit
         EndIf
@@ -148,12 +148,12 @@ Function SmallIntegerSingletonFactory__m_initWithRange_2__pII%(this%, p_value%, 
         Return 0
     EndIf
     l_index = (l_negativeValue - 1)
-    jfirst_N67486 = 1
+    jfirst_N68627 = 1
     Repeat
-        If (Not jfirst_N67486) Then
+        If (Not jfirst_N68627) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N67486 = 0
+        jfirst_N68627 = 0
         If (Not (l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))) Then
             Exit
         EndIf
@@ -176,19 +176,19 @@ Function SmallIntegerSingletonFactory__m_initWithRange_2__pII%(this%, p_value%, 
     Return 0
 End Function
 Function SmallIntegerSingletonFactory__m_init_0%(this%)
-    Local jt_0%, l_index%, jfirst_N67911%, jfirst_N68075%
+    Local jt_0%, l_index%, jfirst_N69052%, jfirst_N69216%
     jt_0 = (SmallIntegerSingletonFactory__uget_lastMin(this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this))
     If Not jt_0 Then
         jt_0 = (SmallIntegerSingletonFactory__uget_lastNegativeMin(this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))
     EndIf
     If jt_0 Then
         l_index = (SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this) - 1)
-        jfirst_N67911 = 1
+        jfirst_N69052 = 1
         Repeat
-            If (Not jfirst_N67911) Then
+            If (Not jfirst_N69052) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N67911 = 0
+            jfirst_N69052 = 0
             If (Not (l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))) Then
                 Exit
             EndIf
@@ -201,12 +201,12 @@ Function SmallIntegerSingletonFactory__m_init_0%(this%)
             Return 0
         EndIf
         l_index = (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1)
-        jfirst_N68075 = 1
+        jfirst_N69216 = 1
         Repeat
-            If (Not jfirst_N68075) Then
+            If (Not jfirst_N69216) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N68075 = 0
+            jfirst_N69216 = 0
             If (Not (l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))) Then
                 Exit
             EndIf

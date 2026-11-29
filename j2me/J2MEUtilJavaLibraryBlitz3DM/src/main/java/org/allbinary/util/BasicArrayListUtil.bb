@@ -84,7 +84,7 @@ Function BasicArrayListUtil__m_getRandomIndex_1__pO%(this%, p_list%)
     Return 0
 End Function
 Function BasicArrayListUtil__m_reverse_1__pO%(this%, p_list%)
-    Local l_list%, l_lastMinusOneIndex%, l_temp%, l_size%, l_secondSwapIndex%, l_index%, jfirst_N67324%
+    Local l_list%, l_lastMinusOneIndex%, l_temp%, l_size%, l_secondSwapIndex%, l_index%, jfirst_N68114%
     l_list = p_list
     l_lastMinusOneIndex = (jm_size_0(l_list) - 2)
     If (jexc <> 0) Then
@@ -94,12 +94,12 @@ Function BasicArrayListUtil__m_reverse_1__pO%(this%, p_list%)
     l_size = jidiv(l_lastMinusOneIndex, 2)
     l_secondSwapIndex = 0
     l_index = 0
-    jfirst_N67324 = 1
+    jfirst_N68114 = 1
     Repeat
-        If (Not jfirst_N67324) Then
+        If (Not jfirst_N68114) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N67324 = 0
+        jfirst_N68114 = 0
         If (Not (l_index <= l_size)) Then
             Exit
         EndIf
@@ -124,7 +124,7 @@ Function BasicArrayListUtil__m_reverse_1__pO%(this%, p_list%)
     Return 0
 End Function
 Function BasicArrayListUtil__m_log_1__pO%(this%, p_list%)
-    Local l_list%, l_S_LABEL%, l_size%, l_stringBuffer%, l_index%, jfirst_N67850%, l_usedList%
+    Local l_list%, l_S_LABEL%, l_size%, l_stringBuffer%, l_index%, jfirst_N68640%, l_usedList%
     l_list = p_list
     l_S_LABEL = jr_str(jls_4c456cc99bc5edac)
     l_size = jm_size_0(l_list)
@@ -144,12 +144,12 @@ Function BasicArrayListUtil__m_log_1__pO%(this%, p_list%)
         Return 0
     EndIf
     l_index = (l_size - 1)
-    jfirst_N67850 = 1
+    jfirst_N68640 = 1
     Repeat
-        If (Not jfirst_N67850) Then
+        If (Not jfirst_N68640) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N67850 = 0
+        jfirst_N68640 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

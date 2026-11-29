@@ -1,0 +1,25 @@
+; jpackage org.allbinary.media.image.analysis
+; jinterface ColorRangeInterface
+; jabstract ColorRangeInterface getMinRed_0
+; jabstract ColorRangeInterface setMinRed_1
+; jabstract ColorRangeInterface getMaxRed_0
+; jabstract ColorRangeInterface setMaxRed_1
+; jabstract ColorRangeInterface getMinGreen_0
+; jabstract ColorRangeInterface setMinGreen_1
+; jabstract ColorRangeInterface getMaxGreen_0
+; jabstract ColorRangeInterface setMaxGreen_1
+; jabstract ColorRangeInterface getMinBlue_0
+; jabstract ColorRangeInterface setMinBlue_1
+; jabstract ColorRangeInterface getMaxBlue_0
+; jabstract ColorRangeInterface setMaxBlue_1
+; jabstract ColorRangeInterface isInRange_1
+Global ColorRangeInterface__sinit% = 0
+Function ColorRangeInterface__clinit%()
+    If (ColorRangeInterface__sinit <> 0) Then
+        Return 0
+    EndIf
+    ColorRangeInterface__sinit = 1
+    Return 0
+    Return 0
+End Function
+

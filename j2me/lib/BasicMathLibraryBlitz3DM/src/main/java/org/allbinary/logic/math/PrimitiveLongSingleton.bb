@@ -140,16 +140,16 @@ Function PrimitiveLongSingleton__s_getInstance_0%()
     Return 0
 End Function
 Function PrimitiveLongSingleton__m_getNumberFromChar_1__pC%(this%, p_numberAsChar%)
-    Local l_numberAsChar%, l_size%, l_index%, jfirst_N66384%
+    Local l_numberAsChar%, l_size%, l_index%, jfirst_N66717%
     l_numberAsChar = p_numberAsChar
     l_size = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this))
     l_index = 0
-    jfirst_N66384 = 1
+    jfirst_N66717 = 1
     Repeat
-        If (Not jfirst_N66384) Then
+        If (Not jfirst_N66717) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N66384 = 0
+        jfirst_N66717 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

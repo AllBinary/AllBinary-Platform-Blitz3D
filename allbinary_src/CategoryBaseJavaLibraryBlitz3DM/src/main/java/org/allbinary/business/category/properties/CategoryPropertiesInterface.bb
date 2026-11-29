@@ -1,0 +1,19 @@
+; jpackage org.allbinary.business.category.properties
+; jinterface CategoryPropertiesInterface extends TableMappingInterface ValidationInterface
+; jabstract CategoryPropertiesInterface setValue_1
+; jabstract CategoryPropertiesInterface getValue_0
+; jabstract CategoryPropertiesInterface getWebAppPath_0
+; jabstract CategoryPropertiesInterface getPath_1
+; jabstract CategoryPropertiesInterface getFileName_0
+; jabstract CategoryPropertiesInterface isRoot_0
+; jabstract CategoryPropertiesInterface isRealRoot_0
+Global CategoryPropertiesInterface__sinit% = 0
+Function CategoryPropertiesInterface__clinit%()
+    If (CategoryPropertiesInterface__sinit <> 0) Then
+        Return 0
+    EndIf
+    CategoryPropertiesInterface__sinit = 1
+    Return 0
+    Return 0
+End Function
+

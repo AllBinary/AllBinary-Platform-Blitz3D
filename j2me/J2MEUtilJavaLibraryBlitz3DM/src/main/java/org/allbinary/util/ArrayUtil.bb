@@ -211,18 +211,18 @@ Function ArrayUtil__m_copyOfboolean_2__pAI%(this%, p_original%, p_newLength%)
     Return 0
 End Function
 Function ArrayUtil__m_reverse_1__pA%(this%, p_intArray%)
-    Local l_intArray%, l_length%, l_temp%, l_size%, l_index%, jfirst_N68989%
+    Local l_intArray%, l_length%, l_temp%, l_size%, l_index%, jfirst_N70021%
     l_intArray = p_intArray
     l_length = (jr_alen(l_intArray) - 1)
     l_temp = 0
     l_size = jidiv(l_length, 2)
     l_index = 0
-    jfirst_N68989 = 1
+    jfirst_N70021 = 1
     Repeat
-        If (Not jfirst_N68989) Then
+        If (Not jfirst_N70021) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N68989 = 0
+        jfirst_N70021 = 0
         If (Not (l_index <= l_size)) Then
             Exit
         EndIf
@@ -247,7 +247,7 @@ Function ArrayUtil__m_reverse_1__pA%(this%, p_intArray%)
 End Function
 Function ArrayUtil__m_flip_3__pAII%(this%, p_intArray%, p_width%, p_height%)
     Local l_intArray%, l_width%, l_height%, l_length%, l_temp%, l_index%, l_rowIndex%, l_y%
-    Local jfirst_N69392%, l_x%, jfirst_N69400%
+    Local jfirst_N70424%, l_x%, jfirst_N70432%
     l_intArray = p_intArray
     l_width = p_width
     l_height = p_height
@@ -256,22 +256,22 @@ Function ArrayUtil__m_flip_3__pAII%(this%, p_intArray%, p_width%, p_height%)
     l_index = 0
     l_rowIndex = 0
     l_y = 0
-    jfirst_N69392 = 1
+    jfirst_N70424 = 1
     Repeat
-        If (Not jfirst_N69392) Then
+        If (Not jfirst_N70424) Then
             l_y = (l_y + 1)
         EndIf
-        jfirst_N69392 = 0
+        jfirst_N70424 = 0
         If (Not (l_y <= jidiv(l_length, 2))) Then
             Exit
         EndIf
         l_x = 0
-        jfirst_N69400 = 1
+        jfirst_N70432 = 1
         Repeat
-            If (Not jfirst_N69400) Then
+            If (Not jfirst_N70432) Then
                 l_x = (l_x + 1)
             EndIf
-            jfirst_N69400 = 0
+            jfirst_N70432 = 0
             If (Not (l_x < l_width)) Then
                 Exit
             EndIf
@@ -302,7 +302,7 @@ Function ArrayUtil__m_flip_3__pAII%(this%, p_intArray%, p_width%, p_height%)
 End Function
 Function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA%(this%, p_twoDimensionalIntArray%)
     Local l_twoDimensionalIntArray%, l_stringBuffer%, l_commonSeps%, l_endIndex%, l_endIndex2%
-    Local l_index%, jfirst_N70112%, l_index2%, jfirst_N70159%
+    Local l_index%, jfirst_N71144%, l_index2%, jfirst_N71191%
     l_twoDimensionalIntArray = p_twoDimensionalIntArray
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -318,12 +318,12 @@ Function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA%(this%, p_twoDimensio
         Return 0
     EndIf
     l_index = 0
-    jfirst_N70112 = 1
+    jfirst_N71144 = 1
     Repeat
-        If (Not jfirst_N70112) Then
+        If (Not jfirst_N71144) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70112 = 0
+        jfirst_N71144 = 0
         If (Not (l_index < l_endIndex)) Then
             Exit
         EndIf
@@ -332,12 +332,12 @@ Function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA%(this%, p_twoDimensio
             Exit
         EndIf
         l_index2 = 0
-        jfirst_N70159 = 1
+        jfirst_N71191 = 1
         Repeat
-            If (Not jfirst_N70159) Then
+            If (Not jfirst_N71191) Then
                 l_index2 = (l_index2 + 1)
             EndIf
-            jfirst_N70159 = 0
+            jfirst_N71191 = 0
             If (Not (l_index2 < l_endIndex2)) Then
                 Exit
             EndIf
@@ -370,7 +370,7 @@ Function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA%(this%, p_twoDimensio
     Return 0
 End Function
 Function ArrayUtil__m_toStringFromObjectArray_1__pA%(this%, p_objectArray%)
-    Local l_objectArray%, l_stringBuffer%, l_commonSeps%, l_index%, jfirst_N70661%
+    Local l_objectArray%, l_stringBuffer%, l_commonSeps%, l_index%, jfirst_N71693%
     l_objectArray = p_objectArray
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -381,12 +381,12 @@ Function ArrayUtil__m_toStringFromObjectArray_1__pA%(this%, p_objectArray%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N70661 = 1
+    jfirst_N71693 = 1
     Repeat
-        If (Not jfirst_N70661) Then
+        If (Not jfirst_N71693) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70661 = 0
+        jfirst_N71693 = 0
         If (Not (l_index < jr_alen(l_objectArray))) Then
             Exit
         EndIf
@@ -407,7 +407,7 @@ Function ArrayUtil__m_toStringFromObjectArray_1__pA%(this%, p_objectArray%)
     Return 0
 End Function
 Function ArrayUtil__m_toStringFromByteArray_1__pA%(this%, p_byteArray%)
-    Local l_byteArray%, l_stringBuffer%, l_commonSeps%, l_index%, jfirst_N71041%
+    Local l_byteArray%, l_stringBuffer%, l_commonSeps%, l_index%, jfirst_N72073%
     l_byteArray = p_byteArray
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -418,12 +418,12 @@ Function ArrayUtil__m_toStringFromByteArray_1__pA%(this%, p_byteArray%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N71041 = 1
+    jfirst_N72073 = 1
     Repeat
-        If (Not jfirst_N71041) Then
+        If (Not jfirst_N72073) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71041 = 0
+        jfirst_N72073 = 0
         If (Not (l_index < jr_alen(l_byteArray))) Then
             Exit
         EndIf

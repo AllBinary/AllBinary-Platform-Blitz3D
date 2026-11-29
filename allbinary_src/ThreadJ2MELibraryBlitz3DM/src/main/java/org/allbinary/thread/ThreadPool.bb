@@ -97,7 +97,7 @@ Function ThreadPool__new_3%(p_poolName%, p_numThreads%, p_priority%)
     Return 0
 End Function
 Function ThreadPool__m_init_0%(this%)
-    Local l_pooledThread%, l_i%, jfirst_N67971%
+    Local l_pooledThread%, l_i%, jfirst_N70721%
     If (ThreadPool__uget_isAlive(this) = 0) Then
         ThreadPool__uset_isAlive(this, 1)
         ThreadPool__uset_taskQueue(this, BasicArrayListD__new_0())
@@ -106,12 +106,12 @@ Function ThreadPool__m_init_0%(this%)
         EndIf
         l_pooledThread = 0
         l_i = 0
-        jfirst_N67971 = 1
+        jfirst_N70721 = 1
         Repeat
-            If (Not jfirst_N67971) Then
+            If (Not jfirst_N70721) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N67971 = 0
+            jfirst_N70721 = 0
             If (Not (l_i < ThreadPool__uget_numThreads(this))) Then
                 Exit
             EndIf
@@ -144,7 +144,7 @@ Function ThreadPool__m_runAPriorityTask_0%(this%)
     Return 0
 End Function
 Function ThreadPool__m_runTaskWithPriority_1__pO%(this%, p_task%)
-    Local l_task%, l_size%, l_runnable%, l_lowerPriorityRunnable%, l_index%, jfirst_N68417%
+    Local l_task%, l_size%, l_runnable%, l_lowerPriorityRunnable%, l_index%, jfirst_N71167%
     l_task = p_task
     If (ThreadPool__uget_isAlive(this) = 0) Then
         jm_init_0(this)
@@ -160,12 +160,12 @@ Function ThreadPool__m_runTaskWithPriority_1__pO%(this%, p_task%)
         l_runnable = 0
         l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))
         l_index = 0
-        jfirst_N68417 = 1
+        jfirst_N71167 = 1
         Repeat
-            If (Not jfirst_N68417) Then
+            If (Not jfirst_N71167) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N68417 = 0
+            jfirst_N71167 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

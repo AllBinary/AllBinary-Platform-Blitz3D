@@ -63,16 +63,16 @@ Function SmallLongFactory__s_getInstance_0%()
     Return 0
 End Function
 Function SmallLongFactory__m_initWithRange_2__pII%(this%, p_value%, p_negativeValue%)
-    Local l_value%, l_negativeValue%, l_index%, jfirst_N66110%, jfirst_N66271%
+    Local l_value%, l_negativeValue%, l_index%, jfirst_N66454%, jfirst_N66615%
     l_value = p_value
     l_negativeValue = p_negativeValue
     l_index = (l_value - 1)
-    jfirst_N66110 = 1
+    jfirst_N66454 = 1
     Repeat
-        If (Not jfirst_N66110) Then
+        If (Not jfirst_N66454) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N66110 = 0
+        jfirst_N66454 = 0
         If (Not (l_index >= SmallLongFactory__uget_lastMin(this))) Then
             Exit
         EndIf
@@ -85,12 +85,12 @@ Function SmallLongFactory__m_initWithRange_2__pII%(this%, p_value%, p_negativeVa
         Return 0
     EndIf
     l_index = (l_negativeValue - 1)
-    jfirst_N66271 = 1
+    jfirst_N66615 = 1
     Repeat
-        If (Not jfirst_N66271) Then
+        If (Not jfirst_N66615) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N66271 = 0
+        jfirst_N66615 = 0
         If (Not (l_index >= SmallLongFactory__uget_lastNegativeMin(this))) Then
             Exit
         EndIf
@@ -113,7 +113,7 @@ Function SmallLongFactory__m_initWithRange_2__pII%(this%, p_value%, p_negativeVa
     Return 0
 End Function
 Function SmallLongFactory__m_init_0%(this%)
-    Local jt_0%, l_index%, jfirst_N66731%, jfirst_N66895%
+    Local jt_0%, l_index%, jfirst_N67075%, jfirst_N67239%
     If (jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0) = 0) Then
         jt_0 = (SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this))
         If Not jt_0 Then
@@ -121,12 +121,12 @@ Function SmallLongFactory__m_init_0%(this%)
         EndIf
         If jt_0 Then
             l_index = (SmallLongFactory__uget_POSITIVE_MAX(this) - 1)
-            jfirst_N66731 = 1
+            jfirst_N67075 = 1
             Repeat
-                If (Not jfirst_N66731) Then
+                If (Not jfirst_N67075) Then
                     l_index = (l_index - 1)
                 EndIf
-                jfirst_N66731 = 0
+                jfirst_N67075 = 0
                 If (Not (l_index >= SmallLongFactory__uget_lastMin(this))) Then
                     Exit
                 EndIf
@@ -139,12 +139,12 @@ Function SmallLongFactory__m_init_0%(this%)
                 Return 0
             EndIf
             l_index = (SmallLongFactory__uget_NEGATIVE_MAX(this) - 1)
-            jfirst_N66895 = 1
+            jfirst_N67239 = 1
             Repeat
-                If (Not jfirst_N66895) Then
+                If (Not jfirst_N67239) Then
                     l_index = (l_index - 1)
                 EndIf
-                jfirst_N66895 = 0
+                jfirst_N67239 = 0
                 If (Not (l_index >= SmallLongFactory__uget_lastNegativeMin(this))) Then
                     Exit
                 EndIf

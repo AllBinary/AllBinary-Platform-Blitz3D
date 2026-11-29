@@ -60,7 +60,7 @@ Function BasicEventHandler__m_removeAllListeners_0%(this%)
     Return 0
 End Function
 Function BasicEventHandler__m_addListeners_1__pO%(this%, p_vector%)
-    Local l_vector%, l_eventListenerInterface%, l_size%, l_index%, jfirst_N67446%
+    Local l_vector%, l_eventListenerInterface%, l_size%, l_index%, jfirst_N68515%
     l_vector = p_vector
     l_eventListenerInterface = 0
     l_size = jm_size_0(l_vector)
@@ -68,12 +68,12 @@ Function BasicEventHandler__m_addListeners_1__pO%(this%, p_vector%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N67446 = 1
+    jfirst_N68515 = 1
     Repeat
-        If (Not jfirst_N67446) Then
+        If (Not jfirst_N68515) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N67446 = 0
+        jfirst_N68515 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -93,7 +93,7 @@ Function BasicEventHandler__m_addListeners_1__pO%(this%, p_vector%)
     Return 0
 End Function
 Function BasicEventHandler__m_removeListeners_1__pO%(this%, p_vector%)
-    Local l_vector%, l_eventListenerInterface%, l_size%, l_index%, jfirst_N67746%
+    Local l_vector%, l_eventListenerInterface%, l_size%, l_index%, jfirst_N68815%
     l_vector = p_vector
     l_eventListenerInterface = 0
     l_size = jm_size_0(l_vector)
@@ -101,12 +101,12 @@ Function BasicEventHandler__m_removeListeners_1__pO%(this%, p_vector%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N67746 = 1
+    jfirst_N68815 = 1
     Repeat
-        If (Not jfirst_N67746) Then
+        If (Not jfirst_N68815) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N67746 = 0
+        jfirst_N68815 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

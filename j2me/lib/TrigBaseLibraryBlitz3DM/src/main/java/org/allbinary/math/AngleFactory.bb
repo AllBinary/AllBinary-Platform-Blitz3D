@@ -63,8 +63,8 @@ Function AngleFactory__s_getInstance_0%()
     Return 0
 End Function
 Function AngleFactory__init_0%(this%)
-    Local l_commonPhoneStrings%, l_total%, l_index%, jfirst_N67662%, jfirst_N67897%, jfirst_N68132%
-    Local jfirst_N68367%
+    Local l_commonPhoneStrings%, l_total%, l_index%, jfirst_N68529%, jfirst_N68764%, jfirst_N68999%
+    Local jfirst_N69234%
     Object__init_0(this)
     If (jexc <> 0) Then
         Return 0
@@ -84,12 +84,12 @@ Function AngleFactory__init_0%(this%)
         Return 0
     EndIf
     l_index = 1
-    jfirst_N67662 = 1
+    jfirst_N68529 = 1
     Repeat
-        If (Not jfirst_N67662) Then
+        If (Not jfirst_N68529) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N67662 = 0
+        jfirst_N68529 = 0
         If (Not (l_index < 90)) Then
             Exit
         EndIf
@@ -110,12 +110,12 @@ Function AngleFactory__init_0%(this%)
         Return 0
     EndIf
     l_index = 91
-    jfirst_N67897 = 1
+    jfirst_N68764 = 1
     Repeat
-        If (Not jfirst_N67897) Then
+        If (Not jfirst_N68764) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N67897 = 0
+        jfirst_N68764 = 0
         If (Not (l_index < 180)) Then
             Exit
         EndIf
@@ -136,12 +136,12 @@ Function AngleFactory__init_0%(this%)
         Return 0
     EndIf
     l_index = 181
-    jfirst_N68132 = 1
+    jfirst_N68999 = 1
     Repeat
-        If (Not jfirst_N68132) Then
+        If (Not jfirst_N68999) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N68132 = 0
+        jfirst_N68999 = 0
         If (Not (l_index < 270)) Then
             Exit
         EndIf
@@ -162,12 +162,12 @@ Function AngleFactory__init_0%(this%)
         Return 0
     EndIf
     l_index = 271
-    jfirst_N68367 = 1
+    jfirst_N69234 = 1
     Repeat
-        If (Not jfirst_N68367) Then
+        If (Not jfirst_N69234) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N68367 = 0
+        jfirst_N69234 = 0
         If (Not (l_index < l_total)) Then
             Exit
         EndIf
@@ -229,7 +229,7 @@ Function AngleFactory__m_getGeneralDirection_0%(this%)
     Return 0
 End Function
 Function AngleFactory__s_main_1__pA%(p_args%)
-    Local l_args%, l_stringMaker%, l_angleFactory%, l_index%, jfirst_N69283%
+    Local l_args%, l_stringMaker%, l_angleFactory%, l_index%, jfirst_N70150%
     AngleFactory__clinit()
     l_args = p_args
     l_stringMaker = StringMaker__new_0()
@@ -241,12 +241,12 @@ Function AngleFactory__s_main_1__pA%(p_args%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N69283 = 1
+    jfirst_N70150 = 1
     Repeat
-        If (Not jfirst_N69283) Then
+        If (Not jfirst_N70150) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69283 = 0
+        jfirst_N70150 = 0
         If (Not (l_index < 360)) Then
             Exit
         EndIf

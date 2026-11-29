@@ -95,7 +95,7 @@ Function StringUtil__m_getArrayInstance_0%(this%)
     Return 0
 End Function
 Function StringUtil__m_count_2__pSC%(this%, p_string%, p_aChar%)
-    Local l_string%, l_aChar%, l_count%, l_size%, l_index%, jfirst_N66477%
+    Local l_string%, l_aChar%, l_count%, l_size%, l_index%, jfirst_N66891%
     l_string = p_string
     l_aChar = p_aChar
     l_count = 0
@@ -104,12 +104,12 @@ Function StringUtil__m_count_2__pSC%(this%, p_string%, p_aChar%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N66477 = 1
+    jfirst_N66891 = 1
     Repeat
-        If (Not jfirst_N66477) Then
+        If (Not jfirst_N66891) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N66477 = 0
+        jfirst_N66891 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

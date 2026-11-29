@@ -1,0 +1,113 @@
+; jpackage org.allbinary.game.rts.technology
+; jclass SpeedTechnology extends Object implements RTSInterface
+; jfield SpeedTechnology level maxLevel
+Global SpeedTechnology__sinit% = 0
+Function SpeedTechnology__clinit%()
+    If (SpeedTechnology__sinit <> 0) Then
+        Return 0
+    EndIf
+    SpeedTechnology__sinit = 1
+    Object__clinit()
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__initFields%(this%)
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__init_1%(this%, p_maxLevel%)
+    Local l_maxLevel%
+    l_maxLevel = p_maxLevel
+    Object__init_0(this)
+    If (jexc <> 0) Then
+        Return 0
+    EndIf
+    SpeedTechnology__initFields(this)
+    SpeedTechnology__uset_maxLevel(this, l_maxLevel)
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__new_1%(p_maxLevel%)
+    Local this%
+    SpeedTechnology__clinit()
+    this = jnew(jcid_SpeedTechnology, jsize_SpeedTechnology)
+    SpeedTechnology__init_1(this, p_maxLevel)
+    If (jexc <> 0) Then
+        Return 0
+    EndIf
+    Return this
+    Return 0
+End Function
+Function SpeedTechnology__m_isCompleted_0%(this%)
+    Return 0
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_getPercentComplete_0%(this%)
+    Return 0
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_getLevel_0%(this%)
+    Return SpeedTechnology__uget_level(this)
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_getMaxLevel_0%(this%)
+    Return SpeedTechnology__uget_maxLevel(this)
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_getCost_0%(this%)
+    Return 0
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_downgrade_0%(this%)
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_getDowngradeCost_0%(this%)
+    Return 0
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_isDowngradeable_0%(this%)
+    Return 0
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_getUpgradeCost_0%(this%)
+    Return (((jm_getLevel_0(this) * jm_getLevel_0(this))) * 1000)
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_isUpgradeable_0%(this%)
+    If (jm_getLevel_0(this) < jm_getMaxLevel_0(this)) Then
+        Return 1
+    Else
+        Return 0
+    EndIf
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_upgrade_0%(this%)
+    Local l_unitTechnologySingletonFactory%
+    SpeedTechnology__uset_level(this, (SpeedTechnology__uget_level(this) + 1))
+    l_unitTechnologySingletonFactory = UnitTechnologySingletonFactory__s_getInstance_0()
+    If (jexc <> 0) Then
+        Return 0
+    EndIf
+    jm_setSpeed_1__hI(l_unitTechnologySingletonFactory, (jm_getSpeed_0(l_unitTechnologySingletonFactory) + ((jm_getLevel_0(this) * 100))))
+    If (jexc <> 0) Then
+        Return 0
+    EndIf
+    Return 0
+    Return 0
+End Function
+Function SpeedTechnology__m_isSelfUpgradeable_0%(this%)
+    Return 0
+    Return 0
+    Return 0
+End Function
+

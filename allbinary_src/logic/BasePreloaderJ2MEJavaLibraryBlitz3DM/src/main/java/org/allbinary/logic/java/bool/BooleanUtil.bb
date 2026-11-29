@@ -112,7 +112,7 @@ Function BooleanUtil__m_isStringBoolean_1__pS%(this%, p_booleanString%)
     Return 0
 End Function
 Function BooleanUtil__m_toStringFromBooleanArray_1__pA%(this%, p_booleanArray%)
-    Local l_booleanArray%, l_stringMaker%, l_size%, l_index%, jfirst_N67139%
+    Local l_booleanArray%, l_stringMaker%, l_size%, l_index%, jfirst_N67537%
     l_booleanArray = p_booleanArray
     l_stringMaker = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -120,12 +120,12 @@ Function BooleanUtil__m_toStringFromBooleanArray_1__pA%(this%, p_booleanArray%)
     EndIf
     l_size = jr_alen(l_booleanArray)
     l_index = 0
-    jfirst_N67139 = 1
+    jfirst_N67537 = 1
     Repeat
-        If (Not jfirst_N67139) Then
+        If (Not jfirst_N67537) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N67139 = 0
+        jfirst_N67537 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

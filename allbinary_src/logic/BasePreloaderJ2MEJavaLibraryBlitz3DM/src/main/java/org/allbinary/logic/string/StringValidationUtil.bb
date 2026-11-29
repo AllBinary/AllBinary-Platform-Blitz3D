@@ -73,16 +73,16 @@ Function StringValidationUtil__m_containsSpaces_1__pS%(this%, p_value%)
     Return 0
 End Function
 Function StringValidationUtil__m_isNumber_1__pS%(this%, p_value%)
-    Local l_value%, l_numberOfDecimalPoints%, l_index%, jfirst_N66225%, l_digit%
+    Local l_value%, l_numberOfDecimalPoints%, l_index%, jfirst_N66526%, l_digit%
     l_value = p_value
     l_numberOfDecimalPoints = 0
     l_index = 0
-    jfirst_N66225 = 1
+    jfirst_N66526 = 1
     Repeat
-        If (Not jfirst_N66225) Then
+        If (Not jfirst_N66526) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N66225 = 0
+        jfirst_N66526 = 0
         If (Not (l_index < jm_length_0(l_value))) Then
             Exit
         EndIf

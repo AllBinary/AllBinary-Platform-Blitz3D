@@ -57,7 +57,7 @@ Function BaseCircularPool__m_getNextInstance_0%(this%)
     Return 0
 End Function
 Function BaseCircularPool__m_init_1__pO%(this%, p_allBinaryObjectFactoryInterface%)
-    Local l_allBinaryObjectFactoryInterface%, l_size%, l_index%, jfirst_N66262%
+    Local l_allBinaryObjectFactoryInterface%, l_size%, l_index%, jfirst_N66710%
     l_allBinaryObjectFactoryInterface = p_allBinaryObjectFactoryInterface
     jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0)
     If (jexc <> 0) Then
@@ -68,12 +68,12 @@ Function BaseCircularPool__m_init_1__pO%(this%, p_allBinaryObjectFactoryInterfac
         Return 0
     EndIf
     l_index = 0
-    jfirst_N66262 = 1
+    jfirst_N66710 = 1
     Repeat
-        If (Not jfirst_N66262) Then
+        If (Not jfirst_N66710) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N66262 = 0
+        jfirst_N66710 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

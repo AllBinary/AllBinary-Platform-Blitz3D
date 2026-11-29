@@ -4426,8 +4426,8 @@ Function NoDecimalTrigTable__m_tan_1__pI%(this%, p_angle%)
     Return 0
 End Function
 Function NoDecimalTrigTable__m_antiTan_2__pII%(this%, p_dx%, p_dy%)
-    Local l_dx%, l_dy%, l_MAX_VALUE%, l_MIN_VALUE%, l_ratio%, l_dxl%, l_index%, jfirst_N106116%
-    Local jfirst_N105913%, jt_0%, jfirst_N105570%, jfirst_N105367%, jt_1%, l_stringBuffer%
+    Local l_dx%, l_dy%, l_MAX_VALUE%, l_MIN_VALUE%, l_ratio%, l_dxl%, l_index%, jfirst_N106635%
+    Local jfirst_N106432%, jt_0%, jfirst_N106089%, jfirst_N105886%, jt_1%, l_stringBuffer%
     l_dx = p_dx
     l_dy = p_dy
     l_MAX_VALUE = (Integer__sget_MAX_VALUE())
@@ -4445,12 +4445,12 @@ Function NoDecimalTrigTable__m_antiTan_2__pII%(this%, p_dx%, p_dy%)
     EndIf
     If (((l_dx >= 0) And (l_dy < 0))) Then
         l_index = 180
-        jfirst_N106116 = 1
+        jfirst_N106635 = 1
         Repeat
-            If (Not jfirst_N106116) Then
+            If (Not jfirst_N106635) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N106116 = 0
+            jfirst_N106635 = 0
             If (Not (l_index > 90)) Then
                 Exit
             EndIf
@@ -4467,12 +4467,12 @@ Function NoDecimalTrigTable__m_antiTan_2__pII%(this%, p_dx%, p_dy%)
         EndIf
     ElseIf (((l_dx < 0) And (l_dy <= 0))) Then
         l_index = 270
-        jfirst_N105913 = 1
+        jfirst_N106432 = 1
         Repeat
-            If (Not jfirst_N105913) Then
+            If (Not jfirst_N106432) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N105913 = 0
+            jfirst_N106432 = 0
             If (Not (l_index > 180)) Then
                 Exit
             EndIf
@@ -4489,12 +4489,12 @@ Function NoDecimalTrigTable__m_antiTan_2__pII%(this%, p_dx%, p_dy%)
         EndIf
     ElseIf (((l_dx < 0) And (l_dy > 0))) Then
         l_index = ((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) - 1))
-        jfirst_N105570 = 1
+        jfirst_N106089 = 1
         Repeat
-            If (Not jfirst_N105570) Then
+            If (Not jfirst_N106089) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N105570 = 0
+            jfirst_N106089 = 0
             If (Not (l_index > 270)) Then
                 Exit
             EndIf
@@ -4511,12 +4511,12 @@ Function NoDecimalTrigTable__m_antiTan_2__pII%(this%, p_dx%, p_dy%)
         EndIf
     ElseIf (((l_dx >= 0) And (l_dy >= 0))) Then
         l_index = 90
-        jfirst_N105367 = 1
+        jfirst_N105886 = 1
         Repeat
-            If (Not jfirst_N105367) Then
+            If (Not jfirst_N105886) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N105367 = 0
+            jfirst_N105886 = 0
             If (Not (l_index > 0)) Then
                 Exit
             EndIf
@@ -4578,7 +4578,7 @@ End Function
 Function NoDecimalTrigTable__m_antiTanDebug_4__pIIII%(this%, p_screenX%, p_screenY%, p_targetX%, p_targetY%)
     Local l_screenX%, l_screenY%, l_targetX%, l_targetY%, l_METHOD_NAME%, l_TARGET_ANGLE%, l_stringMaker%
     Local l_targetX2%, l_targetY2%, l_screenX2%, l_screenY2%, l_dx%, l_dy%, l_angleOfTarget%
-    Local l_angleFactory%, l_angle%, l_index%, jfirst_N107974%, l_index2%, jfirst_N107982%
+    Local l_angleFactory%, l_angle%, l_index%, jfirst_N108493%, l_index2%, jfirst_N108501%
     l_screenX = p_screenX
     l_screenY = p_screenY
     l_targetX = p_targetX
@@ -4644,22 +4644,22 @@ Function NoDecimalTrigTable__m_antiTanDebug_4__pIIII%(this%, p_screenX%, p_scree
     EndIf
     l_angle = 0
     l_index = 0
-    jfirst_N107974 = 1
+    jfirst_N108493 = 1
     Repeat
-        If (Not jfirst_N107974) Then
+        If (Not jfirst_N108493) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N107974 = 0
+        jfirst_N108493 = 0
         If (Not (l_index < jr_alen(l_dx))) Then
             Exit
         EndIf
         l_index2 = 0
-        jfirst_N107982 = 1
+        jfirst_N108501 = 1
         Repeat
-            If (Not jfirst_N107982) Then
+            If (Not jfirst_N108501) Then
                 l_index2 = (l_index2 + 1)
             EndIf
-            jfirst_N107982 = 0
+            jfirst_N108501 = 0
             If (Not (l_index2 < jr_alen(l_dy))) Then
                 Exit
             EndIf

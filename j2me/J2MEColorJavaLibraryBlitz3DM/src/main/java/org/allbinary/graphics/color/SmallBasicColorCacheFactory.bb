@@ -86,16 +86,16 @@ Function SmallBasicColorCacheFactory__m_add_1__pO%(this%, p_basicDefaultColor%)
     Return 0
 End Function
 Function SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI%(this%, p_colorAsInt%)
-    Local l_colorAsInt%, l_basicColor%, l_index%, jfirst_N66558%, l_ALPHA_MASK%
+    Local l_colorAsInt%, l_basicColor%, l_index%, jfirst_N66862%, l_ALPHA_MASK%
     l_colorAsInt = p_colorAsInt
     l_basicColor = 0
     l_index = 0
-    jfirst_N66558 = 1
+    jfirst_N66862 = 1
     Repeat
-        If (Not jfirst_N66558) Then
+        If (Not jfirst_N66862) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N66558 = 0
+        jfirst_N66862 = 0
         If (Not (l_index < SmallBasicColorCacheFactory__uget_SIZE(this))) Then
             Exit
         EndIf
