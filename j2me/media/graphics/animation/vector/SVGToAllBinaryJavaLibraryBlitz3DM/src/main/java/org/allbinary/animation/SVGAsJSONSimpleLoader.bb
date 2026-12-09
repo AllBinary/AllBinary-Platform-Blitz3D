@@ -136,7 +136,7 @@ Function SVGAsJSONSimpleLoader__s_getInstance_0%()
 End Function
 Function SVGAsJSONSimpleLoader__m_load_1__pS%(this%, p_svgAsJson%)
     Local l_svgAsJson%, l_root%, l_svgValue%, jt_0%, l_svg%, l_pointVector%, l_objectArray%
-    Local l_size%, l_index%, jfirst_N70519%, l_key%, l_value%, jt_1%, jt_2%, l_e%
+    Local l_size%, l_index%, jfirst_N70533%, l_key%, l_value%, jt_1%, jt_2%, l_e%
     l_svgAsJson = p_svgAsJson
     If (l_svgAsJson = 0) Then
         Return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this)
@@ -169,12 +169,12 @@ Function SVGAsJSONSimpleLoader__m_load_1__pS%(this%, p_svgAsJson%)
         EndIf
         l_size = jr_alen(l_objectArray)
         l_index = 0
-        jfirst_N70519 = 1
+        jfirst_N70533 = 1
         Repeat
-            If (Not jfirst_N70519) Then
+            If (Not jfirst_N70533) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N70519 = 0
+            jfirst_N70533 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -234,7 +234,7 @@ Function SVGAsJSONSimpleLoader__m_load_1__pS%(this%, p_svgAsJson%)
     Return 0
 End Function
 Function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO%(this%, p_pointVector%, p_value%, p_shapeType%)
-    Local l_pointVector%, l_value%, l_shapeType%, l_array%, l_size%, l_index%, jfirst_N71414%
+    Local l_pointVector%, l_value%, l_shapeType%, l_array%, l_size%, l_index%, jfirst_N71428%
     l_pointVector = p_pointVector
     l_value = p_value
     l_shapeType = p_shapeType
@@ -245,12 +245,12 @@ Function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO%(this%, p_pointVector%, p_va
             Return 0
         EndIf
         l_index = 0
-        jfirst_N71414 = 1
+        jfirst_N71428 = 1
         Repeat
-            If (Not jfirst_N71414) Then
+            If (Not jfirst_N71428) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N71414 = 0
+            jfirst_N71428 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -319,7 +319,7 @@ Function SVGAsJSONSimpleLoader__m_addLine_2__pOO%(this%, p_pointVector%, p_line%
     Return 0
 End Function
 Function SVGAsJSONSimpleLoader__m_addCircle_2__pOO%(this%, p_pointVector%, p_circle%)
-    Local l_pointVector%, l_circle%, l_cx%, l_cy%, l_radius%, l_index%, jfirst_N72506%, l_angle%
+    Local l_pointVector%, l_circle%, l_cx%, l_cy%, l_radius%, l_index%, jfirst_N72520%, l_angle%
     Local l_x%, l_y%
     l_pointVector = p_pointVector
     l_circle = p_circle
@@ -336,12 +336,12 @@ Function SVGAsJSONSimpleLoader__m_addCircle_2__pOO%(this%, p_pointVector%, p_cir
         Return 0
     EndIf
     l_index = 0
-    jfirst_N72506 = 1
+    jfirst_N72520 = 1
     Repeat
-        If (Not jfirst_N72506) Then
+        If (Not jfirst_N72520) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N72506 = 0
+        jfirst_N72520 = 0
         If (Not (l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this))) Then
             Exit
         EndIf
@@ -530,7 +530,7 @@ Function SVGAsJSONSimpleLoader__m_asObject_2__pOS%(this%, p_value%, p_name%)
     Return 0
 End Function
 Function SVGAsJSONSimpleLoader__m_toPoints_1__pO%(this%, p_pointVector%)
-    Local l_pointVector%, l_points%, l_index%, jfirst_N75136%, l_point%
+    Local l_pointVector%, l_points%, l_index%, jfirst_N75150%, l_point%
     l_pointVector = p_pointVector
     If (jm_size_0(l_pointVector) = 0) Then
         Return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this)
@@ -540,12 +540,12 @@ Function SVGAsJSONSimpleLoader__m_toPoints_1__pO%(this%, p_pointVector%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N75136 = 1
+    jfirst_N75150 = 1
     Repeat
-        If (Not jfirst_N75136) Then
+        If (Not jfirst_N75150) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75136 = 0
+        jfirst_N75150 = 0
         If (Not (l_index < jm_size_0(l_pointVector))) Then
             Exit
         EndIf
@@ -566,8 +566,8 @@ Function SVGAsJSONSimpleLoader__m_toPoints_1__pO%(this%, p_pointVector%)
     Return 0
 End Function
 Function SVGAsJSONSimpleLoader__s_main_1__pA%(p_args%)
-    Local l_args%, l_svgAsJson%, l_points%, l_stringBuilder%, l_size%, l_index%, jfirst_N75695%
-    Local l_size2%, l_index2%, jfirst_N75761%
+    Local l_args%, l_svgAsJson%, l_points%, l_stringBuilder%, l_size%, l_index%, jfirst_N75709%
+    Local l_size2%, l_index2%, jfirst_N75775%
     SVGAsJSONSimpleLoader__clinit()
     l_args = p_args
     l_svgAsJson = jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jls_3cf43a2813aedc9b), jr_str(jls_fc34eddafc717a0b)), jr_str(jls_cfdec9663c68526f)), jr_str(jls_b2c4b9ace47af99f)), jr_str(jls_026a98dc5d9092a3)), jr_str(jls_96543a046db70112)), jr_str(jls_21f53a14ead3d8d1)), jr_str(jls_da3b239ad9a693ee)), jr_str(jls_8286bd7d3962b55b)), jr_str(jls_573b3a0bed59205d))
@@ -581,12 +581,12 @@ Function SVGAsJSONSimpleLoader__s_main_1__pA%(p_args%)
     EndIf
     l_size = jr_alen(l_points)
     l_index = 0
-    jfirst_N75695 = 1
+    jfirst_N75709 = 1
     Repeat
-        If (Not jfirst_N75695) Then
+        If (Not jfirst_N75709) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75695 = 0
+        jfirst_N75709 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -595,12 +595,12 @@ Function SVGAsJSONSimpleLoader__s_main_1__pA%(p_args%)
             Exit
         EndIf
         l_index2 = 0
-        jfirst_N75761 = 1
+        jfirst_N75775 = 1
         Repeat
-            If (Not jfirst_N75761) Then
+            If (Not jfirst_N75775) Then
                 l_index2 = (l_index2 + 1)
             EndIf
-            jfirst_N75761 = 0
+            jfirst_N75775 = 0
             If (Not (l_index2 < l_size2)) Then
                 Exit
             EndIf

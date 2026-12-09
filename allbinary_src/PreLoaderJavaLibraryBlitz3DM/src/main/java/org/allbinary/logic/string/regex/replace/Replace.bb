@@ -135,7 +135,7 @@ Function Replace__m_all_1__pS%(this%, p_replace%)
 End Function
 Function Replace__m_upTo_2__pSI%(this%, p_replace%, p_total%)
     Local l_replace%, l_total%, l_newStringBuffer%, l_totalNumberOfReplaces%, l_keys%, l_values%
-    Local l_keyArray%, l_size%, l_index2%, jfirst_N70822%, l_foundTotal%, l_index%, l_nextKey%
+    Local l_keyArray%, l_size%, l_index2%, jfirst_N70836%, l_foundTotal%, l_index%, l_nextKey%
     Local l_end%, l_nextSecondKey%, l_begin2%, l_begin%, l_end2%
     l_replace = p_replace
     l_total = p_total
@@ -152,12 +152,12 @@ Function Replace__m_upTo_2__pSI%(this%, p_replace%, p_total%)
     EndIf
     l_size = jr_alen(l_keyArray)
     l_index2 = 0
-    jfirst_N70822 = 1
+    jfirst_N70836 = 1
     Repeat
-        If (Not jfirst_N70822) Then
+        If (Not jfirst_N70836) Then
             l_index2 = (l_index2 + 1)
         EndIf
-        jfirst_N70822 = 0
+        jfirst_N70836 = 0
         If (Not (l_index2 < l_size)) Then
             Exit
         EndIf
@@ -289,7 +289,7 @@ Function Replace__m_upTo_2__pSI%(this%, p_replace%, p_total%)
 End Function
 Function Replace__m_line_1__pS%(this%, p_replace%)
     Local l_replace%, l_newStringBuffer%, l_totalNumberOfReplaces%, l_key%, l_value%, l_keyArray%
-    Local l_size%, l_index2%, jfirst_N72830%, l_index%, l_begin%, l_end%
+    Local l_size%, l_index2%, jfirst_N72844%, l_index%, l_begin%, l_end%
     l_replace = p_replace
     l_newStringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -304,12 +304,12 @@ Function Replace__m_line_1__pS%(this%, p_replace%)
     EndIf
     l_size = jr_alen(l_keyArray)
     l_index2 = 0
-    jfirst_N72830 = 1
+    jfirst_N72844 = 1
     Repeat
-        If (Not jfirst_N72830) Then
+        If (Not jfirst_N72844) Then
             l_index2 = (l_index2 + 1)
         EndIf
-        jfirst_N72830 = 0
+        jfirst_N72844 = 0
         If (Not (l_index2 < l_size)) Then
             Exit
         EndIf

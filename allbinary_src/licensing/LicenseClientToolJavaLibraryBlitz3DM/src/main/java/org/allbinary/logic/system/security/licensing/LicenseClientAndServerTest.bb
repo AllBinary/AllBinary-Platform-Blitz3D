@@ -24,7 +24,7 @@ Function LicenseClientAndServerTest__initFields%(this%)
     Return 0
 End Function
 Function LicenseClientAndServerTest__init_1%(this%, p_options%)
-    Local l_options%, l_index%, jfirst_N69568%, l_file%, l_reader%, l_lineNumberReader%
+    Local l_options%, l_index%, jfirst_N69582%, l_file%, l_reader%, l_lineNumberReader%
     l_options = p_options
     Object__init_0(this)
     If (jexc <> 0) Then
@@ -36,12 +36,12 @@ Function LicenseClientAndServerTest__init_1%(this%, p_options%)
         Return 0
     EndIf
     l_index = 1
-    jfirst_N69568 = 1
+    jfirst_N69582 = 1
     Repeat
-        If (Not jfirst_N69568) Then
+        If (Not jfirst_N69582) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69568 = 0
+        jfirst_N69582 = 0
         If (Not (l_index < jr_alen(l_options))) Then
             Exit
         EndIf
@@ -92,7 +92,7 @@ Function LicenseClientAndServerTest__new_1%(p_options%)
 End Function
 Function LicenseClientAndServerTest__m_test_0%(this%)
     Local l_stringBuffer%, l_list%, l_TESTING%, l_PROCESSING%, l_END%, l_RESULT%, l_size%, l_index%
-    Local jfirst_N70317%, l_serverName%, l_licenseInitInfo%, l_abeClientInformation%, l_xmlRpcAbeLicenseClient%
+    Local jfirst_N70331%, l_serverName%, l_licenseInitInfo%, l_abeClientInformation%, l_xmlRpcAbeLicenseClient%
     Local l_abeLicenseInterface%, jt_0%, l_e%, jt_1%
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -112,12 +112,12 @@ Function LicenseClientAndServerTest__m_test_0%(this%)
             Exit
         EndIf
         l_index = 0
-        jfirst_N70317 = 1
+        jfirst_N70331 = 1
         Repeat
-            If (Not jfirst_N70317) Then
+            If (Not jfirst_N70331) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N70317 = 0
+            jfirst_N70331 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

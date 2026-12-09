@@ -60,7 +60,7 @@ Function GenericViewTag__m_setFile_1__pS%(this%, p_value%)
     Local l_value%
     l_value = p_value
     GenericViewTag__uset_file(this, l_value)
-    jm_put_2__hUS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this))
+    jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

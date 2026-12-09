@@ -33,7 +33,7 @@ Function SetLicenseInitInfo__initFields%(this%)
     Return 0
 End Function
 Function SetLicenseInitInfo__init_1%(this%, p_options%)
-    Local l_options%, l_index%, jfirst_N68790%
+    Local l_options%, l_index%, jfirst_N68804%
     l_options = p_options
     Object__init_0(this)
     If (jexc <> 0) Then
@@ -45,12 +45,12 @@ Function SetLicenseInitInfo__init_1%(this%, p_options%)
         Return 0
     EndIf
     l_index = 1
-    jfirst_N68790 = 1
+    jfirst_N68804 = 1
     Repeat
-        If (Not jfirst_N68790) Then
+        If (Not jfirst_N68804) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N68790 = 0
+        jfirst_N68804 = 0
         If (Not (l_index < jr_alen(l_options))) Then
             Exit
         EndIf

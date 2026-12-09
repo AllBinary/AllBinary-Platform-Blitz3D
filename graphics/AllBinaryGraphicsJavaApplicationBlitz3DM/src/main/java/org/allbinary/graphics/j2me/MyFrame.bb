@@ -1105,7 +1105,7 @@ Function MyFrame__m_jMenuItem1ActionPerformed_1__pO%(this%, p_evt%)
     Return 0
 End Function
 Function MyFrame__m_onFiles_1__pA%(this%, p_files%)
-    Local l_files%, l_index%, jfirst_N92139%, l_document%, l_workAreaJPanel%, jt_0%, l_e%
+    Local l_files%, l_index%, jfirst_N92153%, l_document%, l_workAreaJPanel%, jt_0%, l_e%
     l_files = p_files
     Repeat
         jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str(jls_484690e97d96c0b3), jr_strOf(l_files)), this, jr_str(jls_e48a6e75a07eae4a))
@@ -1113,12 +1113,12 @@ Function MyFrame__m_onFiles_1__pA%(this%, p_files%)
             Exit
         EndIf
         l_index = 0
-        jfirst_N92139 = 1
+        jfirst_N92153 = 1
         Repeat
-            If (Not jfirst_N92139) Then
+            If (Not jfirst_N92153) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N92139 = 0
+            jfirst_N92153 = 0
             If (Not (l_index < jr_alen(l_files))) Then
                 Exit
             EndIf
@@ -1335,18 +1335,18 @@ Function MyFrame__m_getSelectedWorkArea_0%(this%)
     Return 0
 End Function
 Function MyFrame__m_updateSelectedWorkArea_0%(this%)
-    Local l_numberOfTabs%, l_index%, jfirst_N94482%, l_workAreaJPanel%
+    Local l_numberOfTabs%, l_index%, jfirst_N94496%, l_workAreaJPanel%
     l_numberOfTabs = jm_getTabCount_0(MyFrame__uget_jTabbedPane(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = 0
-    jfirst_N94482 = 1
+    jfirst_N94496 = 1
     Repeat
-        If (Not jfirst_N94482) Then
+        If (Not jfirst_N94496) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N94482 = 0
+        jfirst_N94496 = 0
         If (Not (l_index < l_numberOfTabs)) Then
             Exit
         EndIf

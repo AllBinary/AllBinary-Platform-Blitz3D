@@ -85,7 +85,7 @@ Function TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO%(this%, 
     EndIf
     If jt_1 Then
         Return BasicGenerator__new_0()
-    ElseIf (jm_compareTo_1__hU(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0) Then
+    ElseIf (jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0) Then
         Return StoreFileGenerator__new_1(l_transformInfoInterface)
     Else
         jthrow(Exception__new_1(jr_str(jls_a871dd9e5341f69d)))

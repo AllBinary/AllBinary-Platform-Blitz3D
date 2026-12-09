@@ -72,7 +72,7 @@ Function PrintLicenseInitInfo__m_getLicenseInitInfo_0%(this%)
     Return 0
 End Function
 Function PrintLicenseInitInfo__m_printInitInfo_0%(this%)
-    Local l_licenseInitInfo%, l_list%, l_size%, l_index%, jfirst_N68497%, jt_0%, l_e%
+    Local l_licenseInitInfo%, l_list%, l_size%, l_index%, jfirst_N68511%, jt_0%, l_e%
     Repeat
         l_licenseInitInfo = jm_getLicenseInitInfo_0(this)
         If (jexc <> 0) Then
@@ -91,12 +91,12 @@ Function PrintLicenseInitInfo__m_printInitInfo_0%(this%)
             Exit
         EndIf
         l_index = 0
-        jfirst_N68497 = 1
+        jfirst_N68511 = 1
         Repeat
-            If (Not jfirst_N68497) Then
+            If (Not jfirst_N68511) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N68497 = 0
+            jfirst_N68511 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

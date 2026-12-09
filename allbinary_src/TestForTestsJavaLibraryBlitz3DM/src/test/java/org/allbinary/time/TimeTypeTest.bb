@@ -62,7 +62,7 @@ Function TimeTypeTest__s_millisForHourLocal_1__pI%(p_hour%)
     Return 0
 End Function
 Function TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0%(this%)
-    Local jt_0%, jiterable_N67050%, jiterator_N67050%, jt_1%, l_h%, l_util%
+    Local jt_0%, jiterable_N67060%, jiterator_N67060%, jt_1%, l_h%, l_util%
     jt_0 = jr_newArray(6)
     jr_aput(jt_0, 0, 0)
     jr_aput(jt_0, 1, 1)
@@ -70,15 +70,15 @@ Function TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0%(this%)
     jr_aput(jt_0, 3, 3)
     jr_aput(jt_0, 4, 4)
     jr_aput(jt_0, 5, 5)
-    jiterable_N67050 = jt_0
-    jiterator_N67050 = jm_iterator_0(jiterable_N67050)
+    jiterable_N67060 = jt_0
+    jiterator_N67060 = jm_iterator_0(jiterable_N67060)
     Repeat
         jt_1 = (jexc = 0)
         If jt_1 Then
-            jt_1 = (jm_hasNext_0(jiterator_N67050) <> 0)
+            jt_1 = (jm_hasNext_0(jiterator_N67060) <> 0)
         EndIf
         If Not jt_1 Then Exit
-        l_h = jm_next_0(jiterator_N67050)
+        l_h = jm_next_0(jiterator_N67060)
         l_util = TestableTimeTypeUtil__new_1(l_h)
         If (jexc <> 0) Then
             Exit
@@ -95,22 +95,22 @@ Function TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0%(this%)
     Return 0
 End Function
 Function TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0%(this%)
-    Local jt_0%, jiterable_N67272%, jiterator_N67272%, jt_1%, l_h%, l_util%
+    Local jt_0%, jiterable_N67282%, jiterator_N67282%, jt_1%, l_h%, l_util%
     jt_0 = jr_newArray(5)
     jr_aput(jt_0, 0, 19)
     jr_aput(jt_0, 1, 20)
     jr_aput(jt_0, 2, 21)
     jr_aput(jt_0, 3, 22)
     jr_aput(jt_0, 4, 23)
-    jiterable_N67272 = jt_0
-    jiterator_N67272 = jm_iterator_0(jiterable_N67272)
+    jiterable_N67282 = jt_0
+    jiterator_N67282 = jm_iterator_0(jiterable_N67282)
     Repeat
         jt_1 = (jexc = 0)
         If jt_1 Then
-            jt_1 = (jm_hasNext_0(jiterator_N67272) <> 0)
+            jt_1 = (jm_hasNext_0(jiterator_N67282) <> 0)
         EndIf
         If Not jt_1 Then Exit
-        l_h = jm_next_0(jiterator_N67272)
+        l_h = jm_next_0(jiterator_N67282)
         l_util = TestableTimeTypeUtil__new_1(l_h)
         If (jexc <> 0) Then
             Exit
@@ -127,19 +127,19 @@ Function TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0%(this%)
     Return 0
 End Function
 Function TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0%(this%)
-    Local jt_0%, jiterable_N67490%, jiterator_N67490%, jt_1%, l_h%, l_util%
+    Local jt_0%, jiterable_N67500%, jiterator_N67500%, jt_1%, l_h%, l_util%
     jt_0 = jr_newArray(2)
     jr_aput(jt_0, 0, 6)
     jr_aput(jt_0, 1, 18)
-    jiterable_N67490 = jt_0
-    jiterator_N67490 = jm_iterator_0(jiterable_N67490)
+    jiterable_N67500 = jt_0
+    jiterator_N67500 = jm_iterator_0(jiterable_N67500)
     Repeat
         jt_1 = (jexc = 0)
         If jt_1 Then
-            jt_1 = (jm_hasNext_0(jiterator_N67490) <> 0)
+            jt_1 = (jm_hasNext_0(jiterator_N67500) <> 0)
         EndIf
         If Not jt_1 Then Exit
-        l_h = jm_next_0(jiterator_N67490)
+        l_h = jm_next_0(jiterator_N67500)
         l_util = TestableTimeTypeUtil__new_1(l_h)
         If (jexc <> 0) Then
             Exit
@@ -177,7 +177,7 @@ Function TimeTypeTest__m_getNightOrDay_returns_expected_label_0%(this%)
     Return 0
 End Function
 Function TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0%(this%)
-    Local l_util%, jt_0%, jiterable_N67978%, jiterator_N67978%, jt_1%, l_h%, l_millis%
+    Local l_util%, jt_0%, jiterable_N67988%, jiterator_N67988%, jt_1%, l_h%, l_millis%
     l_util = TimeTypeUtil__new_0()
     If (jexc <> 0) Then
         Return 0
@@ -188,15 +188,15 @@ Function TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0%(this%
     jr_aput(jt_0, 2, 12)
     jr_aput(jt_0, 3, 18)
     jr_aput(jt_0, 4, 23)
-    jiterable_N67978 = jt_0
-    jiterator_N67978 = jm_iterator_0(jiterable_N67978)
+    jiterable_N67988 = jt_0
+    jiterator_N67988 = jm_iterator_0(jiterable_N67988)
     Repeat
         jt_1 = (jexc = 0)
         If jt_1 Then
-            jt_1 = (jm_hasNext_0(jiterator_N67978) <> 0)
+            jt_1 = (jm_hasNext_0(jiterator_N67988) <> 0)
         EndIf
         If Not jt_1 Then Exit
-        l_h = jm_next_0(jiterator_N67978)
+        l_h = jm_next_0(jiterator_N67988)
         l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
         If (jexc <> 0) Then
             Exit
@@ -213,8 +213,8 @@ Function TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0%(this%
     Return 0
 End Function
 Function TimeTypeTest__m_isNight_long_expected_ranges_0%(this%)
-    Local l_util%, jt_0%, jiterable_N68254%, jiterator_N68254%, jt_1%, l_h%, l_millis%, jt_2%
-    Local jiterable_N68470%, jiterator_N68470%, jt_3%
+    Local l_util%, jt_0%, jiterable_N68264%, jiterator_N68264%, jt_1%, l_h%, l_millis%, jt_2%
+    Local jiterable_N68480%, jiterator_N68480%, jt_3%
     l_util = TimeTypeUtil__new_0()
     If (jexc <> 0) Then
         Return 0
@@ -231,15 +231,15 @@ Function TimeTypeTest__m_isNight_long_expected_ranges_0%(this%)
     jr_aput(jt_0, 8, 21)
     jr_aput(jt_0, 9, 22)
     jr_aput(jt_0, 10, 23)
-    jiterable_N68254 = jt_0
-    jiterator_N68254 = jm_iterator_0(jiterable_N68254)
+    jiterable_N68264 = jt_0
+    jiterator_N68264 = jm_iterator_0(jiterable_N68264)
     Repeat
         jt_1 = (jexc = 0)
         If jt_1 Then
-            jt_1 = (jm_hasNext_0(jiterator_N68254) <> 0)
+            jt_1 = (jm_hasNext_0(jiterator_N68264) <> 0)
         EndIf
         If Not jt_1 Then Exit
-        l_h = jm_next_0(jiterator_N68254)
+        l_h = jm_next_0(jiterator_N68264)
         l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
         If (jexc <> 0) Then
             Exit
@@ -257,15 +257,15 @@ Function TimeTypeTest__m_isNight_long_expected_ranges_0%(this%)
     jr_aput(jt_2, 1, 7)
     jr_aput(jt_2, 2, 12)
     jr_aput(jt_2, 3, 18)
-    jiterable_N68470 = jt_2
-    jiterator_N68470 = jm_iterator_0(jiterable_N68470)
+    jiterable_N68480 = jt_2
+    jiterator_N68480 = jm_iterator_0(jiterable_N68480)
     Repeat
         jt_3 = (jexc = 0)
         If jt_3 Then
-            jt_3 = (jm_hasNext_0(jiterator_N68470) <> 0)
+            jt_3 = (jm_hasNext_0(jiterator_N68480) <> 0)
         EndIf
         If Not jt_3 Then Exit
-        l_h = jm_next_0(jiterator_N68470)
+        l_h = jm_next_0(jiterator_N68480)
         l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
         If (jexc <> 0) Then
             Exit
@@ -307,7 +307,7 @@ Function TimeTypeTest__m_getNightOrDay_long_consistency_0%(this%)
     Return 0
 End Function
 Function TimeTypeTest__m_boundaries_day_for_long_based_api_0%(this%)
-    Local l_util%, jt_0%, jiterable_N69042%, jiterator_N69042%, jt_1%, l_h%, l_millis%
+    Local l_util%, jt_0%, jiterable_N69052%, jiterator_N69052%, jt_1%, l_h%, l_millis%
     l_util = TimeTypeUtil__new_0()
     If (jexc <> 0) Then
         Return 0
@@ -315,15 +315,15 @@ Function TimeTypeTest__m_boundaries_day_for_long_based_api_0%(this%)
     jt_0 = jr_newArray(2)
     jr_aput(jt_0, 0, 6)
     jr_aput(jt_0, 1, 18)
-    jiterable_N69042 = jt_0
-    jiterator_N69042 = jm_iterator_0(jiterable_N69042)
+    jiterable_N69052 = jt_0
+    jiterator_N69052 = jm_iterator_0(jiterable_N69052)
     Repeat
         jt_1 = (jexc = 0)
         If jt_1 Then
-            jt_1 = (jm_hasNext_0(jiterator_N69042) <> 0)
+            jt_1 = (jm_hasNext_0(jiterator_N69052) <> 0)
         EndIf
         If Not jt_1 Then Exit
-        l_h = jm_next_0(jiterator_N69042)
+        l_h = jm_next_0(jiterator_N69052)
         l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
         If (jexc <> 0) Then
             Exit

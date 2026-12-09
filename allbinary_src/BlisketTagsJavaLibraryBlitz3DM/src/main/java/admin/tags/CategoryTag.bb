@@ -177,7 +177,7 @@ Function CategoryTag__m_doStartTag_0%(this%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                If (jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0) Then
+                If (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0) Then
                     l_output = jm_viewCategory_0(this)
                     If (jexc <> 0) Then
                         Exit
@@ -188,7 +188,7 @@ Function CategoryTag__m_doStartTag_0%(this%)
                             Exit
                         EndIf
                     EndIf
-                ElseIf (jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0) Then
+                ElseIf (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0) Then
                     l_output = jm_viewCategories_0(this)
                     If (jexc <> 0) Then
                         Exit

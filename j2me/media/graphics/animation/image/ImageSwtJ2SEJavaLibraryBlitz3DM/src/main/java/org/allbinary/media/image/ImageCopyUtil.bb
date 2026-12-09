@@ -417,8 +417,8 @@ End Function
 Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_canvasScale%, p_resize%)
     Local l_originalImage%, l_canvasScale%, l_resize%, l_newWidth%, l_newHeight%, l_image%, l_originalImageData%
     Local l_mutableImage2%, l_halfWidthDelta%, l_halfHeightDelta%, l_originalPixelArray%, l_newPixelArray%
-    Local l_width%, l_height%, l_i%, jfirst_N91542%, l_index%, jfirst_N91692%, l_index2%, jfirst_N91700%
-    Local l_originalImmutableImage%, jfirst_N90388%, jfirst_N90538%, jfirst_N90546%
+    Local l_width%, l_height%, l_i%, jfirst_N91548%, l_index%, jfirst_N91698%, l_index2%, jfirst_N91706%
+    Local l_originalImmutableImage%, jfirst_N90394%, jfirst_N90544%, jfirst_N90552%
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
     l_resize = p_resize
@@ -480,12 +480,12 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
             Return 0
         EndIf
         l_i = 0
-        jfirst_N91542 = 1
+        jfirst_N91548 = 1
         Repeat
-            If (Not jfirst_N91542) Then
+            If (Not jfirst_N91548) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N91542 = 0
+            jfirst_N91548 = 0
             If (Not (l_i < l_height)) Then
                 Exit
             EndIf
@@ -498,22 +498,22 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
             Return 0
         EndIf
         l_index = l_halfWidthDelta
-        jfirst_N91692 = 1
+        jfirst_N91698 = 1
         Repeat
-            If (Not jfirst_N91692) Then
+            If (Not jfirst_N91698) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N91692 = 0
+            jfirst_N91698 = 0
             If (Not (l_index < l_width)) Then
                 Exit
             EndIf
             l_index2 = l_halfHeightDelta
-            jfirst_N91700 = 1
+            jfirst_N91706 = 1
             Repeat
-                If (Not jfirst_N91700) Then
+                If (Not jfirst_N91706) Then
                     l_index2 = (l_index2 + 1)
                 EndIf
-                jfirst_N91700 = 0
+                jfirst_N91706 = 0
                 If (Not (l_index2 < l_height)) Then
                     Exit
                 EndIf
@@ -565,12 +565,12 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
             Return 0
         EndIf
         l_i = 0
-        jfirst_N90388 = 1
+        jfirst_N90394 = 1
         Repeat
-            If (Not jfirst_N90388) Then
+            If (Not jfirst_N90394) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N90388 = 0
+            jfirst_N90394 = 0
             If (Not (l_i < l_height)) Then
                 Exit
             EndIf
@@ -583,22 +583,22 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
             Return 0
         EndIf
         l_index = l_halfWidthDelta
-        jfirst_N90538 = 1
+        jfirst_N90544 = 1
         Repeat
-            If (Not jfirst_N90538) Then
+            If (Not jfirst_N90544) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N90538 = 0
+            jfirst_N90544 = 0
             If (Not (l_index < l_width)) Then
                 Exit
             EndIf
             l_index2 = l_halfHeightDelta
-            jfirst_N90546 = 1
+            jfirst_N90552 = 1
             Repeat
-                If (Not jfirst_N90546) Then
+                If (Not jfirst_N90552) Then
                     l_index2 = (l_index2 + 1)
                 EndIf
-                jfirst_N90546 = 0
+                jfirst_N90552 = 0
                 If (Not (l_index2 < l_height)) Then
                     Exit
                 EndIf

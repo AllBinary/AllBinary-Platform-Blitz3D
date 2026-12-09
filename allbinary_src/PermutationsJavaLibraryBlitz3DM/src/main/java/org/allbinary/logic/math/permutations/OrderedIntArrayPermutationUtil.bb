@@ -121,17 +121,17 @@ Function OrderedIntArrayPermutationUtil__m_swap_3__pAII%(this%, p_data%, p_a%, p
     Return 0
 End Function
 Function OrderedIntArrayPermutationUtil__m_factorial_1__pI%(this%, p_dataLength%)
-    Local l_dataLength%, l_temp%, l_i%, jfirst_N67690%
+    Local l_dataLength%, l_temp%, l_i%, jfirst_N67704%
     l_dataLength = p_dataLength
     l_temp = 1
     If (l_dataLength > 1) Then
         l_i = 1
-        jfirst_N67690 = 1
+        jfirst_N67704 = 1
         Repeat
-            If (Not jfirst_N67690) Then
+            If (Not jfirst_N67704) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N67690 = 0
+            jfirst_N67704 = 0
             If (Not (l_i <= l_dataLength)) Then
                 Exit
             EndIf
@@ -143,7 +143,7 @@ Function OrderedIntArrayPermutationUtil__m_factorial_1__pI%(this%, p_dataLength%
     Return 0
 End Function
 Function OrderedIntArrayPermutationUtil__m_generate_2__pAO%(this%, p_data%, p_visitor%)
-    Local l_data%, l_visitor%, l_iterations%, l_count%, jfirst_N67980%
+    Local l_data%, l_visitor%, l_iterations%, l_count%, jfirst_N67994%
     l_data = p_data
     l_visitor = p_visitor
     l_iterations = jm_factorial_1__hI(this, jr_alen(l_data))
@@ -159,12 +159,12 @@ Function OrderedIntArrayPermutationUtil__m_generate_2__pAO%(this%, p_data%, p_vi
         Return 0
     EndIf
     l_count = 0
-    jfirst_N67980 = 1
+    jfirst_N67994 = 1
     Repeat
-        If (Not jfirst_N67980) Then
+        If (Not jfirst_N67994) Then
             l_count = (l_count + 1)
         EndIf
-        jfirst_N67980 = 0
+        jfirst_N67994 = 0
         If (Not (l_count < (l_iterations - 1))) Then
             Exit
         EndIf
@@ -188,7 +188,7 @@ Function OrderedIntArrayPermutationUtil__m_generate_2__pAO%(this%, p_data%, p_vi
     Return 0
 End Function
 Function OrderedIntArrayPermutationUtil__s_main_1__pA%(p_args%)
-    Local l_args%, l_TOTAL%, l_data%, l_i%, jfirst_N68316%, l_permutationVisitor%, l_ORIGINAL_DATA_LABEL%
+    Local l_args%, l_TOTAL%, l_data%, l_i%, jfirst_N68330%, l_permutationVisitor%, l_ORIGINAL_DATA_LABEL%
     OrderedIntArrayPermutationUtil__clinit()
     l_args = p_args
     l_TOTAL = 3
@@ -197,12 +197,12 @@ Function OrderedIntArrayPermutationUtil__s_main_1__pA%(p_args%)
         Return 0
     EndIf
     l_i = 0
-    jfirst_N68316 = 1
+    jfirst_N68330 = 1
     Repeat
-        If (Not jfirst_N68316) Then
+        If (Not jfirst_N68330) Then
             l_i = (l_i + 1)
         EndIf
-        jfirst_N68316 = 0
+        jfirst_N68330 = 0
         If (Not (l_i < l_TOTAL)) Then
             Exit
         EndIf

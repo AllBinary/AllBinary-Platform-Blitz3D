@@ -34,7 +34,7 @@ Function OrderHelper__init_2%(this%, p_propertiesHashMap%, p_pageContext%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_storeName = jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    l_storeName = jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     EndIf

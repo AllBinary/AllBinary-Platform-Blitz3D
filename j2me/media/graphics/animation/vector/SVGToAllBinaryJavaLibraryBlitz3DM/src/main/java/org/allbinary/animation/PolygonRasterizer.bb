@@ -54,7 +54,7 @@ Function PolygonRasterizer__s_getInstance_0%()
 End Function
 Function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII%(this%, p_svgPath%, p_pathX%, p_pathY%, p_pixelBuffer%, p_width%, p_height%)
     Local l_svgPath%, l_pathX%, l_pathY%, l_pixelBuffer%, l_width%, l_height%, l_pointCount%
-    Local l_i%, jfirst_N66157%
+    Local l_i%, jfirst_N66171%
     l_svgPath = p_svgPath
     l_pathX = p_pathX
     l_pathY = p_pathY
@@ -66,12 +66,12 @@ Function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII%(this%, p_svgPath%, p_pa
         Return 0
     EndIf
     l_i = 0
-    jfirst_N66157 = 1
+    jfirst_N66171 = 1
     Repeat
-        If (Not jfirst_N66157) Then
+        If (Not jfirst_N66171) Then
             l_i = (l_i + 1)
         EndIf
-        jfirst_N66157 = 0
+        jfirst_N66171 = 0
         If (Not (l_i < jr_alen(l_pixelBuffer))) Then
             Exit
         EndIf
@@ -93,10 +93,10 @@ Function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII%(this%, p_svgPath%, p_pa
 End Function
 Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII%(this%, p_polyX%, p_polyY%, p_numPoints%, p_buffer%, p_width%, p_height%, p_colorRGB%)
     Local l_polyX%, l_polyY%, l_numPoints%, l_buffer%, l_width%, l_height%, l_colorRGB%, l_fixedPoint%
-    Local l_x%, l_y%, l_minY%, l_maxY%, l_i%, jfirst_N66767%, l_scanlineX%, l_scanY%, jfirst_N67285%
-    Local l_intersectCount%, jfirst_N67320%, l_next%, l_x1%, l_y1%, l_x2%, l_y2%, l_interX%
-    Local jt_0%, jt_1%, jfirst_N67922%, l_j%, jfirst_N67930%, l_temp%, jfirst_N68281%, l_startX%
-    Local l_endX%, l_rowOffset%, l_pixelX%, jfirst_N68566%
+    Local l_x%, l_y%, l_minY%, l_maxY%, l_i%, jfirst_N66781%, l_scanlineX%, l_scanY%, jfirst_N67299%
+    Local l_intersectCount%, jfirst_N67334%, l_next%, l_x1%, l_y1%, l_x2%, l_y2%, l_interX%
+    Local jt_0%, jt_1%, jfirst_N67936%, l_j%, jfirst_N67944%, l_temp%, jfirst_N68295%, l_startX%
+    Local l_endX%, l_rowOffset%, l_pixelX%, jfirst_N68580%
     l_polyX = p_polyX
     l_polyY = p_polyY
     l_numPoints = p_numPoints
@@ -122,12 +122,12 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII%(this%, p_polyX%, p_polyY%
     l_minY = l_height
     l_maxY = 0
     l_i = 0
-    jfirst_N66767 = 1
+    jfirst_N66781 = 1
     Repeat
-        If (Not jfirst_N66767) Then
+        If (Not jfirst_N66781) Then
             l_i = (l_i + 1)
         EndIf
-        jfirst_N66767 = 0
+        jfirst_N66781 = 0
         If (Not (l_i < l_numPoints)) Then
             Exit
         EndIf
@@ -166,23 +166,23 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII%(this%, p_polyX%, p_polyY%
         Return 0
     EndIf
     l_scanY = l_minY
-    jfirst_N67285 = 1
+    jfirst_N67299 = 1
     Repeat
-        If (Not jfirst_N67285) Then
+        If (Not jfirst_N67299) Then
             l_scanY = (l_scanY + 1)
         EndIf
-        jfirst_N67285 = 0
+        jfirst_N67299 = 0
         If (Not (l_scanY <= l_maxY)) Then
             Exit
         EndIf
         l_intersectCount = 0
         l_i = 0
-        jfirst_N67320 = 1
+        jfirst_N67334 = 1
         Repeat
-            If (Not jfirst_N67320) Then
+            If (Not jfirst_N67334) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N67320 = 0
+            jfirst_N67334 = 0
             If (Not (l_i < l_numPoints)) Then
                 Exit
             EndIf
@@ -214,22 +214,22 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII%(this%, p_polyX%, p_polyY%
             Exit
         EndIf
         l_i = 0
-        jfirst_N67922 = 1
+        jfirst_N67936 = 1
         Repeat
-            If (Not jfirst_N67922) Then
+            If (Not jfirst_N67936) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N67922 = 0
+            jfirst_N67936 = 0
             If (Not (l_i < (l_intersectCount - 1))) Then
                 Exit
             EndIf
             l_j = (l_i + 1)
-            jfirst_N67930 = 1
+            jfirst_N67944 = 1
             Repeat
-                If (Not jfirst_N67930) Then
+                If (Not jfirst_N67944) Then
                     l_j = (l_j + 1)
                 EndIf
-                jfirst_N67930 = 0
+                jfirst_N67944 = 0
                 If (Not (l_j < l_intersectCount)) Then
                     Exit
                 EndIf
@@ -256,12 +256,12 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII%(this%, p_polyX%, p_polyY%
             Exit
         EndIf
         l_i = 0
-        jfirst_N68281 = 1
+        jfirst_N68295 = 1
         Repeat
-            If (Not jfirst_N68281) Then
+            If (Not jfirst_N68295) Then
                 l_i = (l_i + 2)
             EndIf
-            jfirst_N68281 = 0
+            jfirst_N68295 = 0
             If (Not (l_i < l_intersectCount)) Then
                 Exit
             EndIf
@@ -284,12 +284,12 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII%(this%, p_polyX%, p_polyY%
             EndIf
             l_rowOffset = (l_scanY * l_width)
             l_pixelX = l_startX
-            jfirst_N68566 = 1
+            jfirst_N68580 = 1
             Repeat
-                If (Not jfirst_N68566) Then
+                If (Not jfirst_N68580) Then
                     l_pixelX = (l_pixelX + 1)
                 EndIf
-                jfirst_N68566 = 0
+                jfirst_N68580 = 0
                 If (Not (l_pixelX <= l_endX)) Then
                     Exit
                 EndIf

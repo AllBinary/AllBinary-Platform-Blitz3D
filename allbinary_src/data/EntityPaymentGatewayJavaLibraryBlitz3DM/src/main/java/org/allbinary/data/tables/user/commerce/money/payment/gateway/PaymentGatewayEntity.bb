@@ -516,7 +516,7 @@ Function PaymentGatewayEntity__m_createTableStatement_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hU(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    jm_append_1__hS(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     EndIf

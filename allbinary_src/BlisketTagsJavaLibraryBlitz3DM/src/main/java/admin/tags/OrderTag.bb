@@ -175,7 +175,7 @@ Function OrderTag__m_doStartTag_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_put_2__hUS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this))
+            jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this))
             If (jexc <> 0) Then
                 Exit
             EndIf

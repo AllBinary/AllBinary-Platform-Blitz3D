@@ -110,7 +110,7 @@ Function AbFileSystem__m_readAsString_1__pS%(this%, p_fileName%)
     Return 0
 End Function
 Function AbFileSystem__m_readAsString_2__pSA%(this%, p_fileName%, p_bytes%)
-    Local l_fileName%, l_bytes%, l_closeable%, l_idFile%, l_size%, jt_0%, l_e%, jsave_N70581%
+    Local l_fileName%, l_bytes%, l_closeable%, l_idFile%, l_size%, jt_0%, l_e%, jsave_N70595%
     l_fileName = p_fileName
     l_bytes = p_bytes
     l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
@@ -144,14 +144,14 @@ Function AbFileSystem__m_readAsString_2__pSA%(this%, p_fileName%, p_bytes%)
             Return 0
         EndIf
     EndIf
-    jsave_N70581 = jexc
+    jsave_N70595 = jexc
     jexc = 0
     jm_close_1__hO(this, l_closeable)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N70581
+        jexc = jsave_N70595
     EndIf
     If (jexc <> 0) Then
         Return 0

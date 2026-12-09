@@ -56,7 +56,7 @@ Function HtmlLengthInput__m_setMaxLength_1__pO%(this%, p_length%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), jr_alen(this))
+    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_length(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

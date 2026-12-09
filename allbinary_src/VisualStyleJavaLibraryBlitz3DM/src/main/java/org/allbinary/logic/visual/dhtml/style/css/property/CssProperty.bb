@@ -68,7 +68,7 @@ Function CssProperty__init_b_1%(this%, p_node%)
             Return 0
         EndIf
     EndIf
-    l_propertyValuesNode = DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
+    l_propertyValuesNode = DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
     If (jexc <> 0) Then
         Return 0
     EndIf

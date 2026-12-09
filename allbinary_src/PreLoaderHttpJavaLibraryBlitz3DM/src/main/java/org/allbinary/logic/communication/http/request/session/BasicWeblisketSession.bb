@@ -122,7 +122,7 @@ End Function
 Function BasicWeblisketSession__m_setStoreName_1__pS%(this%, p_value%)
     Local l_value%
     l_value = p_value
-    jm_setAttribute_2__hUS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
+    jm_setAttribute_2__hSS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -165,7 +165,7 @@ Function BasicWeblisketSession__m_getTimeout_0%(this%)
     Return 0
 End Function
 Function BasicWeblisketSession__m_getStoreName_0%(this%)
-    Return jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    Return jm_getAttribute_1__hS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
     Return 0
     Return 0
 End Function

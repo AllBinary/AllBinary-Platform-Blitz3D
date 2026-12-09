@@ -50,7 +50,7 @@ Function WeblisketSession__init_b_2%(this%, p_hashMap%, p_httpServletRequest%)
         Return 0
     EndIf
     If (jm_getStoreName_0(this) = 0) Then
-        jm_setStoreName_1__hO(this, jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+        jm_setStoreName_1__hO(this, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -145,7 +145,7 @@ End Function
 Function WeblisketSession__m_setStoreName_1__pS%(this%, p_value%)
     Local l_value%
     l_value = p_value
-    jm_setAttribute_2__hUS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
+    jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -188,7 +188,7 @@ Function WeblisketSession__m_getTimeout_0%(this%)
     Return 0
 End Function
 Function WeblisketSession__m_getStoreName_0%(this%)
-    Return jm_getAttribute_1__hU(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    Return jm_getAttribute_1__hS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
     Return 0
     Return 0
 End Function
