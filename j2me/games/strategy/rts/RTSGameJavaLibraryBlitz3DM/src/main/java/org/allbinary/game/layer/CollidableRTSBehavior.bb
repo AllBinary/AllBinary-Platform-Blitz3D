@@ -45,13 +45,13 @@ Function CollidableRTSBehavior__m_isCollision_2__pOO%(this%, p_ownerLayer%, p_co
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)) Then
     ElseIf (l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)) Then
-        Return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        Return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
     Else
         jt_0 = (jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer))
         If Not jt_0 Then
@@ -83,18 +83,18 @@ Function CollidableRTSBehavior__m_collide_2__pOO%(this%, p_ownerLayer%, p_collid
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)) Then
     ElseIf (l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)) Then
-        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
     Else
-        jm_collideNone_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -75,7 +75,7 @@ End Function
 Function HealPickedUpLayerInterfaceFactory__m_process_1__pO%(this%, p_sourceLayerInterface%)
     Local l_sourceLayerInterface%
     l_sourceLayerInterface = p_sourceLayerInterface
-    jm_visit_1__hO(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+    jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

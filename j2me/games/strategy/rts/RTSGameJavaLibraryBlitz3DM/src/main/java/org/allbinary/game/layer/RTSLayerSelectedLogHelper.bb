@@ -97,7 +97,7 @@ Function RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_pathsList))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_pathsList))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -128,7 +128,7 @@ Function RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS%(this%, p_associatedAdva
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -395,7 +395,7 @@ Function RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO%(this%, p_associatedAdv
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(jls_940613ce9b30cca8)), jm_toString_1__hO(l_stringUtil, l_pathList))), this, jr_str(jls_eecdda2b12958550))
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGeographicMapCellPosition(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(jls_940613ce9b30cca8)), jm_toString_1__hO__xBasicArrayList(l_stringUtil, l_pathList))), this, jr_str(jls_eecdda2b12958550))
     If (jexc <> 0) Then
         Return 0
     EndIf

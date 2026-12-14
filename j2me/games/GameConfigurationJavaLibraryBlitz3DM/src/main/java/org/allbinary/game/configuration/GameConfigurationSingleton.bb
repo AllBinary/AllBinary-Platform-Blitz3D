@@ -77,7 +77,7 @@ End Function
 Function GameConfigurationSingleton__m_add_1__pO%(this%, p_gameConfiguration%)
     Local l_gameConfiguration%
     l_gameConfiguration = p_gameConfiguration
-    jm_add_1__hO(GameConfigurationSingleton__uget_list(this), l_gameConfiguration)
+    jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration)
     If (jexc <> 0) Then
         Return 0
     EndIf

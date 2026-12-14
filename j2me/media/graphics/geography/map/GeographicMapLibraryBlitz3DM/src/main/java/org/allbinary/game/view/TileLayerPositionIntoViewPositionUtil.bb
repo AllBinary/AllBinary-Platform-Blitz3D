@@ -51,7 +51,7 @@ Function TileLayerPositionIntoViewPositionUtil__s_init_2__pOO%(p_gameCanvasInter
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf

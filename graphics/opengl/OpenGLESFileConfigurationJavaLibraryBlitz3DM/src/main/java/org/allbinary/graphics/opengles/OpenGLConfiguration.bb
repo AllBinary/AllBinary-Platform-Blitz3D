@@ -331,7 +331,7 @@ Function OpenGLConfiguration__m_write_0%(this%)
     EndIf
     jsave_N75197 = jexc
     jexc = 0
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+    jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -453,7 +453,7 @@ Function OpenGLConfiguration__m_update_2__pOZ%(this%, p_gameFeature%, p_colorLoc
     EndIf
     l_modified = 0
     If (l_gameFeature = jgetf_OPENGL(l_openGLFeatureFactory)) Then
-        If (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) Then
+        If (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) Then
             If (jm_isOpenGL_0(this) = 0) Then
                 jm_setOpenGL_1__hZ(this, 1)
                 If (jexc <> 0) Then
@@ -476,9 +476,9 @@ Function OpenGLConfiguration__m_update_2__pOZ%(this%, p_gameFeature%, p_colorLoc
         jt_0 = (l_gameFeature = jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))
     EndIf
     If jt_0 Then
-        If (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) Then
+        If (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) Then
             If (l_gameFeature <> jm_getType_0(this)) Then
-                jm_setType_1__hO(this, l_gameFeature)
+                jm_setType_1__hO__xOpenGLFeature(this, l_gameFeature)
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
@@ -495,9 +495,9 @@ Function OpenGLConfiguration__m_update_2__pOZ%(this%, p_gameFeature%, p_colorLoc
         jt_2 = (l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))
     EndIf
     If jt_2 Then
-        If (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) Then
+        If (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) Then
             If (jm_getImageColor_0(this) <> l_gameFeature) Then
-                jm_setImageColor_1__hO(this, l_gameFeature)
+                jm_setImageColor_1__hO__xOpenGLFeature(this, l_gameFeature)
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
@@ -532,9 +532,9 @@ Function OpenGLConfiguration__m_update_2__pOZ%(this%, p_gameFeature%, p_colorLoc
         jt_4 = (l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))
     EndIf
     If jt_4 Then
-        If (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) Then
+        If (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) Then
             If (jm_getColor_0(this) <> l_gameFeature) Then
-                jm_setColor_1__hO(this, l_gameFeature)
+                jm_setColor_1__hO__xOpenGLFeature(this, l_gameFeature)
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
@@ -547,8 +547,8 @@ Function OpenGLConfiguration__m_update_2__pOZ%(this%, p_gameFeature%, p_colorLoc
         jt_5 = (l_gameFeature = jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))
     EndIf
     If jt_5 Then
-        If (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) Then
-            jm_setVersionSelector_1__hO(this, l_gameFeature)
+        If (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) Then
+            jm_setVersionSelector_1__hO__xOpenGLFeature(this, l_gameFeature)
             If (jexc <> 0) Then
                 Return 0
             EndIf

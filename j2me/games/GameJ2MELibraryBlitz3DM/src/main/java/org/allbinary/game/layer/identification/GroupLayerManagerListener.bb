@@ -277,7 +277,7 @@ Function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI%(this%, p
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        If (jm_isIdInList_2__hIO(this, l_index, l_excludeGroupList) = 0) Then
+        If (jm_isIdInList_2__hIO__xint_BasicArrayList(this, l_index, l_excludeGroupList) = 0) Then
             l_groupSize = jm_getGroupSizeById_1__hI(this, l_index)
             If (jexc <> 0) Then
                 Exit
@@ -298,7 +298,7 @@ Function GroupLayerManagerListener__m_init_1__pI%(this%, p_total%)
     Local l_total%
     l_total = p_total
     While (jm_size_0(GroupLayerManagerListener__uget_list(this)) <= (l_total + 1))
-        jm_add_1__hO(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0())
+        jm_add_1__hO__xBasicArrayListD(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -358,8 +358,8 @@ Function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO%(this%, p_
                 Exit
             EndIf
         EndIf
-        If (jm_contains_1__hO(l_groupList, l_layerInterface) = 0) Then
-            jm_add_1__hO(l_groupList, l_layerInterface)
+        If (jm_contains_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface) = 0) Then
+            jm_add_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -405,7 +405,7 @@ Function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO%(this%, p_
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_remove_1__hO(l_groupList, l_layerInterface)
+        jm_remove_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface)
         If (jexc <> 0) Then
             Exit
         EndIf

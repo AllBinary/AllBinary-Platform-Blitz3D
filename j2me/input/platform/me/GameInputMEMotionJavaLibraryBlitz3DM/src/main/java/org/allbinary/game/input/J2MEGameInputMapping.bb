@@ -45,7 +45,7 @@ Function J2MEGameInputMapping__m_init_1__pO%(this%, p_abeClientInformation%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation)
+    PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -58,7 +58,7 @@ Function J2MEGameInputMapping__m_init_1__pO%(this%, p_abeClientInformation%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_save_1__hO(this, l_abeClientInformation)
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         EndIf

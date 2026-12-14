@@ -39,7 +39,7 @@ Function MotionEventCircularPool__init_1%(this%, p_id%)
         Return 0
     EndIf
     MotionEventCircularPool__initFields(this)
-    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id))
+    jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id))
     If (jexc <> 0) Then
         Return 0
     EndIf

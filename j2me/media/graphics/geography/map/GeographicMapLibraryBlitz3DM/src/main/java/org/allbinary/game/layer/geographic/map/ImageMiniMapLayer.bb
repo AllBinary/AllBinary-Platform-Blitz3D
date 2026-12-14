@@ -70,7 +70,7 @@ Function ImageMiniMapLayer__m_paint_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintDots_1__hO(this, l_graphics)
+    jm_paintDots_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

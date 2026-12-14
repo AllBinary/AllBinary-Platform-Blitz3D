@@ -136,27 +136,27 @@ Function BasicTouchInputFactory__m_init_1__pO%(this%, p_inputToGameKeyMapping%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this))
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this))
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this))
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this))
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this))
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this))
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -200,7 +200,7 @@ Function BasicTouchInputFactory__m_updateAllList_2__pOO%(this%, p_list%, p_input
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping)
+        jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping)
         If (jexc <> 0) Then
             Exit
         EndIf

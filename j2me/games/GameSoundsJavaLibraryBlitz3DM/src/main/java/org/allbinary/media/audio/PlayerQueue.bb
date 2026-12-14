@@ -63,8 +63,8 @@ Function PlayerQueue__m_add_1__pO%(this%, p_sound%)
     Local l_sound%, jt_0%, l_e%
     l_sound = p_sound
     Repeat
-        If (jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound) = 0) Then
-            jm_add_1__hO(PlayerQueue__uget_list(this), l_sound)
+        If (jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound) = 0) Then
+            jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)
             If (jexc <> 0) Then
                 Exit
             EndIf

@@ -34,7 +34,7 @@ Function VectorBaseRotationAnimation__init_4%(this%, p_angleInfo%, p_currentPoin
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -202,7 +202,7 @@ End Function
 Function VectorBaseRotationAnimation__m_setBasicColorP_1__pO%(this%, p_basicColor%)
     Local l_basicColor%
     l_basicColor = p_basicColor
-    RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

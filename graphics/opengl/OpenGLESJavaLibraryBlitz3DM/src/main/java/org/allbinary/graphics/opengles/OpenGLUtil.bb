@@ -137,11 +137,11 @@ Function OpenGLUtil__m_onSurfaceCreated_2__pOO%(this%, p_gl%, p_loadTextures%)
     l_gl = p_gl
     l_loadTextures = p_loadTextures
     Repeat
-        jm_load_1__hO(l_loadTextures, l_gl)
+        jm_load_1__hO__xGL10(l_loadTextures, l_gl)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), l_gl)
+        jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), l_gl)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -184,11 +184,11 @@ Function OpenGLUtil__m_onSurfaceChanged_2__pOO%(this%, p_gl%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_update_1__hO(l_progressCanvas, l_graphics)
+    jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), l_gl)
+    jm_update_1__hO__xGL10((OpenGLImageCacheFactory__s_getInstance_0()), l_gl)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -196,7 +196,7 @@ Function OpenGLUtil__m_onSurfaceChanged_2__pOO%(this%, p_gl%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_set_1__hO(this, l_gl)
+    jm_set_1__hO__xGL10(this, l_gl)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -206,12 +206,12 @@ End Function
 Function OpenGLUtil__m_addImage_1__pO%(this%, p_image%)
     Local l_image%, l_encapsulateImage%
     l_image = p_image
-    l_encapsulateImage = jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this), l_image)
+    l_encapsulateImage = jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(this), l_image)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (l_encapsulateImage <> l_image) Then
-        jm_add_1__hO(OpenGLUtil__uget_list(this), l_encapsulateImage)
+        jm_add_1__hO__xImage(OpenGLUtil__uget_list(this), l_encapsulateImage)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -232,8 +232,8 @@ End Function
 Function OpenGLUtil__m_addRunnable_1__pO%(this%, p_runnable%)
     Local l_runnable%
     l_runnable = p_runnable
-    If (jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable) = 0) Then
-        jm_add_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable)
+    If (jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable) = 0) Then
+        jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -303,7 +303,7 @@ Function OpenGLUtil__m_set_1__pO%(this%, p_gl%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_set_1__hO(l_image, l_gl)
+        jm_set_1__hO__xGL10(l_image, l_gl)
         If (jexc <> 0) Then
             Exit
         EndIf

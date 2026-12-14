@@ -37,7 +37,7 @@ Function TerrainPatrolAI__init_3%(this%, p_hashtable%, p_ownerLayerInterface%, p
         Return 0
     EndIf
     TerrainPatrolAI__initFields(this)
-    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
+    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

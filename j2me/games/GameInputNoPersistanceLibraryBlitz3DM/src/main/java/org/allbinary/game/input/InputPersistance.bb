@@ -45,7 +45,7 @@ Function InputPersistance__m_loadAll_1__pO%(this%, p_abeClientInformation%)
     Local l_abeClientInformation%, l_recordStore%, l_recordEnum%, l_hashtable%, l_stringBuffer%
     Local l_smallIntegerSingletonFactory%, l_id%
     l_abeClientInformation = p_abeClientInformation
-    l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+    l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -80,7 +80,7 @@ Function InputPersistance__m_loadAll_1__pO%(this%, p_abeClientInformation%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_add_1__hO(InputPersistance__uget_valueList(this), l_hashtable)
+        jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -104,18 +104,18 @@ Function InputPersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hash
     Local l_input%, l_inputObjectArray%, l_size%, l_index%, jfirst_N71338%, l_index2%, jfirst_N71463%
     l_abeClientInformation = p_abeClientInformation
     l_hashtable = p_hashtable
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+    l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_gameActionInput = 0
     l_list = 0
     l_input = 0
-    l_inputObjectArray = jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this), l_hashtable)
+    l_inputObjectArray = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable)
     If (jexc <> 0) Then
         Return 0
     EndIf

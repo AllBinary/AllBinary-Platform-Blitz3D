@@ -61,8 +61,8 @@ End Function
 Function ViewPositionEventHandler__m_addListener_1__pO%(this%, p_layerInterface%)
     Local l_layerInterface%
     l_layerInterface = p_layerInterface
-    If (jm_contains_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface) = 0) Then
-        jm_add_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface)
+    If (jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface) = 0) Then
+        jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -85,11 +85,11 @@ End Function
 Function ViewPositionEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -112,7 +112,7 @@ Function ViewPositionEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_onChangeEvent_1__hO(l_layerInterface, l_eventObject)
+            jm_onChangeEvent_1__hO__xViewPositionEvent(l_layerInterface, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -137,7 +137,7 @@ Function ViewPositionEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -149,7 +149,7 @@ Function ViewPositionEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_ev
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_viewPositionEventListenerInterface = (l_eventListenerInterface)
-    jm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface, l_eventObject)
+    jm_onChangeEvent_1__hO__xViewPositionEvent(l_viewPositionEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

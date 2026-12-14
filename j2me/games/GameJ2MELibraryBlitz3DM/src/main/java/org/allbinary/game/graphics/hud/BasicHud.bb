@@ -78,7 +78,7 @@ Function BasicHud__init_4%(this%, p_location%, p_direction%, p_bufferZone%, p_ba
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -308,7 +308,7 @@ Function BasicHud__m_paintSSO_4__pOSSI%(this%, p_graphics%, p_string%, p_string2
     l_string = p_string
     l_string2 = p_string2
     l_offset = p_offset
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -334,7 +334,7 @@ Function BasicHud__m_paintSSOO_5__pOSSII%(this%, p_graphics%, p_string%, p_strin
     l_string2 = p_string2
     l_offset = p_offset
     l_offset2 = p_offset2
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -365,7 +365,7 @@ Function BasicHud__m_paintDXY_9__pOAIIAIIII%(this%, p_graphics%, p_charArray%, p
     l_len2 = p_len2
     l_xOffset = p_xOffset
     l_xOffset2 = p_xOffset2
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -399,7 +399,7 @@ Function BasicHud__m_paintDX_8__pOAIIAIII%(this%, p_graphics%, p_charArray%, p_o
     l_offset2 = p_offset2
     l_len2 = p_len2
     l_xOffset = p_xOffset
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -428,7 +428,7 @@ Function BasicHud__m_paintOffsetAndLength_4__pOAII%(this%, p_graphics%, p_charAr
     l_charArray = p_charArray
     l_offset = p_offset
     l_len = p_len
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -451,7 +451,7 @@ Function BasicHud__m_paintString_2__pOS%(this%, p_graphics%, p_string%)
     Local l_graphics%, l_string%, l_y%
     l_graphics = p_graphics
     l_string = p_string
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

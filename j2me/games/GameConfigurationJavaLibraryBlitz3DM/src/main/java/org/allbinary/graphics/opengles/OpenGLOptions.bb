@@ -49,7 +49,7 @@ Function OpenGLOptions__m_init_0%(this%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jls_8647ec2c84c4d849), l_openGLMultipleList)
+        jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jls_8647ec2c84c4d849), l_openGLMultipleList)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -65,7 +65,7 @@ Function OpenGLOptions__m_init_0%(this%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_09e35397486c2728), l_openGLVersionSelectorMultipleList)
+        jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_09e35397486c2728), l_openGLVersionSelectorMultipleList)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -81,7 +81,7 @@ Function OpenGLOptions__m_init_0%(this%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_b84ec3a87120d56c), l_openGLImageColorMultipleList)
+        jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_b84ec3a87120d56c), l_openGLImageColorMultipleList)
         If (jexc <> 0) Then
             Return 0
         EndIf

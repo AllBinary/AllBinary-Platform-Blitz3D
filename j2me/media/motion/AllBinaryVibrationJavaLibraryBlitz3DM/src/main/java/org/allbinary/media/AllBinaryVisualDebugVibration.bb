@@ -86,7 +86,7 @@ Function AllBinaryVisualDebugVibration__m_paint_1__pO%(this%, p_graphics%)
     l_graphics = p_graphics
     If (jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)) <> 0) Then
         jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE())
-        jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -83,7 +83,7 @@ Function FormInputProcessor__m_keyPressedByDevice_2__pII%(this%, p_keyCode%, p_d
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_fireEventForGameKeyEvent_1__hO(FormInputProcessor__uget_downKeyEventHandler(this), l_gameKeyEvent)
+        jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_downKeyEventHandler(this), l_gameKeyEvent)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -118,7 +118,7 @@ Function FormInputProcessor__m_keyReleasedByDevice_3__pOII%(this%, p_canvas%, p_
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(this), l_input) <> 0) Then
+        If (jm_isEnter_1__hO__xInput(FormInputProcessor__uget_platformKeyFactory(this), l_input) <> 0) Then
             PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(this)))
             If (jexc <> 0) Then
                 Exit
@@ -128,15 +128,15 @@ Function FormInputProcessor__m_keyReleasedByDevice_3__pOII%(this%, p_canvas%, p_
                 Exit
             EndIf
             l_gameKeyEventSourceInterface = l_canvas
-            l_gameKeyEvent = jm_getInstanceForInput_2__hOO(FormInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey)
+            l_gameKeyEvent = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(FormInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_fireEvent_1__hO(FormInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf

@@ -81,7 +81,7 @@ End Function
 Function BaseChangedGameFeatureListener__m_add_1__pO%(this%, p_gameFeature%)
     Local l_gameFeature%
     l_gameFeature = p_gameFeature
-    jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
+    jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -91,7 +91,7 @@ End Function
 Function BaseChangedGameFeatureListener__m_remove_1__pO%(this%, p_gameFeature%)
     Local l_gameFeature%
     l_gameFeature = p_gameFeature
-    jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
+    jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -114,7 +114,7 @@ End Function
 Function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO%(this%, p_gameFeature%)
     Local l_gameFeature%, l_isChanged%, l_stringBuffer%
     l_gameFeature = p_gameFeature
-    l_isChanged = jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
+    l_isChanged = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -126,7 +126,7 @@ Function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO%(this%, p_game
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameFeature))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), l_gameFeature))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -134,7 +134,7 @@ Function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO%(this%, p_game
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), l_gameFeature))
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), l_gameFeature))
     If (jexc <> 0) Then
         Return 0
     EndIf

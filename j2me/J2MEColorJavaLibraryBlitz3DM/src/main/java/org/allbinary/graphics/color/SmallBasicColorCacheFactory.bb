@@ -111,7 +111,7 @@ Function SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI%(this%, p_colorAsIn
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(this, l_basicColor)
+    jm_add_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

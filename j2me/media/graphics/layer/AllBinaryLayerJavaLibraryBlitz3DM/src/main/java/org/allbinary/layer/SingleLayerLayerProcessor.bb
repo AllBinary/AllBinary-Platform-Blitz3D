@@ -41,7 +41,7 @@ Function SingleLayerLayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerMana
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0)
+    jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -92,7 +92,7 @@ Function CollidableBaseBehavior__m_isCollision_2__pOO%(this%, p_ownerLayer%, p_c
     Local l_ownerLayer%, l_collisionLayer%
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
-    Return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer)
+    Return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer)
     Return 0
     Return 0
 End Function
@@ -100,7 +100,7 @@ Function CollidableBaseBehavior__m_isCollisionInterface_2__pOO%(this%, p_ownerLa
     Local l_ownerLayer%, l_collidableInterfaceCompositeInterface%
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    Return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    Return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
     Return 0
     Return 0
 End Function

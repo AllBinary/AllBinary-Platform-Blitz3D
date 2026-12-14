@@ -101,15 +101,15 @@ Function DestroyedLayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerManage
         EndIf
         If (l_layerInterfaceCanBeNull <> 0) Then
             l_layerInterface = l_layerInterfaceCanBeNull
-            jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface)
+            jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface)
+            l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent)
+            jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf

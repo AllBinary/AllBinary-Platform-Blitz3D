@@ -88,7 +88,7 @@ Function ImageScaleUtil__m_createImage2_7__pOODDDDZ%(this%, p_imageCache%, p_ori
     l_scaleNominatorY = p_scaleNominatorY
     l_scaleDenominatorY = p_scaleDenominatorY
     l_cached = p_cached
-    Return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+    Return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
     Return 0
     Return 0
 End Function
@@ -121,7 +121,7 @@ Function ImageScaleUtil__m_createImage3_8__pOODDDDZZ%(this%, p_imageCache%, p_or
     EndIf
     l_scaleX = jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX)))
     l_scaleY = jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY)))
-    l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd((jf(l_scaleX) * jf(jl2d(l_width)))))), jr_d2i((jd((jf(l_scaleY) * jf(jl2d(l_height)))))), l_mutable)
+    l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd((jf(l_scaleX) * jf(jl2d(l_width)))))), jr_d2i((jd((jf(l_scaleY) * jf(jl2d(l_height)))))), l_mutable)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -167,7 +167,7 @@ Function ImageScaleUtil__m_scale_9__pOAAIDDDDZ%(this%, p_originalImage%, p_origi
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd((jf(l_scaleX) * jf(jl2d(l_width)))))), jr_d2i((jd((jf(l_scaleY) * jf(jl2d(l_height)))))), l_mutable)
+    l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd((jf(l_scaleX) * jf(jl2d(l_width)))))), jr_d2i((jd((jf(l_scaleY) * jf(jl2d(l_height)))))), l_mutable)
     If (jexc <> 0) Then
         Return 0
     EndIf

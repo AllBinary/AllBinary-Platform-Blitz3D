@@ -77,7 +77,7 @@ Function PreLogUtil__s_putOE_4__pSOSO%(p_specialMessage%, p_anyType%, p_function
             Return 0
         EndIf
     EndIf
-    l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+    l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -112,7 +112,7 @@ Function PreLogUtil__s_putSE_4__pSSSO%(p_specialMessage%, p_className%, p_functi
     l_className = p_className
     l_functionName = p_functionName
     l_exception = p_exception
-    l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+    l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
     If (jexc <> 0) Then
         Return 0
     EndIf

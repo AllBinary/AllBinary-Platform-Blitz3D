@@ -48,7 +48,7 @@ End Function
 Function BasicPaintablesCanvas__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_index%, jfirst_N79104%
     l_graphics = p_graphics
-    jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -66,7 +66,7 @@ Function BasicPaintablesCanvas__m_paint_1__pO%(this%, p_graphics%)
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
+        jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -74,7 +74,7 @@ Function BasicPaintablesCanvas__m_paint_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

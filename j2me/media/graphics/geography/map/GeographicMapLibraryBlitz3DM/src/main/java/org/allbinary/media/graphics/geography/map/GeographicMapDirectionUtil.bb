@@ -210,7 +210,7 @@ Function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPositio
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)), jr_str(jls_00a00d4ea91014b6)), CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition)))
+    l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)), jr_str(jls_00a00d4ea91014b6)), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -283,7 +283,7 @@ Function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPo
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -291,7 +291,7 @@ Function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPo
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     EndIf

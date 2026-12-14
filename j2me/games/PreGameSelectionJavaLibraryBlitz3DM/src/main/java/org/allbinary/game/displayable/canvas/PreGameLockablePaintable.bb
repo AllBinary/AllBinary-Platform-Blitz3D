@@ -54,7 +54,7 @@ Function PreGameLockablePaintable__m_paint_4__pOIII%(this%, p_graphics%, p_curre
         jt_0 = (jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this))
     EndIf
     If jt_0 Then
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, (jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this)), (jm_getDy_0(jm_getPaintableForm_0(this)) + 34))
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, (jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this)), (jm_getDy_0(jm_getPaintableForm_0(this)) + 34))
         If (jexc <> 0) Then
             Return 0
         EndIf

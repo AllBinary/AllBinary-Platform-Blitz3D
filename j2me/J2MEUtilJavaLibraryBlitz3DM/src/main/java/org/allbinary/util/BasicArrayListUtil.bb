@@ -68,7 +68,7 @@ End Function
 Function BasicArrayListUtil__m_getRandom_1__pO%(this%, p_list%)
     Local l_list%, l_i_random%
     l_list = p_list
-    l_i_random = jm_getRandomIndex_1__hO(this, l_list)
+    l_i_random = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -112,7 +112,7 @@ Function BasicArrayListUtil__m_reverse_1__pO%(this%, p_list%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_addAt_2__hIO(l_list, (l_secondSwapIndex + 1), l_temp)
+        jm_addAt_2__hIO__xint_Any(l_list, (l_secondSwapIndex + 1), l_temp)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -226,7 +226,7 @@ Function BasicArrayListUtil__s_main_1__pA%(p_args%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list)
+    jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list)
     If (jexc <> 0) Then
         Return 0
     EndIf

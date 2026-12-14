@@ -62,7 +62,7 @@ Function ScoreHudWidget__m_updateMeasurement_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+    NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

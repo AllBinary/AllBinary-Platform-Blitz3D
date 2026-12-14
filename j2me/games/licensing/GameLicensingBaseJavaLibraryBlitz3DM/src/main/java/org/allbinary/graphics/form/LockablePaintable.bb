@@ -53,7 +53,7 @@ Function LockablePaintable__m_paint_4__pOIII%(this%, p_graphics%, p_currentIndex
         jt_0 = (l_currentIndex >= jm_getLockedIndex_0(this))
     EndIf
     If jt_0 Then
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -58,7 +58,7 @@ Function ScrolledMotionGesturesHandler__m_process_2__pOO%(this%, p_eventObject%,
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_baseMotionGestureEventListener = l_eventListenerInterface
-    jm_onScrolledMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject)
+    jm_onScrolledMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

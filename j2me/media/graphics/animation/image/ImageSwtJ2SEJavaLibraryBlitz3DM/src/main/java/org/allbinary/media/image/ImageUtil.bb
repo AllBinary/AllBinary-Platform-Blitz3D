@@ -105,13 +105,13 @@ Function ImageUtil__m_create_2__pII%(this%, p_width%, p_height%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return Image__new_3(l_display, l_width, l_height)
+    Return SwtGraphicsImage__new_3(l_display, l_width, l_height)
     Return 0
     Return 0
 End Function
 Function ImageUtil__m_createBufferedImage_3__pAIZ%(this%, p_bufferedImageArray%, p_percent%, p_scale%)
     Local l_bufferedImageArray%, l_percent%, l_scale%, l_size%, l_scaledBufferedImageArray%
-    Local l_bufferedImage%, l_imageData%, l_index%, jfirst_N91247%, l_newWidth%, l_newHeight%
+    Local l_bufferedImage%, l_imageData%, l_index%, jfirst_N96644%, l_newWidth%, l_newHeight%
     l_bufferedImageArray = p_bufferedImageArray
     l_percent = p_percent
     l_scale = p_scale
@@ -123,12 +123,12 @@ Function ImageUtil__m_createBufferedImage_3__pAIZ%(this%, p_bufferedImageArray%,
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N91247 = 1
+    jfirst_N96644 = 1
     Repeat
-        If (Not jfirst_N91247) Then
+        If (Not jfirst_N96644) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N91247 = 0
+        jfirst_N96644 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -142,7 +142,7 @@ Function ImageUtil__m_createBufferedImage_3__pAIZ%(this%, p_bufferedImageArray%,
         EndIf
         l_newWidth = (jidiv((jgetf_width(l_imageData) * l_percent), 100))
         l_newHeight = (jidiv((jgetf_height(l_imageData) * l_percent), 100))
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -156,7 +156,7 @@ Function ImageUtil__m_createBufferedImage_3__pAIZ%(this%, p_bufferedImageArray%,
 End Function
 Function ImageUtil__m_createBufferedImage2_3__pADZ%(this%, p_bufferedImageArray%, p_percent%, p_scale%)
     Local l_bufferedImageArray%, l_percent%, l_scale%, l_size%, l_scaledBufferedImageArray%
-    Local l_bufferedImage%, l_imageData%, l_index%, jfirst_N91922%, l_newWidth%, l_newHeight%
+    Local l_bufferedImage%, l_imageData%, l_index%, jfirst_N97319%, l_newWidth%, l_newHeight%
     l_bufferedImageArray = p_bufferedImageArray
     l_percent = p_percent
     l_scale = p_scale
@@ -168,12 +168,12 @@ Function ImageUtil__m_createBufferedImage2_3__pADZ%(this%, p_bufferedImageArray%
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N91922 = 1
+    jfirst_N97319 = 1
     Repeat
-        If (Not jfirst_N91922) Then
+        If (Not jfirst_N97319) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N91922 = 0
+        jfirst_N97319 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -187,7 +187,7 @@ Function ImageUtil__m_createBufferedImage2_3__pADZ%(this%, p_bufferedImageArray%
         EndIf
         l_newWidth = jr_d2i((jd((jf(jl2d(jgetf_width(l_imageData))) * jf(l_percent)))))
         l_newHeight = jr_d2i((jd((jf(jl2d(jgetf_height(l_imageData))) * jf(l_percent)))))
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -201,7 +201,7 @@ Function ImageUtil__m_createBufferedImage2_3__pADZ%(this%, p_bufferedImageArray%
 End Function
 Function ImageUtil__m_createBufferedImage3_4__pAIIZ%(this%, p_bufferedImageArray%, p_width%, p_height%, p_scale%)
     Local l_bufferedImageArray%, l_width%, l_height%, l_scale%, l_size%, l_scaledBufferedImageArray%
-    Local l_index%, jfirst_N92525%
+    Local l_index%, jfirst_N97922%
     l_bufferedImageArray = p_bufferedImageArray
     l_width = p_width
     l_height = p_height
@@ -212,12 +212,12 @@ Function ImageUtil__m_createBufferedImage3_4__pAIIZ%(this%, p_bufferedImageArray
         Return 0
     EndIf
     l_index = 0
-    jfirst_N92525 = 1
+    jfirst_N97922 = 1
     Repeat
-        If (Not jfirst_N92525) Then
+        If (Not jfirst_N97922) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N92525 = 0
+        jfirst_N97922 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -238,7 +238,7 @@ Function ImageUtil__m_createBufferedImage4_3__pOII%(this%, p_bufferedImage%, p_n
     l_bufferedImage = p_bufferedImage
     l_newWidth = p_newWidth
     l_newHeight = p_newHeight
-    Return jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, 1)
+    Return jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1)
     Return 0
     Return 0
 End Function
@@ -248,7 +248,7 @@ Function ImageUtil__m_createBufferedImage5_4__pOIIZ%(this%, p_bufferedImage%, p_
     l_newWidth = p_newWidth
     l_newHeight = p_newHeight
     l_scale = p_scale
-    Return jm_createBufferedImage6_5__hOIIZZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
+    Return jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
     Return 0
     Return 0
 End Function
@@ -291,7 +291,7 @@ Function ImageUtil__m_createBufferedImage6_5__pOIIZZ%(this%, p_bufferedImage%, p
             Return 0
         EndIf
     EndIf
-    l_newBufferedImage = Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
+    l_newBufferedImage = SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -311,7 +311,7 @@ Function ImageUtil__m_createBufferedImage6_5__pOIIZZ%(this%, p_bufferedImage%, p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setTransform_1__hO(l_gc, l_affineTransform)
+    jm_setTransform_1__hO__xTransform(l_gc, l_affineTransform)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -323,7 +323,7 @@ Function ImageUtil__m_createBufferedImage6_5__pOIIZZ%(this%, p_bufferedImage%, p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
+    jm_drawImage_9__hOIIUUIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -343,11 +343,11 @@ Function ImageUtil__m_drawTransformedImage_6__pOOIIII%(this%, p_image%, p_parent
     l_dy = p_dy
     l_width = p_width
     l_height = p_height
-    l_imageCanvas = Canvas__new_2(l_parent, SWT__sget_NONE())
+    l_imageCanvas = SwtWidgetsCanvas__new_2(l_parent, SWT__sget_NONE())
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addPaintListener_1__hO(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height))
+    jm_addPaintListener_1__hO__xPaintListener(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -453,7 +453,7 @@ Function ImageUtil_1__m_paintControl_1__pO%(this%, p_event%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_drawImage_9__hOIIUIIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
+    jm_drawImage_9__hOIIUUIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

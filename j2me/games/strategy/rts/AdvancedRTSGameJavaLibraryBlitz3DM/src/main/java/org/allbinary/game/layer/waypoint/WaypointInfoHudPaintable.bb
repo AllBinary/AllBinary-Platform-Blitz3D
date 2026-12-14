@@ -46,7 +46,7 @@ End Function
 Function WaypointInfoHudPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_font%
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -94,11 +94,11 @@ End Function
 Function WaypointInfoHudPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
+    jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

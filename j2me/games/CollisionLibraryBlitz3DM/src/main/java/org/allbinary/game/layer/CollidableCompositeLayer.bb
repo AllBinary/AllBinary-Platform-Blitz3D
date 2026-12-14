@@ -108,7 +108,7 @@ Function CollidableCompositeLayer__m_toStringAppend_1__pO%(this%, p_stringBuffer
     If (jexc <> 0) Then
         Return 0
     EndIf
-    AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+    AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -129,7 +129,7 @@ Function CollidableCompositeLayer__m_toString_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     EndIf

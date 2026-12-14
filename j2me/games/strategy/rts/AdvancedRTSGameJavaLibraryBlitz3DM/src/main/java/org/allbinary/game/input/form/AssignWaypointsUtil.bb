@@ -89,7 +89,7 @@ Function AssignWaypointsUtil__m_set_2__pOO%(this%, p_unitLayer%, p_ownerAdvanced
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
+            jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -106,7 +106,7 @@ Function AssignWaypointsUtil__m_set_2__pOO%(this%, p_unitLayer%, p_ownerAdvanced
             Exit
         EndIf
         If (l_waypointLayer <> NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()) Then
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
+            jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
             If (jexc <> 0) Then
                 Exit
             EndIf

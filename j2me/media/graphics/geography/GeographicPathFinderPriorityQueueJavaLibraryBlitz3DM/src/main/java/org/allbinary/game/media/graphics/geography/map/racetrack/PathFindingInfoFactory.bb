@@ -99,7 +99,7 @@ Function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA%(this%, p_g
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface)
+    jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

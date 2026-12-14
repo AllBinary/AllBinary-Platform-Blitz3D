@@ -142,11 +142,11 @@ End Function
 Function CommandForm__m_addCommand_1__pO%(this%, p_command%)
     Local l_command%
     l_command = p_command
-    jm_push_1__hO(CommandForm__uget_commandStack(this), l_command)
+    jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Form__m_addCommand_1__hO(this, l_command)
+    Form__m_addCommand_1__hO__xCommand(this, l_command)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -169,7 +169,7 @@ Function CommandForm__m_removeAllCommands_0%(this%)
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)))
+        Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)))
         If (jexc <> 0) Then
             Exit
         EndIf

@@ -71,7 +71,7 @@ End Function
 Function GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -81,7 +81,7 @@ End Function
 Function GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -91,7 +91,7 @@ End Function
 Function GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -101,7 +101,7 @@ End Function
 Function GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -111,7 +111,7 @@ End Function
 Function GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -121,7 +121,7 @@ End Function
 Function GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -131,7 +131,7 @@ End Function
 Function GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -141,7 +141,7 @@ End Function
 Function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -221,17 +221,17 @@ Function GameMotionGestureListener__m_onMotionGestureEvent_1__pO%(this%, p_ev%)
             Exit
         EndIf
         If (l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())) Then
-            jm_onPressedMotionGestureEvent_1__hO(this, l_ev)
+            jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
             If (jexc <> 0) Then
                 Exit
             EndIf
         ElseIf (l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())) Then
-            jm_released_1__hO(this, l_ev)
+            jm_released_1__hO__xMotionGestureEvent(this, l_ev)
             If (jexc <> 0) Then
                 Exit
             EndIf
         Else
-            jm_add_1__hO(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput)
+            jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput)
             If (jexc <> 0) Then
                 Exit
             EndIf

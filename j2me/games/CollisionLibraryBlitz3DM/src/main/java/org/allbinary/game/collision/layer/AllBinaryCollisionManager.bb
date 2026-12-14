@@ -77,7 +77,7 @@ Function AllBinaryCollisionManager__m_process_3__pOOI%(this%, p_layerManager%, p
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_collide_3__hOOO(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+        jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -102,13 +102,13 @@ Function AllBinaryCollisionManager__m_collide_3__pOOO%(this%, p_layerManager%, p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface) <> 0) Then
-        If (jm_isCollisionInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) <> 0) Then
-            jm_collideInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+    If (jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface) <> 0) Then
+        If (jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) <> 0) Then
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            jm_collideInterface_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
             If (jexc <> 0) Then
                 Return 0
             EndIf

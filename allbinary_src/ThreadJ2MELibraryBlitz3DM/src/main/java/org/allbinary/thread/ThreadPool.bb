@@ -182,16 +182,16 @@ Function ThreadPool__m_runTaskWithPriority_1__pO%(this%, p_task%)
             Return 0
         EndIf
         If (l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))) Then
-            jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+            jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task)
             If (jexc <> 0) Then
                 Return 0
             EndIf
         Else
-            l_index = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
+            l_index = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index, l_task)
+            jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index, l_task)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -214,7 +214,7 @@ Function ThreadPool__m_runTask_1__pO%(this%, p_task%)
         EndIf
     EndIf
     If (l_task <> 0) Then
-        jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+        jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -92,16 +92,16 @@ Function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII%(this%, p_imag
         l_scaleX = jd((jf((jl2d(l_scaleWidth))) / jf((jl2d(l_width)))))
         l_scaleY = jd((jf((jl2d(l_scaleHeight))) / jf((jl2d(l_height)))))
         If ((((jf(l_scaleX) = jf(1065353216)) And (jf(l_scaleY) = jf(1065353216)))) Or (((jf(l_scaleX) = jf(0)) Or (jf(l_scaleY) = jf(0))))) Then
-            l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
+            l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height)
+            l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height)
             If (jexc <> 0) Then
                 Return 0
             EndIf
         Else
-            If (jm_isCustomScaling_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image) <> 0) Then
+            If (jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image) <> 0) Then
                 l_width2 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd((jf(jl2d((l_scaleWidth))) - jf(1056964608))))
                 If (jexc <> 0) Then
                     Return 0
@@ -127,17 +127,17 @@ Function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII%(this%, p_imag
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, jr_d2i((jd((jf(jl2d(l_width)) * jf(l_scaleX))))), jr_d2i((jd((jf(jl2d(l_height)) * jf(l_scaleY))))))
+            l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, jr_d2i((jd((jf(jl2d(l_width)) * jf(l_scaleX))))), jr_d2i((jd((jf(jl2d(l_height)) * jf(l_scaleY))))))
             If (jexc <> 0) Then
                 Return 0
             EndIf
         EndIf
     Else
-        l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
+        l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height)
+        l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height)
         If (jexc <> 0) Then
             Return 0
         EndIf

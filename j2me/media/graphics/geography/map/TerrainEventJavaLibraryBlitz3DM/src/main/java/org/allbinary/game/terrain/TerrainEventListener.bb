@@ -55,7 +55,7 @@ Function TerrainEventListener__m_onTerrainEvent_1__pO%(this%, p_terrainEvent%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent)
+    jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(this), l_terrainEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -27,7 +27,7 @@ Function ColorFillBasePaintable__init_1%(this%, p_basicColor%)
         Return 0
     EndIf
     ColorFillBasePaintable__initFields(this)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -56,7 +56,7 @@ Function WeaponLayer__init_8%(this%, p_name%, p_remoteInfo%, p_multiPlayerType%,
     EndIf
     WeaponLayer__initFields(this)
     WeaponLayer__uset_initAnimationInterface(this, l_animationInterface)
-    jm_setAnimationInterface_1__hO(this, l_animationInterface)
+    jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -80,7 +80,7 @@ End Function
 Function WeaponLayer__m_setCollidableInferface_1__pO%(this%, p_collidableInferface%)
     Local l_collidableInferface%
     l_collidableInferface = p_collidableInferface
-    MultiPlayerGameLayer__m_setCollidableInferface_1__hO(this, l_collidableInferface)
+    MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, l_collidableInferface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -109,7 +109,7 @@ Function WeaponLayer__m_init_5__pOIIOO%(this%, p_sourceLayerInterface%, p_angle%
     l_otherAngle = p_otherAngle
     l_weaponProperties = p_weaponProperties
     l_scoreable = p_scoreable
-    jm_setWeaponPropertiesP_1__hO(this, l_weaponProperties)
+    jm_setWeaponPropertiesP_1__hO__xWeaponProperties(this, l_weaponProperties)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -121,11 +121,11 @@ Function WeaponLayer__m_init_5__pOIIOO%(this%, p_sourceLayerInterface%, p_angle%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface)
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface)
+    jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -362,7 +362,7 @@ Function WeaponLayer__m_paint_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(this), l_graphics, (jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this)), (jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this)))
+    jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, (jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this)), (jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -376,7 +376,7 @@ Function WeaponLayer__m_paintThreed_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(this), l_graphics, (jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this)), (jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this)), (jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this)))
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, (jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this)), (jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this)), (jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -431,7 +431,7 @@ End Function
 Function WeaponLayer__m_set_1__pO%(this%, p_gl%)
     Local l_gl%
     l_gl = p_gl
-    jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(this), l_gl)
+    jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this), l_gl)
     If (jexc <> 0) Then
         Return 0
     EndIf

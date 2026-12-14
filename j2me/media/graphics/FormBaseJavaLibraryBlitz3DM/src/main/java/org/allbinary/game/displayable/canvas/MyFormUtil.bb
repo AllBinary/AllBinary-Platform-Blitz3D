@@ -94,7 +94,7 @@ Function MyFormUtil__m_updateMeasurement_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_width = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH)
+    l_width = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -63,7 +63,7 @@ Function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ%(this%, p_bmp%, p_flip%)
     Return 0
     Return 0
 End Function
-Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ%(this%, p_gl%, p_glVersion%, p_target%, p_level%, p_generateMipMap%, p_openGLESImage%, p_border%, p_flip%)
+Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean%(this%, p_gl%, p_glVersion%, p_target%, p_level%, p_generateMipMap%, p_openGLESImage%, p_border%, p_flip%)
     Local l_gl%, l_glVersion%, l_target%, l_level%, l_generateMipMap%, l_openGLESImage%, l_border%
     Local l_flip%
     l_gl = p_gl
@@ -81,7 +81,7 @@ Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ%(this%, p_gl%, p_glVersion%, 
     Return 0
     Return 0
 End Function
-Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ%(this%, p_gl%, p_glVersion%, p_target%, p_level%, p_generateMipMap%, p_bitmap%, p_border%, p_flip%)
+Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean%(this%, p_gl%, p_glVersion%, p_target%, p_level%, p_generateMipMap%, p_bitmap%, p_border%, p_flip%)
     Local l_gl%, l_glVersion%, l_target%, l_level%, l_generateMipMap%, l_bitmap%, l_border%
     Local l_flip%
     l_gl = p_gl

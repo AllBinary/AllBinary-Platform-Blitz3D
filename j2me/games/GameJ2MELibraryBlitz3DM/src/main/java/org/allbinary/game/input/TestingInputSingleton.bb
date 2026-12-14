@@ -162,7 +162,7 @@ End Function
 Function TestingInputSingleton__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

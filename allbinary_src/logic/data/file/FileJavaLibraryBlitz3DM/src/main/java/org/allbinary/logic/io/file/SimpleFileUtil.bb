@@ -129,7 +129,7 @@ Function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI%(this%, p_inputStre
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -142,7 +142,7 @@ Function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI%(this%, p_inputStre
     If jt_0 Then
         l_e = jexc
         jexc = 0
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -135,20 +135,20 @@ Function PickupBehavior__m_doPickupLayer_1__pO%(this%, p_pickupLayerInterface%)
             jt_2 = (l_pickedUpLayerType = jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory))
         EndIf
         If jt_2 Then
-            jm_add_1__hO(this, l_pickedUpLayerInterfaceFactoryInterface)
+            jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
         ElseIf (jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) = jgetf_PART(l_pickedUpLayerTypeFactory)) Then
             l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
-            jm_addPart_1__hO(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
+            jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
         ElseIf (l_pickedUpLayerType = jgetf_NONE(l_pickedUpLayerTypeFactory)) Then
         Else
             l_pickupProcessorInterface = l_pickedUpLayerInterfaceFactoryInterface
-            jm_doPickup_1__hO(this, l_pickupProcessorInterface)
+            jm_doPickup_1__hO__xPickupProcessorInterface(this, l_pickupProcessorInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -188,7 +188,7 @@ Function PickupBehavior__m_add_1__pO%(this%, p_countedPickedUpLayerInterfaceFact
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addAt_2__hOI(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
+    jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
     If (jexc <> 0) Then
         Return 0
     EndIf

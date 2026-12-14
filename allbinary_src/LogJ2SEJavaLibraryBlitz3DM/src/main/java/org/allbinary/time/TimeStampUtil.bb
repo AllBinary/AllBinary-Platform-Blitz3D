@@ -68,7 +68,7 @@ Function TimeStampUtil__m_getAsString_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date)
+    Return jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(this), l_date)
     Return 0
     Return 0
 End Function

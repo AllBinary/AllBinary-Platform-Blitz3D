@@ -35,7 +35,7 @@ Function LineAnimation__init_1%(this%, p_basicColor%)
         Return 0
     EndIf
     LineAnimation__initFields(this)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -135,7 +135,7 @@ End Function
 Function LineAnimation__m_setBasicColorP_1__pO%(this%, p_basicColor%)
     Local l_basicColor%
     l_basicColor = p_basicColor
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -149,7 +149,7 @@ End Function
 Function AboutPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_halfWidth%, l_infoSize%, l_index%, jfirst_N71124%, l_size%, jfirst_N71377%
     l_graphics = p_graphics
-    jm_process_1__hO(AboutPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

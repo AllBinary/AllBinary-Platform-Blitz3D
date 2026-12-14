@@ -184,7 +184,7 @@ Function SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII%(this%, p_grap
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -209,7 +209,7 @@ Function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII%(this%
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -231,7 +231,7 @@ Function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO%(thi
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction)
+        jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -253,7 +253,7 @@ Function SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO%(this%, 
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle)
+        jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -324,7 +324,7 @@ Function SimultaneousCompoundRotationAnimation__m_set_1__pO%(this%, p_gl%)
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+        jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
         If (jexc <> 0) Then
             Exit
         EndIf

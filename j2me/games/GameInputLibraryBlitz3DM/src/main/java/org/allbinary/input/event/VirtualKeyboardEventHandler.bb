@@ -67,7 +67,7 @@ Function VirtualKeyboardEventHandler__m_process_2__pOO%(this%, p_eventObject%, p
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_virtualKeyboardEventListenerInterface = l_eventListenerInterface
-    jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface, l_eventObject)
+    jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(l_virtualKeyboardEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

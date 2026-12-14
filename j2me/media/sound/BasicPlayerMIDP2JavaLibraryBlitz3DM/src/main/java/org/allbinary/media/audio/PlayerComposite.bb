@@ -59,7 +59,7 @@ End Function
 Function PlayerComposite__m_addPlayerListener_1__pO%(this%, p_playerListener%)
     Local l_playerListener%
     l_playerListener = p_playerListener
-    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+    jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -69,7 +69,7 @@ End Function
 Function PlayerComposite__m_removePlayerListener_1__pO%(this%, p_playerListener%)
     Local l_playerListener%
     l_playerListener = p_playerListener
-    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+    jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -115,7 +115,7 @@ End Function
 Function PlayerComposite__m_setTimeBase_1__pO%(this%, p_timeBase%)
     Local l_timeBase%
     l_timeBase = p_timeBase
-    jm_setTimeBase_1__hO((PlayerComposite__uget_player(this)), l_timeBase)
+    jm_setTimeBase_1__hO__xTimeBase((PlayerComposite__uget_player(this)), l_timeBase)
     If (jexc <> 0) Then
         Return 0
     EndIf

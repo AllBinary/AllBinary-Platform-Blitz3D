@@ -97,15 +97,15 @@ Function GameKeyEventHandler__m_addListenerForPlayer_2__pOI%(this%, p_eventListe
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(this), l_eventListenerInterface)
+    jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_pressGameKeyEventHandler(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_upGameKeyEventHandler(this), l_playerInputId), l_eventListenerInterface)
+    jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_upGameKeyEventHandler(this), l_playerInputId), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_downGameKeyEventHandler(this), l_playerInputId), l_eventListenerInterface)
+    jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_downGameKeyEventHandler(this), l_playerInputId), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -119,15 +119,15 @@ Function GameKeyEventHandler__m_addListener_1__pO%(this%, p_eventListenerInterfa
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(this), l_eventListenerInterface)
+    jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_pressGameKeyEventHandler(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_upGameKeyEventHandler(this), l_eventListenerInterface)
+    jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_upGameKeyEventHandler(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_downGameKeyEventHandler(this), l_eventListenerInterface)
+    jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_downGameKeyEventHandler(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -141,15 +141,15 @@ Function GameKeyEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInte
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(this), l_eventListenerInterface)
+    jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_pressGameKeyEventHandler(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_upGameKeyEventHandler(this), l_eventListenerInterface)
+    jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_upGameKeyEventHandler(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_downGameKeyEventHandler(this), l_eventListenerInterface)
+    jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_downGameKeyEventHandler(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

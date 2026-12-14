@@ -46,7 +46,7 @@ Function CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO%(this%, p
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
     If (jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) <> jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)) Then
-        Return CollidableBaseBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer)
+        Return CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
     EndIf
     Return 0
     Return 0

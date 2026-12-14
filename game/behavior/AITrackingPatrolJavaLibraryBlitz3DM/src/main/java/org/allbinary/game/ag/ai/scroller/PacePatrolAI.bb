@@ -225,7 +225,7 @@ Function PacePatrolAI__m_onMovement_1__pO%(this%, p_trackingEvent%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
+    jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf

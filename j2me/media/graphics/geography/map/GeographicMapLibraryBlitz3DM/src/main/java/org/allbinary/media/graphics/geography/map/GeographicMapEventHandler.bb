@@ -61,8 +61,8 @@ End Function
 Function GeographicMapEventHandler__m_addListener_1__pO%(this%, p_gameLayer%)
     Local l_gameLayer%
     l_gameLayer = p_gameLayer
-    If (jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer) = 0) Then
-        jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)
+    If (jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer) = 0) Then
+        jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -85,11 +85,11 @@ End Function
 Function GeographicMapEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

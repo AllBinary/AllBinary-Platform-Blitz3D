@@ -74,7 +74,7 @@ Function GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO%(this%, p_ve
             Return 0
         EndIf
         If (l_hasSolidBlock = 0) Then
-            jm_process_2__hOI(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this)))
+            jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this)))
             If (jexc <> 0) Then
                 Return 0
             EndIf

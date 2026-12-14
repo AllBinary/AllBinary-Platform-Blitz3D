@@ -43,7 +43,7 @@ Function AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO%(p_image%, p
     AllBinarySpriteRotationAnimationFactory__clinit()
     l_image = p_image
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    Return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory)
+    Return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory)
     Return 0
     Return 0
 End Function

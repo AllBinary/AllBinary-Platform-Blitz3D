@@ -112,7 +112,7 @@ Function PlayerGameNotificationHud__m_updateMeasurement_1__pO%(this%, p_graphics
     Local l_graphics%, l_font%, jt_0%, l_e%, l_logUtil%, l_commonStrings%
     l_graphics = p_graphics
     Repeat
-        GameNotificationHud__m_updateMeasurement_1__hO(this, l_graphics)
+        GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -194,7 +194,7 @@ Function PlayerGameNotificationHud__m_add_4__pSOOO%(this%, p_string%, p_seconds%
                 Return 0
             EndIf
         EndIf
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor)
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -203,7 +203,7 @@ Function PlayerGameNotificationHud__m_add_4__pSOOO%(this%, p_string%, p_seconds%
             Return 0
         EndIf
     Else
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor)
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -275,7 +275,7 @@ Function PlayerGameNotificationHud__m_setAndRemoveProcess_0%(this%)
         l_iTime = 500
     EndIf
     jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), l_iTime)
-    jm_setBasicColorP_1__hO(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0))
+    jm_setBasicColorP_1__hO__xBasicColor(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -322,7 +322,7 @@ Function PlayerGameNotificationHud__m_setNextUnremoveableProcess_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setBasicColorP_1__hO(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index))
+    jm_setBasicColorP_1__hO__xBasicColor(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -348,11 +348,11 @@ End Function
 Function PlayerGameNotificationHud__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    GameNotificationHud__m_paintString_2__hOS(this, l_graphics, PlayerGameNotificationHud__uget_string(this))
+    GameNotificationHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PlayerGameNotificationHud__uget_string(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

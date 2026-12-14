@@ -65,7 +65,7 @@ Function CommandCurrentSelectionForm__m_updateMeasurement_1__pO%(this%, p_graphi
     If (jexc <> 0) Then
         Return 0
     EndIf
-    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics)
+    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -204,7 +204,7 @@ Function CommandCurrentSelectionForm__m_updateAll_2__pOA%(this%, p_graphics%, p_
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics)
+        jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -268,7 +268,7 @@ Function CommandCurrentSelectionForm__m_updateAt_2__pIO%(this%, p_index%, p_item
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -293,7 +293,7 @@ Function CommandCurrentSelectionForm__m_updateAt_2__pIO%(this%, p_index%, p_item
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -324,7 +324,7 @@ Function CommandCurrentSelectionForm__m_updateAt_2__pIO%(this%, p_index%, p_item
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -349,7 +349,7 @@ Function CommandCurrentSelectionForm__m_updateAt_2__pIO%(this%, p_index%, p_item
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -374,11 +374,11 @@ End Function
 Function CommandCurrentSelectionForm__m_append_1__pO%(this%, p_item%)
     Local l_item%, l_result%
     l_item = p_item
-    l_result = ScrollCurrentSelectionForm__m_append_1__hO(this, l_item)
+    l_result = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addAt_2__hIO(this, l_result, l_item)
+    jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -412,7 +412,7 @@ Function CommandCurrentSelectionForm__m_insert_2__pIO%(this%, p_itemNum%, p_item
     Local l_itemNum%, l_item%
     l_itemNum = p_itemNum
     l_item = p_item
-    ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item)
+    ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -423,7 +423,7 @@ Function CommandCurrentSelectionForm__m_set_2__pIO%(this%, p_itemNum%, p_item%)
     Local l_itemNum%, l_item%
     l_itemNum = p_itemNum
     l_item = p_item
-    ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item)
+    ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -433,11 +433,11 @@ End Function
 Function CommandCurrentSelectionForm__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics)
+    ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -451,11 +451,11 @@ Function CommandCurrentSelectionForm__m_paintItem_5__pOIOII%(this%, p_graphics%,
     l_item = p_item
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+    Return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
     Return 0
     Return 0
 End Function
@@ -466,11 +466,11 @@ Function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII%(this%, p_
     l_item = p_item
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+    Return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
     Return 0
     Return 0
 End Function

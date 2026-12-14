@@ -31,7 +31,7 @@ Function DestroyedEvent__init_1%(this%, p_combatGameCanvas%)
         Return 0
     EndIf
     DestroyedEvent__initFields(this)
-    jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas)
+    jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this, l_combatGameCanvas)
     If (jexc <> 0) Then
         Return 0
     EndIf

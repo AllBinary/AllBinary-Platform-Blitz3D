@@ -77,7 +77,7 @@ End Function
 Function PathFindingInfo__m_addStartPathFindingNode_1__pO%(this%, p_startPathFindingNode%)
     Local l_startPathFindingNode%
     l_startPathFindingNode = p_startPathFindingNode
-    jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -87,7 +87,7 @@ End Function
 Function PathFindingInfo__m_addEndPathFindingNode_1__pO%(this%, p_endPathFindingNode%)
     Local l_endPathFindingNode%
     l_endPathFindingNode = p_endPathFindingNode
-    jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
     If (jexc <> 0) Then
         Return 0
     EndIf

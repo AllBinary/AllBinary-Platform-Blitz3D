@@ -90,7 +90,7 @@ End Function
 Function LapWidget__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this))
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

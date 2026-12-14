@@ -133,7 +133,7 @@ End Function
 Function CollidableDestroyableDamageableLayer__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    CollidableCompositeLayer__m_paint_1__hO(this, l_graphics)
+    CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -380,7 +380,7 @@ Function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO%(this%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+    CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -486,7 +486,7 @@ Function CollidableDestroyableDamageableLayer__m_toString_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     EndIf

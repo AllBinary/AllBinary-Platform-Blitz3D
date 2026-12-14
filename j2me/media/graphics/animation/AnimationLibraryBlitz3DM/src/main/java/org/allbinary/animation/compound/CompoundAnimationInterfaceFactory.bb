@@ -103,7 +103,7 @@ Function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO%(this%, p_sc
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
+        jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
         If (jexc <> 0) Then
             Exit
         EndIf

@@ -124,7 +124,7 @@ End Function
 Function SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO%(this%, p_rtsLayer%)
     Local l_rtsLayer%
     l_rtsLayer = p_rtsLayer
-    If (jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer) <> 0) Then
+    If (jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer) <> 0) Then
         Return 1
     Else
         Return 0
@@ -387,8 +387,8 @@ Function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO%(this%, p
             Return 0
         EndIf
     Else
-        If (jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer) = 0) Then
-            jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
+        If (jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer) = 0) Then
+            jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -423,7 +423,7 @@ Function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO%(this%, p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer)
+    jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -448,7 +448,7 @@ Function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO%(this%, p
         EndIf
     EndIf
     If (l_selectedLayer <> CollidableDestroyableDamageableLayer__s_getNullInstance_0()) Then
-        jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
+        jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
         If (jexc <> 0) Then
             Return 0
         EndIf

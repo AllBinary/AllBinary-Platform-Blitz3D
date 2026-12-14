@@ -164,7 +164,7 @@ Function PopupMenuInputProcessor__m_processMotionInputs_0%(this%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
         If (jexc <> 0) Then
             Return 0
         EndIf

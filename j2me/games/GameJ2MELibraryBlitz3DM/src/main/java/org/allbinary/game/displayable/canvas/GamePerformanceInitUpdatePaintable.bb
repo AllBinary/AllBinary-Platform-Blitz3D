@@ -72,7 +72,7 @@ Function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO%(this%, p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))
+    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -98,7 +98,7 @@ End Function
 Function GamePerformanceInitUpdatePaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_charArray%, l_charArray2%, l_size2%, l_size3%, l_size%, l_index%, jfirst_N71240%
     l_graphics = p_graphics
-    jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -123,19 +123,19 @@ End Function
 Function MyCanvas__m_isCommand_1__pO%(this%, p_command%)
     Local l_command%
     l_command = p_command
-    Return jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)
+    Return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
     Return 0
     Return 0
 End Function
 Function MyCanvas__m_addCommand_1__pO%(this%, p_command%)
     Local l_command%
     l_command = p_command
-    If (jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command) = 0) Then
-        jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command)
+    If (jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) = 0) Then
+        jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        Canvas__m_addCommand_1__hO(this, l_command)
+        Canvas__m_addCommand_1__hO__xCommand(this, l_command)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -146,11 +146,11 @@ End Function
 Function MyCanvas__m_removeCommand_1__pO%(this%, p_command%)
     Local l_command%
     l_command = p_command
-    jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command)
+    jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Canvas__m_removeCommand_1__hO(this, l_command)
+    Canvas__m_removeCommand_1__hO__xCommand(this, l_command)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -173,7 +173,7 @@ Function MyCanvas__m_removeAllCommands_0%(this%)
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
+        Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -187,7 +187,7 @@ End Function
 Function MyCanvas__m_setCommandListener_1__pO%(this%, p_l%)
     Local l_l%
     l_l = p_l
-    Canvas__m_setCommandListener_1__hO(this, l_l)
+    Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l)
     If (jexc <> 0) Then
         Return 0
     EndIf

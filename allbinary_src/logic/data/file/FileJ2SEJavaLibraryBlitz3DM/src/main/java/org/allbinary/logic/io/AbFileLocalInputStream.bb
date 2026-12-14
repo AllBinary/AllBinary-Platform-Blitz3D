@@ -17,7 +17,7 @@ End Function
 Function AbFileLocalInputStream__init_1%(this%, p_file%)
     Local l_file%
     l_file = p_file
-    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
     If (jexc <> 0) Then
         Return 0
     EndIf

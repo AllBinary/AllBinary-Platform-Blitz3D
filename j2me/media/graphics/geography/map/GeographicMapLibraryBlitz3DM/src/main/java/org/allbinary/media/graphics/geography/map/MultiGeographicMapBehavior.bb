@@ -49,7 +49,7 @@ Function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO%(this%, p_geographi
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        l_cellType = jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
+        l_cellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Exit
         EndIf

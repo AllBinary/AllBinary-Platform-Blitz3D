@@ -137,12 +137,12 @@ Function UnitWaypointBehavior__m_onWaypointEvent_1__pO%(this%, p_event%)
         Return 0
     EndIf
     If (jm_isSelected_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)) <> 0) Then
-        jm_addWaypointFromUser_1__hO(this, l_advancedRTSGameLayer)
+        jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer(this, l_advancedRTSGameLayer)
         If (jexc <> 0) Then
             Return 0
         EndIf
     ElseIf (jm_shouldAddWaypointFromBuilding_0(l_advancedRTSGameLayer) <> 0) Then
-        jm_addWaypointFromBuilding_1__hO(this, l_advancedRTSGameLayer)
+        jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer(this, l_advancedRTSGameLayer)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -164,7 +164,7 @@ Function UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO%(this%, p_advance
         jt_0 = (jm_getParentLayer_0(l_advancedRTSGameLayer) = jm_getParentLayer_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)))
     EndIf
     If jt_0 Then
-        If (jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer) = 0) Then
+        If (jm_contains_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer) = 0) Then
             jm_addWaypointFromBuilding_2__hOO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_advancedRTSGameLayer)
             If (jexc <> 0) Then
                 Return 0
@@ -175,7 +175,7 @@ Function UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO%(this%, p_advance
                     Return 0
                 EndIf
             EndIf
-            jm_add_1__hO(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer)
+            jm_add_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -197,7 +197,7 @@ Function UnitWaypointBehavior__m_insertWaypoint_2__pIO%(this%, p_index%, p_rtsLa
     Local l_index%, l_rtsLayer%
     l_index = p_index
     l_rtsLayer = p_rtsLayer
-    If (jm_canInsertWaypoint_2__hIO(this, l_index, l_rtsLayer) <> 0) Then
+    If (jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(this, l_index, l_rtsLayer) <> 0) Then
         jm_insertWaypoint_4__hOIOS(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_index, l_rtsLayer, jm_getName_0(this))
         If (jexc <> 0) Then
             Return 0
@@ -208,7 +208,7 @@ Function UnitWaypointBehavior__m_insertWaypoint_2__pIO%(this%, p_index%, p_rtsLa
                 Return 0
             EndIf
         EndIf
-        jm_addAt_2__hIO(UnitWaypointBehavior__uget_targetList(this), l_index, l_rtsLayer)
+        jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this), l_index, l_rtsLayer)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -253,11 +253,11 @@ Function UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO%(this%,
         Return 0
     EndIf
     If (l_size > 0) Then
-        l_geographicMapCellPositionBasicArrayList = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_pathsList)
+        l_geographicMapCellPositionBasicArrayList = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_pathsList)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_setGeographicMapCellHistoryPath_1__hO(this, l_geographicMapCellPositionBasicArrayList)
+        jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(this, l_geographicMapCellPositionBasicArrayList)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -299,7 +299,7 @@ Function UnitWaypointBehavior__m_canInsertWaypoint_2__pIO%(this%, p_index%, p_rt
     l_index = p_index
     l_rtsLayer = p_rtsLayer
     If (jm_size_0(UnitWaypointBehavior__uget_targetList(this)) > 4) Then
-    ElseIf (jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this), l_rtsLayer) <> 0) Then
+    ElseIf (jm_contains_1__hO__xCollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this), l_rtsLayer) <> 0) Then
     Else
         Return 1
     EndIf
@@ -325,21 +325,21 @@ Function UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO%(this%, p_buildingLa
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jm_contains_1__hO(l_list, l_geographicMapCellPosition) <> 0) Then
+    If (jm_contains_1__hO__xGeographicMapCellPosition(l_list, l_geographicMapCellPosition) <> 0) Then
         If (jm_insertWaypoint_2__hIO(this, 0, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this)) <> 0) Then
             jm_moveAwayFromBuilding_1__hO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this))
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            jm_setCurrentTargetLayerInterface_1__hO(this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this))
+            jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer(this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this))
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            l_pathsList = jm_getMoveOutOfBuildAreaPath_1__hO(l_buildingLayer, l_geographicMapCellPosition)
+            l_pathsList = jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition(l_buildingLayer, l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            jm_setClosestGeographicMapCellHistory_1__hO(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_pathsList)
+            jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_pathsList)
             If (jexc <> 0) Then
                 Return 0
             EndIf

@@ -167,7 +167,7 @@ End Function
 Function AllBinaryLayer__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    Layer__m_paint_1__hO(this, l_graphics)
+    Layer__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -387,7 +387,7 @@ Function AllBinaryLayer__m_toString_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -53,7 +53,7 @@ End Function
 Function CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO%(this%, p_basicColor%)
     Local l_basicColor%
     l_basicColor = p_basicColor
-    jm_setForegroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
+    jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -63,7 +63,7 @@ End Function
 Function CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO%(this%, p_basicColor%)
     Local l_basicColor%
     l_basicColor = p_basicColor
-    jm_setBackgroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
+    jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -141,7 +141,7 @@ Function CustomTextBoxIndexedAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf

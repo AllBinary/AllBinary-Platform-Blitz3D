@@ -49,8 +49,8 @@ End Function
 Function Advertisements__m_addPage_1__pO%(this%, p_advertisementProcessorInterface%)
     Local l_advertisementProcessorInterface%
     l_advertisementProcessorInterface = p_advertisementProcessorInterface
-    If (jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) = 0) Then
-        jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)
+    If (jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) = 0) Then
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -134,8 +134,8 @@ End Function
 Function Advertisements__m_addBanner_1__pO%(this%, p_advertisementProcessorInterface%)
     Local l_advertisementProcessorInterface%
     l_advertisementProcessorInterface = p_advertisementProcessorInterface
-    If (jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) = 0) Then
-        jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)
+    If (jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) = 0) Then
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf

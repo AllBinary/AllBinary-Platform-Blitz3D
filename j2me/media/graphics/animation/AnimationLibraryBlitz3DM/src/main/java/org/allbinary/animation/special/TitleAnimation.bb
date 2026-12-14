@@ -233,7 +233,7 @@ Function TitleAnimation__m_paintFrameXY_4__pOIII%(this%, p_graphics%, p_frame%, 
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -278,7 +278,7 @@ Function TitleAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_ax%, p_ay%)
                 Exit
             EndIf
         EndIf
-        jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
         If (jexc <> 0) Then
             Exit
         EndIf

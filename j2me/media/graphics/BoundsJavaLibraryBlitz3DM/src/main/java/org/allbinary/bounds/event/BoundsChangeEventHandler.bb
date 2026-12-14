@@ -58,7 +58,7 @@ Function BoundsChangeEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_ev
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_boundsChangeEventListener = l_eventListenerInterface
-    jm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener, l_eventObject)
+    jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

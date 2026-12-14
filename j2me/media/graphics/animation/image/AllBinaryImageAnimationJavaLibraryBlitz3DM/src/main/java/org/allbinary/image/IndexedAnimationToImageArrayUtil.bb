@@ -62,7 +62,7 @@ Function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO%(p_width%, p_he
         If (jexc <> 0) Then
             Exit
         EndIf
-        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
         If (jexc <> 0) Then
             Exit
         EndIf

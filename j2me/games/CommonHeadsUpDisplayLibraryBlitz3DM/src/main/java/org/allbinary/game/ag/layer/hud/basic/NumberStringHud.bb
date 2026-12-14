@@ -70,11 +70,11 @@ Function NumberStringHud__m_updateMeasurement_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    NumberStringHud__uset_offset(this, (jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))
+    NumberStringHud__uset_offset(this, (jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -139,7 +139,7 @@ Function NumberStringHud__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

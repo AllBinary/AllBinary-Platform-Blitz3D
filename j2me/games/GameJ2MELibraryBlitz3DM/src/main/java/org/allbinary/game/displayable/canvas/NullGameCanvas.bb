@@ -185,7 +185,7 @@ Function NullGameCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf

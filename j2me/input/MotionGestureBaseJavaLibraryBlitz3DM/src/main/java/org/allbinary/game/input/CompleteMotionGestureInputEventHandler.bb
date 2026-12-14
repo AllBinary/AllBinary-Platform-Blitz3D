@@ -61,8 +61,8 @@ End Function
 Function CompleteMotionGestureInputEventHandler__m_addListener_1__pO%(this%, p_completeMotionGestureInputEventListener%)
     Local l_completeMotionGestureInputEventListener%
     l_completeMotionGestureInputEventListener = p_completeMotionGestureInputEventListener
-    If (jm_contains_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener) = 0) Then
-        jm_add_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)
+    If (jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener) = 0) Then
+        jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -85,11 +85,11 @@ End Function
 Function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -113,7 +113,7 @@ Function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO%(this%, p_eve
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener, l_eventObject)
+            jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListener, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -138,7 +138,7 @@ Function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO%(this%, p_eve
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -150,7 +150,7 @@ Function CompleteMotionGestureInputEventHandler__m_process_2__pOO%(this%, p_even
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_completeMotionGestureInputEventListenerInterface = l_eventListenerInterface
-    jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListenerInterface, l_eventObject)
+    jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

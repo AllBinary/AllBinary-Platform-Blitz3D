@@ -154,7 +154,7 @@ Function GameConfigurationCentral__m_load_1__pO%(this%, p_abeClientInformation%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -171,7 +171,7 @@ Function GameConfigurationCentral__m_load_1__pO%(this%, p_abeClientInformation%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_value = jm_get_1__hO(l_hashtable, l_anyType)
+            l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType)
             If (jexc <> 0) Then
                 Exit
             EndIf

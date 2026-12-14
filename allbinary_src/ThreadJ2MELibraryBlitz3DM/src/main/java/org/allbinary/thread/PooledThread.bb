@@ -72,7 +72,7 @@ Function PooledThread__m_run_0%(this%)
                 Exit
             EndIf
             jsetf_runningTask(PooledThread__uget_threadPool(this), 1)
-            jm_startTask_1__hO(PooledThread__uget_threadPool(this), l_task2)
+            jm_startTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -106,7 +106,7 @@ Function PooledThread__m_run_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_completedTask_1__hO(PooledThread__uget_threadPool(this), l_task2)
+            jm_completedTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -124,7 +124,7 @@ Function PooledThread__m_run_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_put_4__hSOSU(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e)
+            jm_put_4__hSOSU(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e)
             If (jexc <> 0) Then
                 Exit
             EndIf

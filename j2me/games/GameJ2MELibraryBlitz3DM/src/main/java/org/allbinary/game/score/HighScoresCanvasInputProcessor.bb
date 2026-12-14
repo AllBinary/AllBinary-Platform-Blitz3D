@@ -49,7 +49,7 @@ End Function
 Function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO%(this%, p_gameKeyEvent%)
     Local l_gameKeyEvent%
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -63,7 +63,7 @@ End Function
 Function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO%(this%, p_gameKeyEvent%)
     Local l_gameKeyEvent%
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -77,7 +77,7 @@ End Function
 Function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO%(this%, p_gameKeyEvent%)
     Local l_gameKeyEvent%
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf

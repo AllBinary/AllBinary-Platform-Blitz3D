@@ -86,7 +86,7 @@ Function GameFeatureChoiceGroups__m_add_2__pSO%(this%, p_name%, p_list%)
     Local l_name%, l_list%
     l_name = p_name
     l_list = p_list
-    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
+    jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
     If (jexc <> 0) Then
         Return 0
     EndIf

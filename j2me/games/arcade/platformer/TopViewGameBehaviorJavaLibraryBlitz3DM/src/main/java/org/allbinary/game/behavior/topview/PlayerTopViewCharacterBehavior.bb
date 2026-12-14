@@ -46,7 +46,7 @@ Function PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO%(this%, p_lay
     l_y = p_y
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
+    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
     If (jexc <> 0) Then
         Return 0
     EndIf

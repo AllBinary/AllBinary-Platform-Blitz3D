@@ -83,7 +83,7 @@ Function FlockingAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
             Exit
         EndIf
         If (jm_getType_0(l_allBinaryLayer) <> WeaponLayer__s_getStaticType_0()) Then
-            l_distance = jm_getXYDistance_1__hO(this, l_allBinaryLayer)
+            l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer)
             If (jexc <> 0) Then
                 Exit
             EndIf

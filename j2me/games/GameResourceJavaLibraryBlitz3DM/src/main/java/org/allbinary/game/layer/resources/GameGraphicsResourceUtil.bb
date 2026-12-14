@@ -123,7 +123,7 @@ Function GameGraphicsResourceUtil__m_getString_0%(this%)
     ElseIf (jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)) <> 0) Then
         l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)
     EndIf
-    Return jm_getStringForFeature_1__hO(this, l_graphicsFeature)
+    Return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature)
     Return 0
     Return 0
 End Function

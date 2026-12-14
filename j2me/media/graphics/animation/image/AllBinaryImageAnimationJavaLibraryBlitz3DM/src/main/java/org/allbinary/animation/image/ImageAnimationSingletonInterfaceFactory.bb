@@ -19,7 +19,7 @@ Function ImageAnimationSingletonInterfaceFactory__init_3%(this%, p_animationInte
     l_animationInterface = p_animationInterface
     l_width = p_width
     l_height = p_height
-    SingletonAnimationInterfaceFactory__init_1(this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()))
+    SingletonAnimationInterfaceFactory__init_1(this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO__xint_int_Animation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     EndIf

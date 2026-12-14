@@ -69,14 +69,14 @@ End Function
 Function LayerManager__m_contains_1__pO%(this%, p_layerInterface%)
     Local l_layerInterface%
     l_layerInterface = p_layerInterface
-    Return jm_contains_1__hO(LayerManager__uget_list(this), l_layerInterface)
+    Return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
     Return 0
     Return 0
 End Function
 Function LayerManager__m_update_1__pO%(this%, p_layerInterface%)
     Local l_layerInterface%, l_had%, l_nextLayerInterface%, l_size%, l_index%, jfirst_N71528%
     l_layerInterface = p_layerInterface
-    l_had = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
+    l_had = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -101,7 +101,7 @@ Function LayerManager__m_update_1__pO%(this%, p_layerInterface%)
                 Exit
             EndIf
             If (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) Then
-                jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
+                jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -111,7 +111,7 @@ Function LayerManager__m_update_1__pO%(this%, p_layerInterface%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
+        jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -142,7 +142,7 @@ Function LayerManager__m_insert_1__pO%(this%, p_layerInterface%)
             Exit
         EndIf
         If (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) Then
-            jm_appendAt_2__hOI(this, l_layerInterface, l_index)
+            jm_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -152,7 +152,7 @@ Function LayerManager__m_insert_1__pO%(this%, p_layerInterface%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hO(this, l_layerInterface)
+    jm_append_1__hO__xAllBinaryLayer(this, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -162,11 +162,11 @@ End Function
 Function LayerManager__m_append_1__pO%(this%, p_layerInterface%)
     Local l_layerInterface%
     l_layerInterface = p_layerInterface
-    jm_append_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
+    jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
+    jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -177,11 +177,11 @@ Function LayerManager__m_appendAt_2__pOI%(this%, p_layerInterface%, p_index%)
     Local l_layerInterface%, l_index%
     l_layerInterface = p_layerInterface
     l_index = p_index
-    jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
+    jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
+    jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -191,11 +191,11 @@ End Function
 Function LayerManager__m_remove_1__pO%(this%, p_layerInterface%)
     Local l_layerInterface%, l_result%
     l_layerInterface = p_layerInterface
-    jm_remove_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
+    jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_result = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
+    l_result = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -261,7 +261,7 @@ Function LayerManager__m_paint_3__pOII%(this%, p_g%, p_x%, p_y%)
             jt_0 = (jm_isVisible_0(l_comp) <> 0)
         EndIf
         If jt_0 Then
-            jm_paint_1__hO(l_comp, l_g)
+            jm_paint_1__hO__xGraphics(l_comp, l_g)
             If (jexc <> 0) Then
                 Exit
             EndIf

@@ -67,7 +67,7 @@ End Function
 Function AbstractArrayListPool__m_add_1__pO%(this%, p_cacheableInterface%)
     Local l_cacheableInterface%
     l_cacheableInterface = p_cacheableInterface
-    jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
+    jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

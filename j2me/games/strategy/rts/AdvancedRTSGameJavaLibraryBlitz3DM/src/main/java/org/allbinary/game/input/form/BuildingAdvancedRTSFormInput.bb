@@ -53,7 +53,7 @@ End Function
 Function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO%(this%, p_allBinaryGameLayerManager%)
     Local l_allBinaryGameLayerManager%, l_geographicMapCompositeInterface%, l_geographicMapInterface%
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -114,7 +114,7 @@ Function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO%(this%, p_rt
         EndIf
         Return 0
     EndIf
-    Return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface)
+    Return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface)
     Return 0
     Return 0
 End Function
@@ -123,7 +123,7 @@ Function BuildingAdvancedRTSFormInput__m_add_3__pOOO%(this%, p_rtsPlayerLayerInt
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerManager = p_layerManager
     l_layerInterface = p_layerInterface
-    jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
+    jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -137,7 +137,7 @@ Function BuildingAdvancedRTSFormInput__m_add_3__pOOO%(this%, p_rtsPlayerLayerInt
             Return 0
         EndIf
     EndIf
-    BuildingRTSFormInput__m_add_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+    BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

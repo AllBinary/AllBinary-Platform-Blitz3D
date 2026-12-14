@@ -60,7 +60,7 @@ End Function
 Function PathFindingThreadPool__m_runTaskWithPriority_1__pO%(this%, p_task%)
     Local l_task%
     l_task = p_task
-    ThreadPool__m_runTaskWithPriority_1__hO(this, l_task)
+    ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -70,7 +70,7 @@ End Function
 Function PathFindingThreadPool__m_runTask_1__pO%(this%, p_task%)
     Local l_task%
     l_task = p_task
-    ThreadPool__m_runTask_1__hO(this, l_task)
+    ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
     If (jexc <> 0) Then
         Return 0
     EndIf

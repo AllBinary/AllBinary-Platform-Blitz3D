@@ -130,7 +130,7 @@ Function PathAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
                         If (jexc <> 0) Then
                             Exit
                         EndIf
-                    ElseIf (jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition) <> 0) Then
+                    ElseIf (jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition) <> 0) Then
                         jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this))
                         If (jexc <> 0) Then
                             Exit
@@ -165,7 +165,7 @@ Function PathAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
                     If (jexc <> 0) Then
                         Exit
                     EndIf
-                    jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
+                    jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
                     If (jexc <> 0) Then
                         Exit
                     EndIf

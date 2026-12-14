@@ -90,7 +90,7 @@ Function LayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerManager%)
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)
+        jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)
         If (jexc <> 0) Then
             Exit
         EndIf

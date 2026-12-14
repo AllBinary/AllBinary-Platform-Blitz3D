@@ -29,7 +29,7 @@ Function RectangleFilledAdjustedAnimation__init_5%(this%, p_width%, p_height%, p
     RectangleFilledAdjustedAnimation__initFields(this)
     RectangleFilledAdjustedAnimation__uset_offsetX(this, l_offsetX)
     RectangleFilledAdjustedAnimation__uset_offsetY(this, l_offsetY)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -60,7 +60,7 @@ Function RectangleFilledAdjustedAnimation__m_paintXY_3__pOII%(this%, p_graphics%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this)), (l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this)))
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, (l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this)), (l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -89,7 +89,7 @@ End Function
 Function RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO%(this%, p_basicColor%)
     Local l_basicColor%
     l_basicColor = p_basicColor
-    RectangleFilledAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

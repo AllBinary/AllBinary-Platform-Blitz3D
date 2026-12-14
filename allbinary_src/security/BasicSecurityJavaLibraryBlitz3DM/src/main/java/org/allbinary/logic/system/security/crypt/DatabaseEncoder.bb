@@ -104,7 +104,7 @@ Function DatabaseEncoder__s_decode_1__pS%(p_value%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_vector = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0())
+        l_vector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit
         EndIf

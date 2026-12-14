@@ -23,7 +23,7 @@ Function BufferedLineReader__init_1%(this%, p_file%)
         Return 0
     EndIf
     BufferedLineReader__initFields(this)
-    BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))))
+    BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))))
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -118,7 +118,7 @@ Function VectorMirrorGenerator__m_getInstance_2__pAI%(this%, p_points%, p_width%
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+            jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -136,7 +136,7 @@ Function VectorMirrorGenerator__m_getInstance_2__pAI%(this%, p_points%, p_width%
             If (Not (l_index < jr_alen(l_points))) Then
                 Exit
             EndIf
-            jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
+            jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -144,7 +144,7 @@ Function VectorMirrorGenerator__m_getInstance_2__pAI%(this%, p_points%, p_width%
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_newPoints = jm_toAnimationArrayFromListOfPointList_1__hO(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
+        l_newPoints = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
         If (jexc <> 0) Then
             Exit
         EndIf

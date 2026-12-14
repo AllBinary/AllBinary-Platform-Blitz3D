@@ -75,7 +75,7 @@ End Function
 Function HighScores__m_addHighScore_1__pO%(this%, p_newHighScore%)
     Local l_newHighScore%
     l_newHighScore = p_newHighScore
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
+    jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
     If (jexc <> 0) Then
         Return 0
     EndIf

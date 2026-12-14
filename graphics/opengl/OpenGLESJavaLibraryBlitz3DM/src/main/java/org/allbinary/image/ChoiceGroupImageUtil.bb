@@ -99,7 +99,7 @@ Function ChoiceGroupImageUtil__m_init_0%(this%)
     Return 0
     Return 0
 End Function
-Function ChoiceGroupImageUtil__m_update_1__pO%(this%, p_gl%)
+Function ChoiceGroupImageUtil__m_update_1__pO__xGL%(this%, p_gl%)
     Local l_gl%, l_features%, l_choiceGroupFactory%, l_imageArray%, l_preResourceImageUtil%
     Local l_size%, l_index%, jfirst_N72406%
     l_gl = p_gl
@@ -147,7 +147,7 @@ Function ChoiceGroupImageUtil__m_update_1__pO%(this%, p_gl%)
     Return 0
     Return 0
 End Function
-Function ChoiceGroupImageUtil__m_update_1__pO%(this%, p_graphics%)
+Function ChoiceGroupImageUtil__m_update_1__pO__xGraphics%(this%, p_graphics%)
     Local l_graphics%, l_features%, l_choiceGroupFactory%, l_imageArray%, l_preResourceImageUtil%
     Local l_size%, l_index%, jfirst_N72912%
     l_graphics = p_graphics

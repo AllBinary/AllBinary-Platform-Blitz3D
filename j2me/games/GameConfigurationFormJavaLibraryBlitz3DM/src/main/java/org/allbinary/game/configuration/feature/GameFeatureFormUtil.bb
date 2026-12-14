@@ -63,7 +63,7 @@ Function GameFeatureFormUtil__s_getInstance_0%()
 End Function
 Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI%(this%, p_hashtable%, p_name%, p_option%)
     Local l_hashtable%, l_name%, l_option%, l_stringMaker%, l_choiceGroup%, l_list%, l_features%
-    Local l_ADD_CHOICE%, l_GET_CHOICE_GROUP%, l_size%, l_index%, jfirst_N80828%, l_gameFeature%
+    Local l_ADD_CHOICE%, l_GET_CHOICE_GROUP%, l_size%, l_index%, jfirst_N81198%, l_gameFeature%
     l_hashtable = p_hashtable
     l_name = p_name
     l_option = p_option
@@ -75,7 +75,7 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI%(this%, p_hashtable%, p_n
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_list = jm_get_1__hO(l_hashtable, l_name)
+    l_list = jm_get_1__hO__xAny(l_hashtable, l_name)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -90,12 +90,12 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI%(this%, p_hashtable%, p_n
         Return 0
     EndIf
     l_index = 0
-    jfirst_N80828 = 1
+    jfirst_N81198 = 1
     Repeat
-        If (Not jfirst_N80828) Then
+        If (Not jfirst_N81198) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N80828 = 0
+        jfirst_N81198 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -115,7 +115,7 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI%(this%, p_hashtable%, p_n
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) Then
+        If (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) Then
             jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1)
             If (jexc <> 0) Then
                 Exit
@@ -131,7 +131,7 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI%(this%, p_hashtable%, p_n
 End Function
 Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI%(this%, p_form%, p_hashtable%, p_option%)
     Local l_form%, l_hashtable%, l_option%, l_stringMaker%, l_ADDING_CHOICE_GROUP%, l_ADD_CHOICE_GROUP%
-    Local l_size%, l_objectArray%, l_name%, l_index%, jfirst_N81645%
+    Local l_size%, l_objectArray%, l_name%, l_index%, jfirst_N82015%
     l_form = p_form
     l_hashtable = p_hashtable
     l_option = p_option
@@ -145,18 +145,18 @@ Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI%(this%, p_form%, p_hashta
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_name = 0
     l_index = 0
-    jfirst_N81645 = 1
+    jfirst_N82015 = 1
     Repeat
-        If (Not jfirst_N81645) Then
+        If (Not jfirst_N82015) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N81645 = 0
+        jfirst_N82015 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -172,7 +172,7 @@ Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI%(this%, p_form%, p_hashta
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI(this, l_hashtable, l_name, l_option))
+        jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this, l_hashtable, l_name, l_option))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -184,19 +184,19 @@ Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI%(this%, p_form%, p_hashta
     Return 0
 End Function
 Function GameFeatureFormUtil__m_setDefault_1__pO%(this%, p_form%)
-    Local l_form%, l_size%, l_index%, jfirst_N82135%, l_item%
+    Local l_form%, l_size%, l_index%, jfirst_N82505%, l_item%
     l_form = p_form
     l_size = jm_size_0(l_form)
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = 0
-    jfirst_N82135 = 1
+    jfirst_N82505 = 1
     Repeat
-        If (Not jfirst_N82135) Then
+        If (Not jfirst_N82505) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N82135 = 0
+        jfirst_N82505 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -205,12 +205,12 @@ Function GameFeatureFormUtil__m_setDefault_1__pO%(this%, p_form%)
             Exit
         EndIf
         If jisa(jclass(l_item), jcid_GameConfigurationGauge) Then
-            jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item)
+            jm_setDefault_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item)
             If (jexc <> 0) Then
                 Exit
             EndIf
         ElseIf jisa(jclass(l_item), jcid_ChoiceGroup) Then
-            jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), l_item)
+            jm_setDefault_1__hO__xChoiceGroup(GameFeatureUtil__s_getInstance_0(), l_item)
             If (jexc <> 0) Then
                 Exit
             EndIf

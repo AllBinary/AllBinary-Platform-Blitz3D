@@ -87,7 +87,7 @@ Function ImageJ2MEScaleUtil__m_scale_3__pOII%(this%, p_image%, p_width%, p_heigh
     l_image = p_image
     l_width = p_width
     l_height = p_height
-    l_scaledImage = jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1)
+    l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1)
     If (jexc <> 0) Then
         Return 0
     EndIf

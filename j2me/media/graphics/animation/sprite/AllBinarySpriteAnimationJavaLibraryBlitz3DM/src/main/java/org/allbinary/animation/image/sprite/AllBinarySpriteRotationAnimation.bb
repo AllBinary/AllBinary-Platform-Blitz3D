@@ -69,11 +69,11 @@ End Function
 Function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO%(this%, p_direction%)
     Local l_direction%, l_angle%
     l_direction = p_direction
-    l_angle = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction)
+    l_angle = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_adjustFrameToAngle_1__hO(this, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -83,7 +83,7 @@ End Function
 Function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO%(this%, p_angle%)
     Local l_angle%
     l_angle = p_angle
-    jm_adjustFrameToAngle_1__hO(this, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
     If (jexc <> 0) Then
         Return 0
     EndIf

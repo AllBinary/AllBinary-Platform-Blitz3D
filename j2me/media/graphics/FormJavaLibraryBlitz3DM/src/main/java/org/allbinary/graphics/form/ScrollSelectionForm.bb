@@ -118,7 +118,7 @@ Function ScrollSelectionForm__s_createForm_6__pSAOIOO%(p_title%, p_items%, p_for
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_putF_3__hSOS(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings))
+            jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings))
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -218,7 +218,7 @@ Function ScrollSelectionForm__m_init_2__pOO%(this%, p_rectangle%, p_formType%)
     Local l_rectangle%, l_formType%, l_formTypeFactory%
     l_rectangle = p_rectangle
     l_formType = p_formType
-    PaintableForm__m_init_2__hOO(this, l_rectangle, l_formType)
+    PaintableForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -320,7 +320,7 @@ Function ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII%(thi
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    Return (l_dx + jm_getDiffX_1__hO(this, l_item))
+    Return (l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item))
     Return 0
     Return 0
 End Function
@@ -330,21 +330,21 @@ Function ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOI
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    Return (l_dx + jm_getDiffX_1__hO(this, l_item))
+    Return (l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item))
     Return 0
     Return 0
 End Function
 Function ScrollSelectionForm__m_append_1__pO%(this%, p_item%)
     Local l_item%
     l_item = p_item
-    Return PaintableForm__m_append_1__hO(this, l_item)
+    Return PaintableForm__m_append_1__hO__xABCustomItem(this, l_item)
     Return 0
     Return 0
 End Function
 Function ScrollSelectionForm__m_getSelectedItem_1__pO%(this%, p_point%)
     Local l_point%, l_index%
     l_point = p_point
-    l_index = jm_getSelectedIndexForPoint_1__hO(this, l_point)
+    l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(this, l_point)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -476,7 +476,7 @@ Function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO%(this%, p_point%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_diffX = jm_getDx_4__hIOII(ScrollSelectionForm__uget_formTypeItemIndexDx(this), l_index, l_item, l_dx, l_dy)
+        l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionForm__uget_formTypeItemIndexDx(this), l_index, l_item, l_dx, l_dy)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -601,7 +601,7 @@ Function ScrollSelectionForm__m_isInForm_1__pO%(this%, p_point%)
     Local l_point%
     l_point = p_point
     If (jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), (ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this)), (jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), (jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), jm_getX_0(l_point), jm_getY_0(l_point)) <> 0) Then
-        jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM())
+        jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM())
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -618,7 +618,7 @@ Function ScrollSelectionForm__m_paintItem_5__pOIOII%(this%, p_graphics%, p_index
     l_item = p_item
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(l_item, l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -639,7 +639,7 @@ Function ScrollSelectionForm__m_paintItem_5__pOIOII%(this%, p_graphics%, p_index
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
+    Return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
     Return 0
     Return 0
 End Function
@@ -654,11 +654,11 @@ Function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII%(this%, p_graphics
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintUnselected_3__hOII(l_item, l_graphics, l_x, l_y)
+    jm_paintUnselected_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
+    Return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
     Return 0
     Return 0
 End Function

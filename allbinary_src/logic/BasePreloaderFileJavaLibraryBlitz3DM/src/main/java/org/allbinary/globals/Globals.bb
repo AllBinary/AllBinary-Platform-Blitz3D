@@ -75,11 +75,11 @@ Function Globals__m_init_2__pOS%(this%, p_classLoader%, p_pathString%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader)
+    WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader)
     If (jexc <> 0) Then
         Return 0
     EndIf

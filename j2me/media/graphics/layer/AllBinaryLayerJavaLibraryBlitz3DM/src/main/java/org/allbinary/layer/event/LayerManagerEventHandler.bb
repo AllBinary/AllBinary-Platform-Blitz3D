@@ -69,8 +69,8 @@ End Function
 Function LayerManagerEventHandler__m_addListener_1__pO%(this%, p_layerManagerEventListener%)
     Local l_layerManagerEventListener%
     l_layerManagerEventListener = p_layerManagerEventListener
-    If (jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener) = 0) Then
-        jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
+    If (jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener) = 0) Then
+        jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -93,11 +93,11 @@ End Function
 Function LayerManagerEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -120,7 +120,7 @@ Function LayerManagerEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+            jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -145,7 +145,7 @@ Function LayerManagerEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -170,7 +170,7 @@ Function LayerManagerEventHandler__m_fireDeleteEvent_1__pO%(this%, p_eventObject
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -206,7 +206,7 @@ Function LayerManagerEventHandler__m_fireDeleteEvent_1__pO%(this%, p_eventObject
                 Exit
             EndIf
             l_layerManagerEventListenerInterface = (l_eventListenerInterface)
-            jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -240,7 +240,7 @@ Function LayerManagerEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_ev
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_layerManagerEventListenerInterface = (l_eventListenerInterface)
-    jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+    jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

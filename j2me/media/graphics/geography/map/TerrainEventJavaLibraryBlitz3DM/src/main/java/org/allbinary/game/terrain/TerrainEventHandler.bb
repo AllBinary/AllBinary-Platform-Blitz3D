@@ -45,7 +45,7 @@ Function TerrainEventHandler__s_getInstance_1__pO%(p_anyType%)
     Local l_anyType%, l_eventHandlerCanBeNull%
     TerrainEventHandler__clinit()
     l_anyType = p_anyType
-    l_eventHandlerCanBeNull = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType)
+    l_eventHandlerCanBeNull = jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -54,7 +54,7 @@ Function TerrainEventHandler__s_getInstance_1__pO%(p_anyType%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
+        jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -86,8 +86,8 @@ End Function
 Function TerrainEventHandler__m_addListener_1__pO%(this%, p_terrainEventListener%)
     Local l_terrainEventListener%
     l_terrainEventListener = p_terrainEventListener
-    If (jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener) = 0) Then
-        jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener)
+    If (jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener) = 0) Then
+        jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -110,11 +110,11 @@ End Function
 Function TerrainEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -137,7 +137,7 @@ Function TerrainEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject)
+            jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -162,7 +162,7 @@ Function TerrainEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -174,7 +174,7 @@ Function TerrainEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_eventLi
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_terrainEventListenerInterface = l_eventListenerInterface
-    jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject)
+    jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

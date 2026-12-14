@@ -436,7 +436,7 @@ Function DisplayInfoSingleton__m_add_1__pS%(this%, p_reason%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
+    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -700,7 +700,7 @@ Function DisplayInfoSingleton__m_toString_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return jm_toStringAppend_1__hO(this, l_stringBuffer)
+    Return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     Return 0
     Return 0
 End Function

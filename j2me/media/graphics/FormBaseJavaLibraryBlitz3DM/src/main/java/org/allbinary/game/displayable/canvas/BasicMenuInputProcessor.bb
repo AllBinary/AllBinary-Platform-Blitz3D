@@ -51,7 +51,7 @@ End Function
 Function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO%(this%, p_motionGestureEvent%)
     Local l_motionGestureEvent%
     l_motionGestureEvent = p_motionGestureEvent
-    jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
+    jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -84,7 +84,7 @@ Function WaypointPathRunnableBase__m_setPriority_0%(this%)
     l_pathFindingLayer = WaypointPathRunnableBase__uget_pathFindingLayer(this)
     l_targetLayer = WaypointPathRunnableBase__uget_targetPathFindingLayer(this)
     If (l_targetLayer <> 0) Then
-        l_distance = jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer)
+        l_distance = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer)
         If (jexc <> 0) Then
             Return 0
         EndIf

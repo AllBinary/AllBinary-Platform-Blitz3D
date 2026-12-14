@@ -58,7 +58,7 @@ Function SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotion
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+        jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
         If (jexc <> 0) Then
             Exit
         EndIf

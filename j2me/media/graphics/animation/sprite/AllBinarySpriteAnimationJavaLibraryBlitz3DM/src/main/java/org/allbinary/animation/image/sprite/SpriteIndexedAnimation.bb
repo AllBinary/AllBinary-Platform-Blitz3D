@@ -108,7 +108,7 @@ Function SpriteIndexedAnimation__m_paintFrame_4__pOIII%(this%, p_graphics%, p_fr
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -124,7 +124,7 @@ Function SpriteIndexedAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -134,7 +134,7 @@ End Function
 Function SpriteIndexedAnimation__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

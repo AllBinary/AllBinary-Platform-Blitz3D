@@ -71,7 +71,7 @@ Function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO%(this%, p_wid
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -96,7 +96,7 @@ Function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO%(this%, p_width%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -116,7 +116,7 @@ Function ImageSwtRotationUtil__m_rotateImage_4__pOOOI%(this%, p_originalSwtImage
     l_newSwtImage = p_newSwtImage
     l_gc = p_gc
     l_totalAngle = p_totalAngle
-    Return jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
+    Return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
     Return 0
     Return 0
 End Function
@@ -126,13 +126,13 @@ Function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI%(this%, p_bufferedI
     l_newSwtImage = p_newSwtImage
     l_gc = p_gc
     l_totalAngle = p_totalAngle
-    Return jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
+    Return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
     Return 0
     Return 0
 End Function
 Function ImageSwtRotationUtil__m_getRotatedImages_3__pOII%(this%, p_bufferedImage%, p_numberOfFrames%, p_totalAngle%)
     Local l_bufferedImage%, l_numberOfFrames%, l_totalAngle%, l_bufferedImageArray%, l_angle%
-    Local l_size%, l_index%, jfirst_N76512%
+    Local l_size%, l_index%, jfirst_N76648%
     l_bufferedImage = p_bufferedImage
     l_numberOfFrames = p_numberOfFrames
     l_totalAngle = p_totalAngle
@@ -143,17 +143,17 @@ Function ImageSwtRotationUtil__m_getRotatedImages_3__pOII%(this%, p_bufferedImag
     l_angle = 0
     l_size = jr_alen(l_bufferedImageArray)
     l_index = 0
-    jfirst_N76512 = 1
+    jfirst_N76648 = 1
     Repeat
-        If (Not jfirst_N76512) Then
+        If (Not jfirst_N76648) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N76512 = 0
+        jfirst_N76648 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
         l_angle = ((jidiv(l_totalAngle, l_size)) * l_index)
-        jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle))
+        jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -168,7 +168,7 @@ End Function
 Function ImageSwtRotationUtil__m_createSpriteImage_1__pA%(this%, p_bufferedImageArray%)
     Local l_bufferedImageArray%, l_columns%, l_rows%, l_size%, l_firstBufferedImage%, l_imageData%
     Local l_bufferedImage%, l_gc%, l_columnIndex%, l_rowIndex%, l_nextBufferedImage%, l_index%
-    Local jfirst_N77502%, jt_0%
+    Local jfirst_N77638%, jt_0%
     l_bufferedImageArray = p_bufferedImageArray
     l_columns = 9
     l_rows = 0
@@ -208,12 +208,12 @@ Function ImageSwtRotationUtil__m_createSpriteImage_1__pA%(this%, p_bufferedImage
     l_rowIndex = 0
     l_nextBufferedImage = 0
     l_index = 0
-    jfirst_N77502 = 1
+    jfirst_N77638 = 1
     Repeat
-        If (Not jfirst_N77502) Then
+        If (Not jfirst_N77638) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N77502 = 0
+        jfirst_N77638 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

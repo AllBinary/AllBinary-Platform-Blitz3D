@@ -55,7 +55,7 @@ Function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII%(this%, p_graphics%, 
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -67,7 +67,7 @@ Function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII%(this%, p_graphics%, 
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y)
         If (jexc <> 0) Then
             Exit
         EndIf

@@ -60,11 +60,11 @@ End Function
 Function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO%(this%, p_displayChangeEventListener%)
     Local l_displayChangeEventListener%
     l_displayChangeEventListener = p_displayChangeEventListener
-    jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
+    jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
+    jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -90,7 +90,7 @@ Function GameLevelDisplayChangeEventListenersFactory__m_clear_0%(this%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener)
+        jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener)
         If (jexc <> 0) Then
             Exit
         EndIf

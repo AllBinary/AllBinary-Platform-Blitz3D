@@ -99,7 +99,7 @@ Function OpenGLESGL10Image__m_set_1__pO%(this%, p_gl%)
     Local l_gl%, l_gl10%
     l_gl = p_gl
     l_gl10 = l_gl
-    If (OpenGLESImage__m_initTexture_1__hO(this, l_gl10) <> 0) Then
+    If (OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10) <> 0) Then
         jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
         If (jexc <> 0) Then
             Return 0
@@ -128,7 +128,7 @@ Function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII%(this%, p_gl%, p_viewHeig
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
+    jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -141,7 +141,7 @@ Function OpenGLESGL10Image__m_draw_4__pOIII%(this%, p_gl%, p_x%, p_y%, p_z%)
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
+    jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -318,11 +318,11 @@ Function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII%(this%, p_gl%, p_viewHe
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -472,11 +472,11 @@ Function OpenGLESGL10Image_1__m_draw_4__pOIII%(this%, p_gl%, p_x%, p_y%, p_z%)
         Return 0
     EndIf
     l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(this)
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf

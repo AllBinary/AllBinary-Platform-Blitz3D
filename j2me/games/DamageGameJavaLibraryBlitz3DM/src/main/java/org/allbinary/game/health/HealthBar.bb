@@ -62,7 +62,7 @@ End Function
 Function HealthBar__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -72,7 +72,7 @@ End Function
 Function HealthBar__m_paintThreed_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf

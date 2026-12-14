@@ -63,7 +63,7 @@ Function FileFactory__m_getInstance_2__pOS%(this%, p_file%, p_childFilePath%)
     Local l_file%, l_childFilePath%
     l_file = p_file
     l_childFilePath = p_childFilePath
-    Return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+    Return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath)
     Return 0
     Return 0
 End Function

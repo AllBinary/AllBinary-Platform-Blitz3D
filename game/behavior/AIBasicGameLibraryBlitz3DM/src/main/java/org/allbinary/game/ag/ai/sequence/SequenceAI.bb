@@ -55,7 +55,7 @@ End Function
 Function SequenceAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
     Local l_allBinaryLayerManager%
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager)
+    jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf

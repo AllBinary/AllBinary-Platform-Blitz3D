@@ -62,11 +62,11 @@ Function BuildingLayer__init_17%(this%, p_remoteInfo%, p_buildingPropertiesFacto
         Return 0
     EndIf
     BuildingLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableRTSBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(this, CollidableRTSBehavior__new_1(1))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()))
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -135,7 +135,7 @@ Function BuildingLayer__m_initVisibility_1__pO%(this%, p_rtsPlayerLayerInterface
     Else
         BuildingLayer__uset_local(this, 0)
     EndIf
-    AdvancedRTSGameLayer__m_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -145,7 +145,7 @@ End Function
 Function BuildingLayer__m_construct_1__pO%(this%, p_rtsPlayerLayerInterface%)
     Local l_rtsPlayerLayerInterface%
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
-    AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -253,7 +253,7 @@ Function BuildingLayer__m_processBuiltTick_1__pO%(this%, p_allBinaryLayerManager
             EndIf
         EndIf
     Else
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager)
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -436,16 +436,16 @@ Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            If (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) <> l_NO_DIRECTION) Then
+            If (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) <> l_NO_DIRECTION) Then
                 l_list = BasicArrayListS__new_1(1)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_add_1__hO(l_list, l_surroundGeographicMapCellPosition)
+                jm_add_1__hO__xGeographicMapCellPosition(l_list, l_surroundGeographicMapCellPosition)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_add_1__hO(l_pathsList, l_list)
+                jm_add_1__hO__xBasicArrayList(l_pathsList, l_list)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -454,7 +454,7 @@ Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0%(this%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_put_2__hOO(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList)
+        jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -468,7 +468,7 @@ End Function
 Function BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO%(this%, p_geographicMapCellPosition%)
     Local l_geographicMapCellPosition%, l_pathsList%
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_pathsList = jm_get_1__hO(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition)
+    l_pathsList = jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -490,15 +490,15 @@ Function BuildingLayer__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
     If (jm_isVisible_0(this) <> 0) Then
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_paint_1__hO(BuildingLayer__uget_healthBar(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_healthBar(this), l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -541,7 +541,7 @@ Function BuildingLayer__m_addVisibility_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -549,7 +549,7 @@ Function BuildingLayer__m_addVisibility_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -562,7 +562,7 @@ Function BuildingLayer__m_removeVisibility_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -570,7 +570,7 @@ Function BuildingLayer__m_removeVisibility_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
     If (jexc <> 0) Then
         Return 0
     EndIf

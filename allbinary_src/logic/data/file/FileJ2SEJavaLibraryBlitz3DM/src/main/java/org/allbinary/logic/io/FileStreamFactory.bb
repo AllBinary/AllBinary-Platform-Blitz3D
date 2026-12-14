@@ -67,11 +67,11 @@ Function FileStreamFactory__m_getFileInputStreamInstance_2__pSS%(this%, p_path%,
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+    Return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     Return 0
     Return 0
 End Function
@@ -83,7 +83,7 @@ Function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS%(this%, p_path%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -97,7 +97,7 @@ Function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS%(this%, p_path%
             Return 0
         EndIf
     EndIf
-    Return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    Return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     Return 0
     Return 0
 End Function
@@ -109,7 +109,7 @@ Function FileStreamFactory__m_delete_2__pSS%(this%, p_path%, p_fileName%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     If (jexc <> 0) Then
         Return 0
     EndIf

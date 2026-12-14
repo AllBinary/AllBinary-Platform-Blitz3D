@@ -69,11 +69,11 @@ Function DropCellPositionHistory__m_add_2__pOO%(this%, p_cellPosition%, p_layerI
     Local l_cellPosition%, l_layerInterface%
     l_cellPosition = p_cellPosition
     l_layerInterface = p_layerInterface
-    jm_add_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+    jm_add_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
+    jm_add_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -94,7 +94,7 @@ Function DropCellPositionHistory__m_addAll_2__pOO%(this%, p_list%, p_layerInterf
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
+        jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -108,7 +108,7 @@ End Function
 Function DropCellPositionHistory__m_remove_1__pO%(this%, p_cellPosition%)
     Local l_cellPosition%, l_index%
     l_cellPosition = p_cellPosition
-    l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+    l_index = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -130,7 +130,7 @@ Function DropCellPositionHistory__m_removeAll_1__pO%(this%, p_layerInterface%)
     l_layerInterface = p_layerInterface
     l_index = 0
     While (l_index <> ($FFFFFFFF))
-        l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
+        l_index = jm_indexOf_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -166,7 +166,7 @@ End Function
 Function DropCellPositionHistory__m_isCellPositionWithDrop_1__pO%(this%, p_cellPosition%)
     Local l_cellPosition%
     l_cellPosition = p_cellPosition
-    Return jm_contains_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+    Return jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
     Return 0
     Return 0
 End Function
@@ -183,7 +183,7 @@ Function DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO%(this%, p_list
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        If (jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index)) <> 0) Then
+        If (jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index)) <> 0) Then
             Return 1
         EndIf
     Forever
@@ -212,7 +212,7 @@ Function DropCellPositionHistory__m_getCellPositionWithDrop_1__pO%(this%, p_list
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_isCellPositionWithDrop_1__hO(this, l_cellPosition) <> 0) Then
+        If (jm_isCellPositionWithDrop_1__hO__xCellPosition(this, l_cellPosition) <> 0) Then
             Return l_cellPosition
         EndIf
     Forever
@@ -226,7 +226,7 @@ End Function
 Function DropCellPositionHistory__m_getLayerInterface_1__pO%(this%, p_cellPosition%)
     Local l_cellPosition%, l_index%
     l_cellPosition = p_cellPosition
-    l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+    l_index = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf

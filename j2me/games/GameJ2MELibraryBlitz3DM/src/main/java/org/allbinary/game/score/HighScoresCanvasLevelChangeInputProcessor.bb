@@ -115,7 +115,7 @@ Function HighScoresCanvasLevelChangeInputProcessor__m_update_0%(this%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+        l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -148,7 +148,7 @@ End Function
 Function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_width%, l_topScoresWidth%
     l_graphics = p_graphics
-    jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

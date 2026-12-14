@@ -146,7 +146,7 @@ Function AbFileSystem__m_readAsString_2__pSA%(this%, p_fileName%, p_bytes%)
     EndIf
     jsave_N70261 = jexc
     jexc = 0
-    jm_close_1__hO(this, l_closeable)
+    jm_close_1__hO__xAny(this, l_closeable)
     If (jexc <> 0) Then
         Return 0
     EndIf

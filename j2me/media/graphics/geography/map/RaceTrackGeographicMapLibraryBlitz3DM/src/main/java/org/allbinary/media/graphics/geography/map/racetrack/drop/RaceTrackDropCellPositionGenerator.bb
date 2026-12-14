@@ -71,7 +71,7 @@ Function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO%(this%, p_g
     Local l_geographicMapCellPosition%, l_raceTrackGeographicMapCellType%, l_raceTrackGeographicMapCellTypeFactory%
     Local jt_0%
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
+    l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -134,10 +134,10 @@ Function RaceTrackDropCellPositionGenerator__m_update_2__pOO%(this%, p_allBinary
         EndIf
         l_total = 0
         l_ahead = l_index
-        While (jm_isDropAllowedAt_1__hO(this, jm_get_1__hI(l_trackedList, l_ahead)) <> 0)
+        While (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, jm_get_1__hI(l_trackedList, l_ahead)) <> 0)
             l_total = (l_total + 1)
             If (l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this)) Then
-                jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+                jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -169,7 +169,7 @@ Function RaceTrackDropCellPositionGenerator__m_update_2__pOO%(this%, p_allBinary
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_drop_2__hOI(this, l_allBinaryGameLayerManager, l_index)
+        jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this, l_allBinaryGameLayerManager, l_index)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -188,7 +188,7 @@ Function RaceTrackDropCellPositionGenerator__m_processTick_1__pO%(this%, p_allBi
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_drop_2__hOI(this, l_allBinaryLayerManager, l_index)
+        jm_drop_2__hOI__xAllBinaryLayerManager_int(this, l_allBinaryLayerManager, l_index)
         If (jexc <> 0) Then
             Return 0
         EndIf

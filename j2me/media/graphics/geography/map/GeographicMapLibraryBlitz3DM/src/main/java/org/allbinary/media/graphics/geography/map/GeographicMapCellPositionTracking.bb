@@ -56,7 +56,7 @@ Function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO%(this
     l_geographicMap = p_geographicMap
     l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)
     If (l_geographicMapCellPosition <> GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)) Then
-        GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO(l_geographicMap, l_geographicMapCellPosition))
+        GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap, l_geographicMapCellPosition))
         If (jexc <> 0) Then
             Return 0
         EndIf

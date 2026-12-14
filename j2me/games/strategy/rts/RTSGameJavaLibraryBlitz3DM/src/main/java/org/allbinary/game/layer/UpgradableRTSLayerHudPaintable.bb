@@ -69,7 +69,7 @@ End Function
 Function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_font%
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -81,7 +81,7 @@ Function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO%(this%, p_gra
     If (jexc <> 0) Then
         Return 0
     EndIf
-    UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO(l_font))
+    UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -125,7 +125,7 @@ Function UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_update_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer)
+    jm_update_1__hO__xRTSLayer(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -171,11 +171,11 @@ End Function
 Function UpgradableRTSLayerHudPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics)
+    jm_paint_1__hO__xGraphics(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

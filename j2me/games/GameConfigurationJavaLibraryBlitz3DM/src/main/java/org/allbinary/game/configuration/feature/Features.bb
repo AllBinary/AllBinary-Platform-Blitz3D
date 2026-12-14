@@ -83,12 +83,12 @@ End Function
 Function Features__m_addDefault_1__pO%(this%, p_gameFeature%)
     Local l_gameFeature%
     l_gameFeature = p_gameFeature
-    jm_add_1__hO(this, l_gameFeature)
+    jm_add_1__hO__xFeature(this, l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature) = 0) Then
-        jm_add_1__hO(Features__uget_defaultList(this), l_gameFeature)
+    If (jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature) = 0) Then
+        jm_add_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -99,16 +99,16 @@ End Function
 Function Features__m_add_1__pO%(this%, p_gameFeature%)
     Local l_gameFeature%
     l_gameFeature = p_gameFeature
-    If (jm_contains_1__hO(Features__uget_list(this), l_gameFeature) = 0) Then
+    If (jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature) = 0) Then
         jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)))
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(Features__uget_list(this), l_gameFeature)
+        jm_add_1__hO__xFeature(Features__uget_list(this), l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -123,11 +123,11 @@ Function Features__m_removeDefault_1__pO%(this%, p_gameFeature%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_remove_1__hO(this, l_gameFeature)
+    jm_remove_1__hO__xFeature(this, l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_remove_1__hO(Features__uget_defaultList(this), l_gameFeature)
+    jm_remove_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -137,16 +137,16 @@ End Function
 Function Features__m_remove_1__pO%(this%, p_gameFeature%)
     Local l_gameFeature%
     l_gameFeature = p_gameFeature
-    If (jm_contains_1__hO(Features__uget_list(this), l_gameFeature) <> 0) Then
+    If (jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature) <> 0) Then
         jm_putF_3__hSOS(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)))
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_remove_1__hO(Features__uget_list(this), l_gameFeature)
+        jm_remove_1__hO__xFeature(Features__uget_list(this), l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -264,27 +264,27 @@ End Function
 Function Features__m_isDefault_1__pO%(this%, p_gameFeature%)
     Local l_gameFeature%
     l_gameFeature = p_gameFeature
-    Return jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature)
+    Return jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature)
     Return 0
     Return 0
 End Function
 Function Features__m_isFeature_1__pO%(this%, p_gameFeature%)
     Local l_gameFeature%
     l_gameFeature = p_gameFeature
-    Return jm_contains_1__hO(Features__uget_list(this), l_gameFeature)
+    Return jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature)
     Return 0
     Return 0
 End Function
 Function Features__m_toggle_1__pO%(this%, p_gameFeature%)
     Local l_gameFeature%
     l_gameFeature = p_gameFeature
-    If (jm_isFeature_1__hO(this, l_gameFeature) <> 0) Then
-        jm_remove_1__hO(this, l_gameFeature)
+    If (jm_isFeature_1__hO__xFeature(this, l_gameFeature) <> 0) Then
+        jm_remove_1__hO__xFeature(this, l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         EndIf
     Else
-        jm_add_1__hO(this, l_gameFeature)
+        jm_add_1__hO__xFeature(this, l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         EndIf

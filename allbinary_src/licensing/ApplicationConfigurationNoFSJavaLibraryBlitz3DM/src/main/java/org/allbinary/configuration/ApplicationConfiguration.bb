@@ -135,7 +135,7 @@ Function ApplicationConfiguration__m_update_1__pO%(this%, p_gameFeature%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        If (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) Then
+        If (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) Then
             If (jm_isFullscreen_0(this) = 0) Then
                 jm_setFullscreen_1__hZ(this, 1)
                 If (jexc <> 0) Then

@@ -160,7 +160,7 @@ Function CellPositionsUtil__m_getAll_5__pOOIIO%(this%, p_geographicMapInterface%
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+            jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -219,12 +219,12 @@ Function CellPositionsUtil__m_getAllSurrounding_3__pOOO%(this%, p_geographicMapI
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jt_0 = (jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition) = 0)
+            jt_0 = (jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition) = 0)
             If jt_0 Then
-                jt_0 = (jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition) = 0)
+                jt_0 = (jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition) = 0)
             EndIf
             If jt_0 Then
-                jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+                jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -285,7 +285,7 @@ Function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO%(this%, p_geographicMa
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_add_1__hO(l_reusableSurroundingList, l_geographicMapCellPosition)
+            jm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList, l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit
             EndIf

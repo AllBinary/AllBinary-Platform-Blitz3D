@@ -137,7 +137,7 @@ Function WeaponProperties__init_5%(this%, p_reloadTime%, p_targetingTime%, p_spe
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed))
+    jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed))
     If (jexc <> 0) Then
         Return 0
     EndIf

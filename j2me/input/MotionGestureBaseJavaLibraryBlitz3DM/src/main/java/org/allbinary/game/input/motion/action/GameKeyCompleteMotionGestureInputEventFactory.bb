@@ -64,7 +64,7 @@ End Function
 Function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO%(this%, p_gameKeyCompleteMotionGestureInputEvent%)
     Local l_gameKeyCompleteMotionGestureInputEvent%
     l_gameKeyCompleteMotionGestureInputEvent = p_gameKeyCompleteMotionGestureInputEvent
-    jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
+    jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf

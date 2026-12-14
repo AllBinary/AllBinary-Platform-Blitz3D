@@ -45,7 +45,7 @@ Function HudGraphicsPosition__init_2%(this%, p_point%, p_anchor%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setPoint_1__hO(this, l_point)
+    jm_setPoint_1__hO__xGPoint(this, l_point)
     If (jexc <> 0) Then
         Return 0
     EndIf

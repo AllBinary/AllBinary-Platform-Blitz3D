@@ -82,7 +82,7 @@ Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -144,7 +144,7 @@ Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO%(this%
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
         If (jexc <> 0) Then
             Exit
         EndIf

@@ -42,7 +42,7 @@ Function DefaultGameInitializationListener__init_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this)
+    jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -49,7 +49,7 @@ Function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO%(this%,
     Local l_gameKeyEvent%, jt_0%, l_e%
     l_gameKeyEvent = p_gameKeyEvent
     Repeat
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -87,7 +87,7 @@ Function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO%(this%, 
     Local l_gameKeyEvent%, jt_0%, l_e%
     l_gameKeyEvent = p_gameKeyEvent
     Repeat
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -125,7 +125,7 @@ Function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO%(this%, p_
     Local l_gameKeyEvent%, jt_0%, l_e%
     l_gameKeyEvent = p_gameKeyEvent
     Repeat
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -163,7 +163,7 @@ Function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO%(this%
     Local l_motionGestureEvent%, jt_0%, l_e%
     l_motionGestureEvent = p_motionGestureEvent
     Repeat
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
         If (jexc <> 0) Then
             Exit
         EndIf

@@ -71,7 +71,7 @@ Function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO%(this%, p_l
     Local l_list%, l_commandAction%
     l_list = p_list
     l_commandAction = p_commandAction
-    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
+    jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
     If (jexc <> 0) Then
         Return 0
     EndIf

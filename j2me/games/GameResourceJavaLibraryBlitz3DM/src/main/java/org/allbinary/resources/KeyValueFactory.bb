@@ -60,10 +60,10 @@ End Function
 Function KeyValueFactory__m_get_1__pS%(this%, p_key%)
     Local l_key%
     l_key = p_key
-    If (jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key) = 0) Then
+    If (jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key) = 0) Then
         Return l_key
     EndIf
-    Return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key)
+    Return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key)
     Return 0
     Return 0
 End Function

@@ -111,7 +111,7 @@ Function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA%(this%, p_par
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
+        jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
         If (jexc <> 0) Then
             Exit
         EndIf

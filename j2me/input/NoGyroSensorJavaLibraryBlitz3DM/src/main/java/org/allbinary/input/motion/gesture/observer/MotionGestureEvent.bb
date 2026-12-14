@@ -68,7 +68,7 @@ Function MotionGestureEvent__init_3%(this%, p_source%, p_id%, p_motionGesture%)
     EndIf
     MotionGestureEvent__initFields(this)
     MotionGestureEvent__uset_id(this, l_id)
-    jm_setMotionGesture_1__hO(this, l_motionGesture)
+    jm_setMotionGesture_1__hO__xMotionGestureInput(this, l_motionGesture)
     If (jexc <> 0) Then
         Return 0
     EndIf

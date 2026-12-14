@@ -73,8 +73,8 @@ Function EnumerationUtil__m_getAsArray_1__pO%(this%, p_enumeration%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    While (jm_hasMoreElements_1__hO(this, l_enumeration) <> 0)
-        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration))
+    While (jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration) <> 0)
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration))
         If (jexc <> 0) Then
             Exit
         EndIf

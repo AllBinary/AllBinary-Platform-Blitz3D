@@ -36,7 +36,7 @@ Function SimpleWeaponLayer__init_8%(this%, p_name%, p_remoteInfo%, p_multiPlayer
         Return 0
     EndIf
     SimpleWeaponLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this, CollidableWeaponBehavior__new_1(1))
     If (jexc <> 0) Then
         Return 0
     EndIf

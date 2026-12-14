@@ -91,7 +91,7 @@ Function UpDownVectorAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
         UpDownVectorAI__uset_index(this, (UpDownVectorAI__uget_index(this) + 1))
     Else
         UpDownVectorAI__uset_index(this, 0)
-        jm_processAI_1__hO(this, l_allBinaryLayerManager)
+        jm_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -126,12 +126,12 @@ Function WorkWaypoint__m_visit_1__pO%(this%, p_unitLayer%)
                     Exit
                 EndIf
                 If (jm_isDestroyed_0(l_rtsLayer) <> 0) Then
-                    jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+                    jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
                     If (jexc <> 0) Then
                         Exit
                     EndIf
                 Else
-                    jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+                    jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
                     If (jexc <> 0) Then
                         Exit
                     EndIf

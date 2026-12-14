@@ -76,7 +76,7 @@ Function WebCommandProcessor__m_process_3__pOOO%(this%, p_midletCommandListener%
             jt_0 = (jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action())) <> 0)
         EndIf
         If jt_0 Then
-            jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)))
+            jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)))
             If (jexc <> 0) Then
                 Exit
             EndIf

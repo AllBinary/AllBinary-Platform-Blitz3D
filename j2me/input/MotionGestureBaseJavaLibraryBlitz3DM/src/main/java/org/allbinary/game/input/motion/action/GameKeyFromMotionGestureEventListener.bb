@@ -75,7 +75,7 @@ Function GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEv
                 jt_0 = (l_gameKeyEvent <> GameKeyEvent__sget_NONE())
             EndIf
             If jt_0 Then
-                jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
                 If (jexc <> 0) Then
                     Exit
                 EndIf

@@ -193,7 +193,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonBlankResourceImage, jgetf_RESOURCE(l_touchButtonBlankResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonBlankResourceImage, jgetf_RESOURCE(l_touchButtonBlankResource))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -201,7 +201,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonBlankResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonBlankResource), l_nullAnimationFactory)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -214,7 +214,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(l_touchButtonGenericActionResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(l_touchButtonGenericActionResource))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -222,7 +222,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonGenericActionResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonGenericActionResource), l_nullAnimationFactory)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -235,7 +235,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStartResourceImage, jgetf_RESOURCE(l_touchButtonStartResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonStartResourceImage, jgetf_RESOURCE(l_touchButtonStartResource))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -252,7 +252,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonUpResourceImage, jgetf_RESOURCE(l_touchButtonUpResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonUpResourceImage, jgetf_RESOURCE(l_touchButtonUpResource))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -260,7 +260,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonUpResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonUpResource), l_nullAnimationFactory)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -273,7 +273,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonDownResourceImage, jgetf_RESOURCE(l_touchButtonDownResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonDownResourceImage, jgetf_RESOURCE(l_touchButtonDownResource))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -281,7 +281,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonDownResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonDownResource), l_nullAnimationFactory)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -294,7 +294,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(l_touchButtonTurnLeftResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(l_touchButtonTurnLeftResource))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -302,7 +302,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonTurnLeftResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonTurnLeftResource), l_nullAnimationFactory)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -315,7 +315,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(l_touchButtonTurnRightResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(l_touchButtonTurnRightResource))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -323,7 +323,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonTurnRightResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonTurnRightResource), l_nullAnimationFactory)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -336,7 +336,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(l_touchButtonStrafeLeftResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(l_touchButtonStrafeLeftResource))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -344,7 +344,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStrafeLeftResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStrafeLeftResource), l_nullAnimationFactory)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -357,7 +357,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(l_touchButtonStrafeRightResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(l_touchButtonStrafeRightResource))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -365,7 +365,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStrafeRightResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStrafeRightResource), l_nullAnimationFactory)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -379,7 +379,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
             Return 0
         EndIf
     Else
-        jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStartResource), l_nullAnimationFactory)
+        jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStartResource), l_nullAnimationFactory)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -147,7 +147,7 @@ Function OperatingSystemFactory__m_getOperatingSystemInstance_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(this), l_log)
+            jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(this), l_log)
             If (jexc <> 0) Then
                 Exit
             EndIf

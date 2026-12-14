@@ -59,7 +59,7 @@ Function Waypoint__m_setAllBinaryGameLayerManager_1__pO%(this%, p_allBinaryGameL
     Local l_allBinaryGameLayerManager%, l_geographicMapCompositeInterface%, l_geographicMapInterface%
     Local l_tiledLayer%
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -116,7 +116,7 @@ Function Waypoint__m_releaseCachedPaths_0%(this%)
                 Exit
             EndIf
             If (l_pathsList <> jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this))) Then
-                jm_release_1__hO(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(), l_pathsList)
+                jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(), l_pathsList)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -147,7 +147,7 @@ Function Waypoint__m_getPathsListRunnable_1__pO%(this%, p_geographicMapCellPosit
         Return 0
     EndIf
     If (l_pathsList = jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this))) Then
-        l_pathsList = jm_createPaths_1__hO(this, l_geographicMapCellPosition)
+        l_pathsList = jm_createPaths_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -202,7 +202,7 @@ Function Waypoint__m_createPaths_1__pO%(this%, p_startGeographicMapCellPosition%
     If (jm_size_0(Waypoint__uget_endList(this)) = 0) Then
         Return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this))
     EndIf
-    l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition)
+    l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -253,7 +253,7 @@ Function Waypoint__m_createPaths_1__pO%(this%, p_startGeographicMapCellPosition%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_list = jm_getInstanceNoCache_3__hOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
+    l_list = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -353,7 +353,7 @@ Function Waypoint__m_visit_1__pO%(this%, p_unitLayer%)
                 Exit
             EndIf
             If (jm_isDestroyed_0(l_rtsLayer) <> 0) Then
-                jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+                jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -362,7 +362,7 @@ Function Waypoint__m_visit_1__pO%(this%, p_unitLayer%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+                jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
                 If (jexc <> 0) Then
                     Exit
                 EndIf

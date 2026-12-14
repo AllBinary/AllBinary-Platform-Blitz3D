@@ -54,7 +54,7 @@ Function FillAnimation__m_setBasicColorP_1__pO%(this%, p_basicColor%)
     If jt_0 Then
         l_changed = 1
     EndIf
-    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -78,7 +78,7 @@ Function FillAnimation__m_changeBasicColor_1__pO%(this%, p_basicColor%)
     If jt_0 Then
         l_changed = 1
     EndIf
-    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor)
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

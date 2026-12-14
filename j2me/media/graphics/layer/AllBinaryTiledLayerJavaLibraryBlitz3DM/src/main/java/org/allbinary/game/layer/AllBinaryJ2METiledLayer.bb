@@ -53,7 +53,7 @@ End Function
 Function AllBinaryJ2METiledLayer__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -167,7 +167,7 @@ Function AllBinaryJ2METiledLayer__m_paintDebug_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setFont_1__hO(l_graphics, l_font)
+    jm_setFont_1__hO__xFont(l_graphics, l_font)
     If (jexc <> 0) Then
         Return 0
     EndIf

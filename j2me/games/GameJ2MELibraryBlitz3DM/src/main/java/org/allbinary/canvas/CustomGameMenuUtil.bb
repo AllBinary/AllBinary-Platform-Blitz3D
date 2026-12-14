@@ -41,7 +41,7 @@ Function CustomGameMenuUtil__s_add_1__pO%(p_canvas%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (AppletUtil__s_isAppletLoader_1__hO(l_canvas) <> 0) Then
+    If (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas) <> 0) Then
     ElseIf (J2MEUtil__s_isHTML_0() <> 0) Then
     Else
         jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory))

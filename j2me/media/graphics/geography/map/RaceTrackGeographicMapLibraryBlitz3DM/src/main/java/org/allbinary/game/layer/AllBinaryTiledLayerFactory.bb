@@ -38,7 +38,7 @@ Function AllBinaryTiledLayerFactory__m_getInstance_2__pOO%(this%, p_raceTrackInf
     l_raceTrackInfo = p_raceTrackInfo
     l_raceTrackData = p_raceTrackData
     l_allbinaryTiledLayer = 0
-    l_tiledLayer = jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
+    l_tiledLayer = jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -61,7 +61,7 @@ Function AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO%(this%, p_raceTrack
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_tiledLayer = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
+    l_tiledLayer = jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
     If (jexc <> 0) Then
         Return 0
     EndIf

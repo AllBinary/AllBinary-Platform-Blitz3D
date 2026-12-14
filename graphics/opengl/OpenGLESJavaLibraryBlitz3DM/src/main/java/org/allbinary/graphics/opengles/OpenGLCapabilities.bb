@@ -319,7 +319,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
         EndIf
         If (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) <> 0) Then
             If (OpenGLCapabilities__uget_vertexBufferObjectSupport(this) <> 0) Then
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -340,7 +340,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -358,7 +358,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+            jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -598,7 +598,7 @@ Function OpenGLCapabilities__m_toString_0%(this%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_list = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
+        l_list = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit
         EndIf

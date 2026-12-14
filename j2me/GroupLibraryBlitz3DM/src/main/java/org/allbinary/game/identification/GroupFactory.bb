@@ -135,7 +135,7 @@ Function GroupFactory__m_init_2__pIA%(this%, p_groups%, p_nameArray%)
                 Exit
             EndIf
         EndIf
-        jm_add_1__hO(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16(((l_size + 3)))))
+        jm_add_1__hO__xGroup(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16(((l_size + 3)))))
         If (jexc <> 0) Then
             Exit
         EndIf

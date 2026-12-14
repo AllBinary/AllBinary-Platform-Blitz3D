@@ -37,15 +37,15 @@ Function Aggression__init_3%(this%, p_ram%, p_projectile%, p_drops%)
         Return 0
     EndIf
     Aggression__initFields(this)
-    jm_setRam_1__hO(this, l_ram)
+    jm_setRam_1__hO__xInteger(this, l_ram)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setProjectile_1__hO(this, l_projectile)
+    jm_setProjectile_1__hO__xInteger(this, l_projectile)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setDrops_1__hO(this, l_drops)
+    jm_setDrops_1__hO__xInteger(this, l_drops)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -56,7 +56,7 @@ End Function
 Function RTSGameLayerPositionFinder__m_getLayerInterface_1__pO%(this%, p_geographicMapCellPosition%)
     Local l_geographicMapCellPosition%
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    Return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+    Return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
     Return 0
     Return 0
 End Function

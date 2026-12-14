@@ -54,7 +54,7 @@ Function MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO%(p_titl
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+    jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -119,7 +119,7 @@ Function MultipleScrollSelectionHorizontalForm__m_init_2__pOO%(this%, p_rectangl
     Local l_rectangle%, l_formType%, l_formTypeFactory%
     l_rectangle = p_rectangle
     l_formType = p_formType
-    ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -172,11 +172,11 @@ Function MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII%(thi
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    l_dx2 = (jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this))
+    l_dx2 = (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
+    jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -192,11 +192,11 @@ Function MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII%(this%
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy)
+    jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_dx, l_dy)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
+    jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -214,7 +214,7 @@ Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO%(this%, p_graphics
     Local l_e%
     l_graphics = p_graphics
     Repeat
-        jm_process_1__hO(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -228,7 +228,7 @@ Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO%(this%, p_graphics
         EndIf
         l_dx = MultipleScrollSelectionHorizontalForm__uget_x(this)
         l_dy = MultipleScrollSelectionHorizontalForm__uget_y(this)
-        jm_paint_1__hO(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -261,7 +261,7 @@ Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO%(this%, p_graphics
                     EndIf
                 EndIf
             EndIf
-            l_dx = jm_paint_5__hOIOII(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy)
+            l_dx = jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy)
             If (jexc <> 0) Then
                 Exit
             EndIf

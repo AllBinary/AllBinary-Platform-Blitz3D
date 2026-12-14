@@ -109,7 +109,7 @@ Function GameCommandCanvas__init_4%(this%, p_cmdListener%, p_name%, p_background
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_initCommands_1__hO(this, l_cmdListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -163,7 +163,7 @@ Function GameCommandCanvas__m_updateMeasurement_1__pO%(this%, p_graphics%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)))
+        jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -239,7 +239,7 @@ Function GameCommandCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -254,7 +254,7 @@ Function GameCommandCanvas__m_initMenu_0%(this%)
     EndIf
     GameCommandCanvas__uset_menuForm(this, l_form)
     If (l_form <> ScrollSelectionFormNoneFactory__s_getInstance_0()) Then
-        jm_setMenuInputProcessor_1__hO(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ($FFFFFFFF), this, l_form))
+        jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ($FFFFFFFF), this, l_form))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -441,11 +441,11 @@ Function GameCommandCanvas__m_addGameKeyEvent_3__pIIZ%(this%, p_keyCode%, p_devi
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -490,11 +490,11 @@ Function GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ%(this%, p_keyCode%, p_d
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -527,11 +527,11 @@ End Function
 Function GameCommandCanvas__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_process_1__hO(GameCommandCanvas__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(GameCommandCanvas__uget_menuPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(GameCommandCanvas__uget_menuPaintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

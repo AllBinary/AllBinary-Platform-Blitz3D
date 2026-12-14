@@ -111,7 +111,7 @@ Function VisibleCellPositionsSingleton__m_init_1__pO%(this%, p_simpleTiledLayer%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer)
+    jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -91,7 +91,7 @@ Function BasicGraphicsPipeline__m_translate_2__pII%(this%, p_x%, p_y%)
                 Exit
             EndIf
         Else
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -176,12 +176,12 @@ Function BasicGraphicsPipeline__m_rotate_1__pI%(this%, p_angle%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_add_1__hO(l_newBasicArrayList, l_point)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
             If (jexc <> 0) Then
                 Exit
             EndIf
         Else
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -245,12 +245,12 @@ Function BasicGraphicsPipeline__m_mirror_1__pI%(this%, p_width%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_add_1__hO(l_newBasicArrayList, l_point)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
             If (jexc <> 0) Then
                 Exit
             EndIf
         Else
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
             If (jexc <> 0) Then
                 Exit
             EndIf

@@ -57,13 +57,13 @@ Function GameInput__m_add_1__pO%(this%, p_gameKeyEvent%)
     l_gameKeyEvent = p_gameKeyEvent
     jt_0 = (GameInput__uget_isRemoveDuplicateKeyPresses(this) <> 0)
     If jt_0 Then
-        jt_0 = (jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) <> 0)
+        jt_0 = (jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) <> 0)
     EndIf
     If jt_0 Then
         Return 0
     EndIf
     If (l_gameKeyEvent <> 0) Then
-        jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -79,7 +79,7 @@ End Function
 Function GameInput__m_addForRemoval_1__pO%(this%, p_gameKeyEvent%)
     Local l_gameKeyEvent%
     l_gameKeyEvent = p_gameKeyEvent
-    jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+    jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -89,7 +89,7 @@ End Function
 Function GameInput__m_isForRemoval_1__pO%(this%, p_gameKeyEvent%)
     Local l_gameKeyEvent%
     l_gameKeyEvent = p_gameKeyEvent
-    Return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+    Return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
     Return 0
     Return 0
 End Function

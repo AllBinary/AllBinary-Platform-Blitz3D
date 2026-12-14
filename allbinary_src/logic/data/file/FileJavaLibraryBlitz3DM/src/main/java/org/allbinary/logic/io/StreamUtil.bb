@@ -113,7 +113,7 @@ Function StreamUtil__m_getByteArray_3__pOOA%(this%, p_inputStream%, p_outputStre
     EndIf
     jsave_N69233 = jexc
     jexc = 0
-    jm_close_1__hO(this, l_outputStream)
+    jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -67,7 +67,7 @@ Function BasicTopViewGeographicMapCellTypeFactory__init_2%(this%, p_tileTypeToTi
     l_STAIRS_UP_CELL_TYPE = l_BLOCK_CELL_TYPE
     l_STAIRS_DOWN_CELL_TYPE = l_BLOCK_CELL_TYPE
     l_OTHER_CELL_TYPE = l_BLOCK_CELL_TYPE
-    l_keyArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
+    l_keyArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -195,7 +195,7 @@ End Function
 Function BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO%(this%, p_cellType%)
     Local l_cellType%
     l_cellType = p_cellType
-    If (jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType) <> 0) Then
+    If (jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType) <> 0) Then
         Return 1
     EndIf
     Return 0

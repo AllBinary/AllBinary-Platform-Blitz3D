@@ -130,7 +130,7 @@ Function GameInputMappingInstructionsCanvas__m_initCommands_1__pO%(this%, p_cmdL
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -140,11 +140,11 @@ End Function
 Function GameInputMappingInstructionsCanvas__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_halfWidth%, l_beginWidth%
     l_graphics = p_graphics
-    jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -168,7 +168,7 @@ Function GameInputMappingInstructionsCanvas__m_paint_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -127,7 +127,7 @@ End Function
 Function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%, l_index%, jfirst_N67640%
     l_eventListenerInterface = p_eventListenerInterface
-    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -141,7 +141,7 @@ Function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO%(this%, p
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_removeListenerSingleThreaded_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+        jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -155,7 +155,7 @@ End Function
 Function DownGameKeyEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%, l_index%, jfirst_N67872%
     l_eventListenerInterface = p_eventListenerInterface
-    DownGameKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface)
+    DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -169,7 +169,7 @@ Function DownGameKeyEventHandler__m_removeListener_1__pO%(this%, p_eventListener
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_removeListener_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+        jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
         If (jexc <> 0) Then
             Exit
         EndIf

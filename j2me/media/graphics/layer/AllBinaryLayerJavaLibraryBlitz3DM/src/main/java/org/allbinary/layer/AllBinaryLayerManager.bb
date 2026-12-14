@@ -90,12 +90,12 @@ End Function
 Function AllBinaryLayerManager__m_append_1__pO%(this%, p_layerInterface%)
     Local l_layerInterface%
     l_layerInterface = p_layerInterface
-    If (jm_contains_1__hO(this, l_layerInterface) = 0) Then
-        jm_appendProcessors_1__hO(this, l_layerInterface)
+    If (jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface) = 0) Then
+        jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        LayerManager__m_append_1__hO(this, l_layerInterface)
+        LayerManager__m_append_1__hO__xAllBinaryLayer(this, l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -107,12 +107,12 @@ Function AllBinaryLayerManager__m_appendAt_2__pOI%(this%, p_layerInterface%, p_i
     Local l_layerInterface%, l_index%
     l_layerInterface = p_layerInterface
     l_index = p_index
-    If (jm_contains_1__hO(this, l_layerInterface) = 0) Then
-        jm_appendProcessors_1__hO(this, l_layerInterface)
+    If (jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface) = 0) Then
+        jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        LayerManager__m_appendAt_2__hOI(this, l_layerInterface, l_index)
+        LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -123,7 +123,7 @@ End Function
 Function AllBinaryLayerManager__m_appendProcessors_1__pO%(this%, p_layerInterface%)
     Local l_layerInterface%, l_layerProcessorInterface%, l_index%, jfirst_N70634%
     l_layerInterface = p_layerInterface
-    jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
+    jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -144,8 +144,8 @@ Function AllBinaryLayerManager__m_appendProcessors_1__pO%(this%, p_layerInterfac
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_isProcessorLayer_1__hO(l_layerProcessorInterface, l_layerInterface) <> 0) Then
-            jm_append_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+        If (jm_isProcessorLayer_1__hO__xAllBinaryLayer(l_layerProcessorInterface, l_layerInterface) <> 0) Then
+            jm_append_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -160,7 +160,7 @@ End Function
 Function AllBinaryLayerManager__m_remove_1__pO%(this%, p_layerInterface%)
     Local l_layerInterface%, l_layerProcessorInterface%, l_index%, jfirst_N71002%
     l_layerInterface = p_layerInterface
-    jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
+    jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -181,7 +181,7 @@ Function AllBinaryLayerManager__m_remove_1__pO%(this%, p_layerInterface%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_remove_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+        jm_remove_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -189,7 +189,7 @@ Function AllBinaryLayerManager__m_remove_1__pO%(this%, p_layerInterface%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    LayerManager__m_remove_1__hO(this, l_layerInterface)
+    LayerManager__m_remove_1__hO__xAllBinaryLayer(this, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

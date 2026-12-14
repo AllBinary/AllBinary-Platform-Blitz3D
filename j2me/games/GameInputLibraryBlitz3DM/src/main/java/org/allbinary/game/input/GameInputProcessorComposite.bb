@@ -51,7 +51,7 @@ Function GameInputProcessorComposite__m_update_0%(this%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list)
+        jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list)
         If (jexc <> 0) Then
             Exit
         EndIf

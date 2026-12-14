@@ -76,7 +76,7 @@ Function SaveGameForm__init_4%(this%, p_commandListener%, p_title%, p_backgrounB
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -113,7 +113,7 @@ Function SaveGameForm__m_initCommands_1__pO%(this%, p_cmdListener%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf

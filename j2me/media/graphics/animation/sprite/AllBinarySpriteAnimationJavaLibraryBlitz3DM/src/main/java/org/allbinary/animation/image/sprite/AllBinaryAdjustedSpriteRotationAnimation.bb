@@ -52,7 +52,7 @@ Function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII%(this%, p_g
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(this, l_g)
+    jm_paint_1__hO__xGraphics(this, l_g)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -64,7 +64,7 @@ Function TempExplosionWeaponLayer__m_processTick_1__pO%(this%, p_allBinaryLayerM
             Return 0
         EndIf
     EndIf
-    SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager)
+    SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf

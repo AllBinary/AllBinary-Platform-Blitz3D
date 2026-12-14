@@ -58,7 +58,7 @@ Function TechEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_eventListe
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_techEventListenerInterface = (l_eventListenerInterface)
-    jm_onTechEvent_1__hO(l_techEventListenerInterface, l_eventObject)
+    jm_onTechEvent_1__hO__xAllBinaryEventObject(l_techEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

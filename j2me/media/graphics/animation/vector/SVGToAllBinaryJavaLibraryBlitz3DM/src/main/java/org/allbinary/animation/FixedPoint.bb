@@ -57,14 +57,14 @@ Function FixedPoint__s_getInstance_0%()
     Return 0
     Return 0
 End Function
-Function FixedPoint__m_toFixed_1__pD%(this%, p_val%)
+Function FixedPoint__m_toFixed_1__pD__xdouble%(this%, p_val%)
     Local l_val%
     l_val = p_val
     Return jr_d2i((jd((jf(l_val) * jf(1199570944)))))
     Return 0
     Return 0
 End Function
-Function FixedPoint__m_toFixed_1__pD%(this%, p_val%)
+Function FixedPoint__m_toFixed_1__pD__xfloat%(this%, p_val%)
     Local l_val%
     l_val = p_val
     Return jr_d2i((jd((jf(l_val) * jf(1199570944)))))

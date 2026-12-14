@@ -52,7 +52,7 @@ End Function
 Function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO%(this%, p_allBinaryGameLayerManager%)
     Local l_allBinaryGameLayerManager%, l_geographicMapCompositeInterface%, l_geographicMapInterface%
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -77,7 +77,7 @@ Function TechRTSFormInput__m_processGameSpecific_5__pOOOOI%(this%, p_associatedR
     l_layerManager = p_layerManager
     l_item = p_item
     l_itemIndex = p_itemIndex
-    RTSFormInput__m_process_1__hO(this, l_layerManager)
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf

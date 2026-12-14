@@ -74,7 +74,7 @@ Function TouchButtonsPaintable__m_paint_1__pO%(this%, p_graphics%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_paint_1__hO(l_touchButton, l_graphics)
+        jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -94,7 +94,7 @@ Function TouchButtonsPaintable__m_paint_1__pO%(this%, p_graphics%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_paintHint_1__hO(l_touchButton, l_graphics)
+        jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
         If (jexc <> 0) Then
             Exit
         EndIf

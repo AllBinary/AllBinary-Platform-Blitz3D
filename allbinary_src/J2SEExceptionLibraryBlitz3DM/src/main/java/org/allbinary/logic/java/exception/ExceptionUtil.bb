@@ -83,7 +83,7 @@ Function ExceptionUtil__m_getStackTrace_1__pO%(this%, p_e%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_printStackTrace_1__hO(l_e, l_printStream)
+        jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream)
         If (jexc <> 0) Then
             Return 0
         EndIf

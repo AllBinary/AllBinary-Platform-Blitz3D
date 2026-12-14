@@ -83,7 +83,7 @@ End Function
 Function RaceTrackAdjacentDropLayerFactory__m_add_1__pO%(this%, p_layerInterfaceFactoryInterface%)
     Local l_layerInterfaceFactoryInterface%
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

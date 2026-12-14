@@ -44,7 +44,7 @@ Function VerticalItemIndexDx__m_getDx_4__pIOII%(this%, p_index%, p_item%, p_dx%,
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    Return jm_getXVerticalForm_4__hIOII(VerticalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy)
+    Return jm_getXVerticalForm_4__hIOII__xint_ABCustomItem_int_int(VerticalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy)
     Return 0
     Return 0
 End Function

@@ -116,7 +116,7 @@ Function PersistentInputMapping__m_setDefault_1__pO%(this%, p_abeClientInformati
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_save_1__hO(this, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -126,11 +126,11 @@ End Function
 Function PersistentInputMapping__m_update_1__pO%(this%, p_abeClientInformation%)
     Local l_abeClientInformation%
     l_abeClientInformation = p_abeClientInformation
-    jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+    jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_save_1__hO(this, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -166,7 +166,7 @@ Function PersistentInputMapping__m_init_1__pO%(this%, p_abeClientInformation%)
         Return 0
     EndIf
     Repeat
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -183,15 +183,15 @@ Function PersistentInputMapping__m_init_1__pO%(this%, p_abeClientInformation%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_setDefault_1__hO(this, l_abeClientInformation)
+        jm_setDefault_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -230,17 +230,17 @@ Function PersistentInputMapping__m_init_1__pO%(this%, p_abeClientInformation%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        While (jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration) <> 0)
-            l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
+        While (jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration) <> 0)
+            l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput)
+            l_gameActionInput = jm_get_1__hO__xInput(l_hashtable, l_mappedToInput)
             If (jexc <> 0) Then
                 Exit
             EndIf
             l_totalMappedTo = (l_totalMappedTo + 1)
-            jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
+            jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
             If (jexc <> 0) Then
                 Exit
             EndIf

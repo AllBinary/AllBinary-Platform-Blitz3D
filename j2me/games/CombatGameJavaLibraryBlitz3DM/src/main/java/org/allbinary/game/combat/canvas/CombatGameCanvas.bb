@@ -73,7 +73,7 @@ Function CombatGameCanvas__m_initApp_1__pO%(this%, p_abeClientInformation%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation)
+    AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     EndIf

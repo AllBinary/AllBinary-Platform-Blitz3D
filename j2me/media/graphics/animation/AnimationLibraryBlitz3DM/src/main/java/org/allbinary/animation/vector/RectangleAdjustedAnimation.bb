@@ -31,7 +31,7 @@ Function RectangleAdjustedAnimation__init_5%(this%, p_width%, p_height%, p_offse
     RectangleAdjustedAnimation__uset_height(this, l_height)
     RectangleAdjustedAnimation__uset_offsetX(this, l_offsetX)
     RectangleAdjustedAnimation__uset_offsetY(this, l_offsetY)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -105,7 +105,7 @@ End Function
 Function RectangleAdjustedAnimation__m_setBasicColorP_1__pO%(this%, p_basicColor%)
     Local l_basicColor%
     l_basicColor = p_basicColor
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

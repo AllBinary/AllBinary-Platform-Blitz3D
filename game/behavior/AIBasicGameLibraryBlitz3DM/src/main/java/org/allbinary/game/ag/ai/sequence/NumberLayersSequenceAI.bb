@@ -53,7 +53,7 @@ Function NumberLayersSequenceAI__m_processAI_1__pO%(this%, p_allBinaryLayerManag
             EndIf
         EndIf
     EndIf
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf

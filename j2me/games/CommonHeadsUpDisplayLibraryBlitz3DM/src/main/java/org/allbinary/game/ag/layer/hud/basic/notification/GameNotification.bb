@@ -69,11 +69,11 @@ Function GameNotification__m_add_3__pSOO%(this%, p_string%, p_seconds%, p_basicC
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds)
+        jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor)
+        jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor)
         If (jexc <> 0) Then
             Return 0
         EndIf

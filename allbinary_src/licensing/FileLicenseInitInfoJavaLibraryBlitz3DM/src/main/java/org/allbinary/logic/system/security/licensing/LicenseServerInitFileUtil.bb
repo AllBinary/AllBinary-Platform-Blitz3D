@@ -160,7 +160,7 @@ Function LicenseServerInitFileUtil__m_write_0%(this%)
     EndIf
     jsave_N72461 = jexc
     jexc = 0
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+    jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
     If (jexc <> 0) Then
         Return 0
     EndIf

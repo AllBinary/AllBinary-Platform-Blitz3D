@@ -88,8 +88,8 @@ End Function
 Function BasicPlayer__m_addPlayerListener_1__pO%(this%, p_playerListener%)
     Local l_playerListener%
     l_playerListener = p_playerListener
-    If (jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener) = 0) Then
-        jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+    If (jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener) = 0) Then
+        jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -100,7 +100,7 @@ End Function
 Function BasicPlayer__m_removePlayerListener_1__pO%(this%, p_playerListener%)
     Local l_playerListener%
     l_playerListener = p_playerListener
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+    jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
     If (jexc <> 0) Then
         Return 0
     EndIf

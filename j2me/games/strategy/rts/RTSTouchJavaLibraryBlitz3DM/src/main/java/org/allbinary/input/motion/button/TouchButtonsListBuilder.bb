@@ -74,7 +74,7 @@ End Function
 Function TouchButtonsListBuilder__m_add_1__pO%(this%, p_baseTouchInput%)
     Local l_baseTouchInput%
     l_baseTouchInput = p_baseTouchInput
-    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
+    jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
     If (jexc <> 0) Then
         Return 0
     EndIf

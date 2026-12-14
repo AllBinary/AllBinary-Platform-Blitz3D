@@ -87,7 +87,7 @@ Function AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII%(this%, p_graphi
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    ImageArrayRotationAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + AdjustedImageArrayRotationAnimation__uget_dx(this)), (l_y + AdjustedImageArrayRotationAnimation__uget_dy(this)))
+    ImageArrayRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, (l_x + AdjustedImageArrayRotationAnimation__uget_dx(this)), (l_y + AdjustedImageArrayRotationAnimation__uget_dy(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf

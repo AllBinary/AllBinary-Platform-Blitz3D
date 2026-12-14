@@ -71,7 +71,7 @@ Function GameInitializationUtil__m_initDemo_3__pOOO%(this%, p_abeClientInformati
             Return 0
         EndIf
         If (jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory)) <> 0) Then
-            jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
+            jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
             If (jexc <> 0) Then
                 Return 0
             EndIf

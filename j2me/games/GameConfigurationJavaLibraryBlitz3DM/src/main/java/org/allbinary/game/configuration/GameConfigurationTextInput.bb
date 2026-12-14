@@ -105,7 +105,7 @@ Function GameConfigurationTextInput__s_update_1__pO%(p_textField%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_gameConfigurationTextInput = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType)
+    l_gameConfigurationTextInput = jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), l_anyType)
     If (jexc <> 0) Then
         Return 0
     EndIf

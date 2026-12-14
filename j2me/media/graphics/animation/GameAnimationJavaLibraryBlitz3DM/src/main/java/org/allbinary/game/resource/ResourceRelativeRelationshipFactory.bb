@@ -80,11 +80,11 @@ Function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_
             Return 0
         EndIf
     EndIf
-    jm_add_1__hO(l_list, l_hardPoint)
+    jm_add_1__hO__xRelativeRelationship(l_list, l_hardPoint)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list)
+    jm_put_2__hSO__xString_BasicArrayList(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list)
     If (jexc <> 0) Then
         Return 0
     EndIf

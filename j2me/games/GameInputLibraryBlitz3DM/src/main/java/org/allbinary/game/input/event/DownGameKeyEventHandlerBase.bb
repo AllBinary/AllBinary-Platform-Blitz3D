@@ -68,8 +68,8 @@ End Function
 Function DownGameKeyEventHandlerBase__m_addListener_1__pO%(this%, p_playerGameInput%)
     Local l_playerGameInput%
     l_playerGameInput = p_playerGameInput
-    If (jm_contains_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput) = 0) Then
-        jm_add_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)
+    If (jm_contains_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput) = 0) Then
+        jm_add_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -92,11 +92,11 @@ End Function
 Function DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -106,11 +106,11 @@ End Function
 Function DownGameKeyEventHandlerBase__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -133,7 +133,7 @@ Function DownGameKeyEventHandlerBase__m_fireEvent_1__pO%(this%, p_eventObject%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_onDownGameKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+            jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -158,7 +158,7 @@ Function DownGameKeyEventHandlerBase__m_fireEvent_1__pO%(this%, p_eventObject%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -170,7 +170,7 @@ Function DownGameKeyEventHandlerBase__m_process_2__pOO%(this%, p_eventObject%, p
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_downGameKeyEventListenerInterface = l_eventListenerInterface
-    jm_onDownGameKeyEvent_1__hO(l_downGameKeyEventListenerInterface, l_eventObject)
+    jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_downGameKeyEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

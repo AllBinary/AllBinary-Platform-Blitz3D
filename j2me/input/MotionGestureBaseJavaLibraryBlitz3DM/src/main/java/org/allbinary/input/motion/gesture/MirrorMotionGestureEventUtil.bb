@@ -81,11 +81,11 @@ Function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI%(this%, p_motionG
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint)
+    jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint)
     If (jexc <> 0) Then
         Return 0
     EndIf

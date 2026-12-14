@@ -32,7 +32,7 @@ Function NoZBasicConstantVelocityMovement__init_2%(this%, p_basicDecimal%, p_vel
         Return 0
     EndIf
     NoZBasicConstantVelocityMovement__initFields(this)
-    jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal)
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal)
     If (jexc <> 0) Then
         Return 0
     EndIf

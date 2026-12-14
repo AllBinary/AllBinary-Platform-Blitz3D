@@ -108,7 +108,7 @@ End Function
 Function IndexedBasicArrayListCache__m_addObject_1__pO%(this%, p_anyType%)
     Local l_anyType%
     l_anyType = p_anyType
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_anyType)
+    jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -118,7 +118,7 @@ End Function
 Function IndexedBasicArrayListCache__m_add_1__pO%(this%, p_cacheableInterface%)
     Local l_cacheableInterface%
     l_cacheableInterface = p_cacheableInterface
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
+    jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

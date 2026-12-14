@@ -39,7 +39,7 @@ Function WaypointEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_eventL
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_waypointEventListenerInterface = (l_eventListenerInterface)
-    jm_onWaypointEvent_1__hO(l_waypointEventListenerInterface, l_eventObject)
+    jm_onWaypointEvent_1__hO__xRTSLayerEvent(l_waypointEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

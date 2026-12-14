@@ -75,7 +75,7 @@ Function VectorAnimation__init_3%(this%, p_currentPoints%, p_basicColor%, p_anim
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -104,7 +104,7 @@ Function VectorAnimation__m_setBasicColorP_1__pO%(this%, p_basicColor%)
     If jt_0 Then
         l_changed = 1
     EndIf
-    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -128,7 +128,7 @@ Function VectorAnimation__m_changeBasicColor_1__pO%(this%, p_basicColor%)
     If jt_0 Then
         l_changed = 1
     EndIf
-    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor)
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -293,7 +293,7 @@ Function VectorAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf

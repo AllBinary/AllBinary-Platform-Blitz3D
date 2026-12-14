@@ -148,7 +148,7 @@ Function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ%(this%, 
     l_isCurrentTargetDestroyed = p_isCurrentTargetDestroyed
     jt_0 = (jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase) <> 0)
     If jt_0 Then
-        jt_0 = (jm_isInSensorRange_2__hOI(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance) <> 0)
+        jt_0 = (jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance) <> 0)
     EndIf
     If jt_0 Then
         l_stringBuffer = StringMaker__new_0()
@@ -511,7 +511,7 @@ Function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO%(this%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -712,7 +712,7 @@ Function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO%(this%, p_asso
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list))
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -32,11 +32,11 @@ Function WaypointLayer__init_10%(this%, p_remoteInfo%, p_parentLayer%, p_groupIn
         Return 0
     EndIf
     WaypointLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -62,7 +62,7 @@ Function WaypointLayer__m_construct_1__pO%(this%, p_rtsPlayerLayerInterface%)
     Local l_rtsPlayerLayerInterface%
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     WaypointLayer__uset_percentCompleteP(this, 100)
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -73,7 +73,7 @@ Function WaypointLayer__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
     If (jm_isVisible_0(this) <> 0) Then
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf

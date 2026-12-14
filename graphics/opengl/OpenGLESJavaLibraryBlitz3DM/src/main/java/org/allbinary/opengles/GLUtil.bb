@@ -90,7 +90,7 @@ Function GLUtil__m_makeFloatBuffer3_3__pDDD%(this%, p_p_a%, p_p_b%, p_p_c%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -132,7 +132,7 @@ Function GLUtil__m_makeFloatBuffer4_4__pDDDD%(this%, p_p_a%, p_p_b%, p_p_c%, p_p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -171,7 +171,7 @@ Function GLUtil__m_makeFloatBuffer_1__pO%(this%, p_byteBuffer%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf

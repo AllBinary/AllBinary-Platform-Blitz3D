@@ -68,7 +68,7 @@ End Function
 Function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO%(this%, p_hashtable%)
     Local l_hashtable%, l_typeInteger%, l_type%, l_artificialIntelligenceInterfaceFactoryInterface%
     l_hashtable = p_hashtable
-    l_typeInteger = jm_get_1__hO(l_hashtable, BasicAI__sget_ID())
+    l_typeInteger = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID())
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -87,7 +87,7 @@ End Function
 Function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO%(this%, p_artificialIntelligenceInterfaceFactoryInterface%)
     Local l_artificialIntelligenceInterfaceFactoryInterface%
     l_artificialIntelligenceInterfaceFactoryInterface = p_artificialIntelligenceInterfaceFactoryInterface
-    jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
+    jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

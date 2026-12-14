@@ -96,7 +96,7 @@ Function HighScoreTextBox__m_initCommands_1__pO%(this%, p_cmdListener%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -179,11 +179,11 @@ End Function
 Function HighScoreTextBox__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    CustomTextBox__m_paint_1__hO(this, l_graphics)
+    CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -38,7 +38,7 @@ Function BasicRandomAIFactory__m_getInstance_3__pOOO%(this%, p_hashtable%, p_own
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    l_visitor = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR())
+    l_visitor = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR())
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -48,7 +48,7 @@ Function BasicRandomAIFactory__m_getInstance_3__pOOO%(this%, p_hashtable%, p_own
             Return 0
         EndIf
     EndIf
-    l_inputProbability = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
+    l_inputProbability = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
     If (jexc <> 0) Then
         Return 0
     EndIf

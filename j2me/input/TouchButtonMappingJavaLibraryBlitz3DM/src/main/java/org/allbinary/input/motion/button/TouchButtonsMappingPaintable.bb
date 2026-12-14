@@ -179,7 +179,7 @@ Function TouchButtonsMappingPaintable__m_paint_1__pO%(this%, p_graphics%)
             If (Not (l_rowIndex >= 0)) Then
                 Exit
             EndIf
-            jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
+            jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
             If (jexc <> 0) Then
                 Exit
             EndIf

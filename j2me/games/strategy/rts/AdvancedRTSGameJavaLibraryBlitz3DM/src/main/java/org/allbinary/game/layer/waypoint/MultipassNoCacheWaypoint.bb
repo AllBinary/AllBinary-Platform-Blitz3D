@@ -46,7 +46,7 @@ End Function
 Function MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO%(this%, p_allBinaryGameLayerManager%)
     Local l_allBinaryGameLayerManager%
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -64,7 +64,7 @@ Function MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO%(this%, p_geograph
     Local l_pathFindingInfo%
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_startGeographicMapCellPosition = l_geographicMapCellPosition
-    l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition)
+    l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -138,7 +138,7 @@ Function MultipassNoCacheWaypoint__m_getPathsList_3__pOOO%(this%, p_geographicMa
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_list = jm_createN_4__hOOIO(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState)
+        l_list = jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -189,7 +189,7 @@ Function MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO%(this
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_endGeographicMapCellPosition = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList)
+    l_endGeographicMapCellPosition = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_endList)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -265,7 +265,7 @@ Function MultipassNoCacheWaypoint__m_visit_1__pO%(this%, p_unitLayer%)
                 Exit
             EndIf
             If (jm_isDestroyed_0(l_rtsLayer) <> 0) Then
-                jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+                jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -274,7 +274,7 @@ Function MultipassNoCacheWaypoint__m_visit_1__pO%(this%, p_unitLayer%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+                jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
                 If (jexc <> 0) Then
                     Exit
                 EndIf

@@ -70,7 +70,7 @@ Function ScrollCurrentSelectionForm__m_init_2__pOO%(this%, p_rectangle%, p_formT
     Local l_rectangle%, l_formType%, l_formTypeFactory%
     l_rectangle = p_rectangle
     l_formType = p_formType
-    ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -245,7 +245,7 @@ Function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII%(this%, p
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    Return jm_getDiffX_1__hO(this, l_item)
+    Return jm_getDiffX_1__hO__xABCustomItem(this, l_item)
     Return 0
     Return 0
 End Function
@@ -265,7 +265,7 @@ Function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII%(this%, p_index
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    Return (jm_getDiffX_1__hO(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this))
+    Return (jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this))
     Return 0
     Return 0
 End Function
@@ -327,25 +327,25 @@ Function ScrollCurrentSelectionForm__m_paint_1__pO%(this%, p_graphics%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_diffX = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
+            l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
             If (jexc <> 0) Then
                 Exit
             EndIf
             If (l_index = jm_getSelectedIndex_0(this)) Then
-                l_delta = jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, (l_deltaX + l_diffX), l_deltaY)
+                l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, (l_deltaX + l_diffX), l_deltaY)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, (l_deltaX + l_diffX), l_deltaY)
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, (l_deltaX + l_diffX), l_deltaY)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
             Else
-                l_delta = jm_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, (l_deltaX + l_diffX), l_deltaY)
+                l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, (l_deltaX + l_diffX), l_deltaY)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, (l_deltaX + l_diffX), l_deltaY)
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, (l_deltaX + l_diffX), l_deltaY)
                 If (jexc <> 0) Then
                     Exit
                 EndIf

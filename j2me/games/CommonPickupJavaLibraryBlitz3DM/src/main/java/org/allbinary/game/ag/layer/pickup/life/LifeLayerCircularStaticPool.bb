@@ -23,7 +23,7 @@ Function LifeLayerCircularStaticPool__init_2%(this%, p_allbinaryLayerFactoryInte
         Return 0
     EndIf
     LifeLayerCircularStaticPool__initFields(this)
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total)
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -53,7 +53,7 @@ Function LifeLayerCircularStaticPool__m_visit_1__pO%(this%, p_sourceLayerInterfa
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_visit_1__hO(l_lifeLayer, l_lifeInterface)
+    jm_visit_1__hO__xLife(l_lifeLayer, l_lifeInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

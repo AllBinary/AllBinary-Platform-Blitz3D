@@ -100,7 +100,7 @@ Function CountedLayersHudPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_pickedUpLayerInterfaceFactoryInterface%, l_layerInterface%, l_charArray%, l_index%
     Local jfirst_N73085%
     l_graphics = p_graphics
-    jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -144,7 +144,7 @@ Function CountedLayersHudPaintable__m_paint_1__pO%(this%, p_graphics%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_paint_1__hO(l_layerInterface, l_graphics)
+            jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -152,7 +152,7 @@ Function CountedLayersHudPaintable__m_paint_1__pO%(this%, p_graphics%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics)
+            jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics)
             If (jexc <> 0) Then
                 Exit
             EndIf

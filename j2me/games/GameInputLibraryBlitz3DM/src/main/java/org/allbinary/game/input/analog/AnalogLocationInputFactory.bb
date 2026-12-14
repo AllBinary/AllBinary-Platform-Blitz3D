@@ -73,7 +73,7 @@ Function AnalogLocationInputFactory__m_addPlayer_1__pI%(this%, p_playerInputId%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput)
+        jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput)
         If (jexc <> 0) Then
             Return 0
         EndIf

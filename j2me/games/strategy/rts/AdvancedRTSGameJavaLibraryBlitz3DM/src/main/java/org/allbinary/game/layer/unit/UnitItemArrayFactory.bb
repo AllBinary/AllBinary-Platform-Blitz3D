@@ -74,7 +74,7 @@ Function UnitItemArrayFactory__m_createFlagItem_2__pOO%(this%, p_flagResources%,
             Return 0
         EndIf
     EndIf
-    Return jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
+    Return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
     Return 0
     Return 0
 End Function
@@ -118,15 +118,15 @@ Function UnitItemArrayFactory__m_getResources_0%(this%)
     Return 0
 End Function
 Function UnitItemArrayFactory__m_indexOf_1__pO%(this%, p_basicGameResources%)
-    Local l_basicGameResources%, l_index%, jfirst_N78902%
+    Local l_basicGameResources%, l_index%, jfirst_N79033%
     l_basicGameResources = p_basicGameResources
     l_index = (jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)
-    jfirst_N78902 = 1
+    jfirst_N79033 = 1
     Repeat
-        If (Not jfirst_N78902) Then
+        If (Not jfirst_N79033) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N78902 = 0
+        jfirst_N79033 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

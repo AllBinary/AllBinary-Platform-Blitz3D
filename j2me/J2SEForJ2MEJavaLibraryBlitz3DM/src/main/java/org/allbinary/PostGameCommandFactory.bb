@@ -55,7 +55,7 @@ End Function
 Function PostGameCommandFactory__m_addCommands_1__pO%(this%, p_canvas%)
     Local l_canvas%
     l_canvas = p_canvas
-    jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
+    jm_addCommands_1__hO__xCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
     If (jexc <> 0) Then
         Return 0
     EndIf

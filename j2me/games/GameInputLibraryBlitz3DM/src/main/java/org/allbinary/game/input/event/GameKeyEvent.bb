@@ -82,7 +82,7 @@ End Function
 Function GameKeyEvent__m_init_1__pO%(this%, p_anyType%)
     Local l_anyType%
     l_anyType = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
+    jm_setSource_1__hO__xAny(this, l_anyType)
     If (jexc <> 0) Then
         Return 0
     EndIf

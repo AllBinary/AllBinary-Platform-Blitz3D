@@ -66,7 +66,7 @@ Function LayerPlacer__m_processList_1__pO%(this%, p_list%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_process_1__hO(this, l_layerPlacementInterface)
+        jm_process_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -81,7 +81,7 @@ Function LayerPlacer__m_process_1__pO%(this%, p_layerPlacementInterface%)
     Local l_layerPlacementInterface%, l_relativePoint%, l_layerInterfaceFactory%, l_hashtable%
     Local l_enumeration%, l_point%, l_layerHashtable%, l_x%, l_y%, l_z%, l_layerInterface%
     l_layerPlacementInterface = p_layerPlacementInterface
-    l_relativePoint = jm_getPoint_1__hO(this, l_layerPlacementInterface)
+    l_relativePoint = jm_getPoint_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -103,12 +103,12 @@ Function LayerPlacer__m_process_1__pO%(this%, p_layerPlacementInterface%)
     l_y = 0
     l_z = 0
     l_layerInterface = 0
-    While (jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration) <> 0)
-        l_point = jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration)
+    While (jm_hasMoreElements_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration) <> 0)
+        l_point = jm_nextElement_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_layerHashtable = jm_get_1__hO(l_hashtable, l_point)
+        l_layerHashtable = jm_get_1__hO__xGPoint(l_hashtable, l_point)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -124,11 +124,11 @@ Function LayerPlacer__m_process_1__pO%(this%, p_layerPlacementInterface%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_layerInterface = jm_getNexInstance_4__hOIII(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
+        l_layerInterface = jm_getNexInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface)
+        jm_visit_1__hO__xAllBinaryLayer(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface)
         If (jexc <> 0) Then
             Exit
         EndIf

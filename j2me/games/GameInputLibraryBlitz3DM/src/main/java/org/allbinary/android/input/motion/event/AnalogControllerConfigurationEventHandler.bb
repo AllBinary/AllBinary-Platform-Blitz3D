@@ -61,8 +61,8 @@ End Function
 Function AnalogControllerConfigurationEventHandler__m_addListener_1__pO%(this%, p_analogControllerConfigurationEventListenerInterface%)
     Local l_analogControllerConfigurationEventListenerInterface%
     l_analogControllerConfigurationEventListenerInterface = p_analogControllerConfigurationEventListenerInterface
-    If (jm_contains_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface) = 0) Then
-        jm_add_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface)
+    If (jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface) = 0) Then
+        jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -85,11 +85,11 @@ End Function
 Function AnalogControllerConfigurationEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -112,7 +112,7 @@ Function AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO%(this%, p_
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_onAnalogControllerConfigurationEvent_1__hO(l_playerGameInput, l_eventObject)
+            jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(l_playerGameInput, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -137,7 +137,7 @@ Function AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO%(this%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -149,7 +149,7 @@ Function AnalogControllerConfigurationEventHandler__m_process_2__pOO%(this%, p_e
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_analogControllerConfigurationEventListenerInterface = (l_eventListenerInterface)
-    jm_onAnalogControllerConfigurationEvent_1__hO(l_analogControllerConfigurationEventListenerInterface, l_eventObject)
+    jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(l_analogControllerConfigurationEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

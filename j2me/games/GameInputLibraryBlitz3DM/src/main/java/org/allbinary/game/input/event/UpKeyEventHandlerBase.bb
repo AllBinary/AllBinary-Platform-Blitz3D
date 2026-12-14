@@ -68,8 +68,8 @@ End Function
 Function UpKeyEventHandlerBase__m_addListener_1__pO%(this%, p_playerGameInput%)
     Local l_playerGameInput%
     l_playerGameInput = p_playerGameInput
-    If (jm_contains_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) = 0) Then
-        jm_add_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput)
+    If (jm_contains_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) = 0) Then
+        jm_add_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -92,11 +92,11 @@ End Function
 Function UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -106,11 +106,11 @@ End Function
 Function UpKeyEventHandlerBase__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -134,7 +134,7 @@ Function UpKeyEventHandlerBase__m_fireEventForInteger_1__pO%(this%, p_eventObjec
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_onUpKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+            jm_onUpKeyEvent_1__hO__xInteger(l_playerGameInput, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -167,7 +167,7 @@ Function UpKeyEventHandlerBase__m_fireEventForInteger_1__pO%(this%, p_eventObjec
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_processForInteger_2__hOO(this, l_eventObject, l_eventListenerInterface)
+            jm_processForInteger_2__hOO__xInteger_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -201,7 +201,7 @@ Function UpKeyEventHandlerBase__m_processForInteger_2__pOO%(this%, p_eventObject
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_upKeyEventListenerInterface = l_eventListenerInterface
-    jm_onUpKeyEvent_1__hO(l_upKeyEventListenerInterface, l_eventObject)
+    jm_onUpKeyEvent_1__hO__xInteger(l_upKeyEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

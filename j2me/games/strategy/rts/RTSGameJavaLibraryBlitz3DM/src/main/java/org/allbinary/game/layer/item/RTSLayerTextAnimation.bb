@@ -71,11 +71,11 @@ Function RTSLayerTextAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf

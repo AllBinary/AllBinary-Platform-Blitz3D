@@ -60,7 +60,7 @@ Function ImageAnimationFactory__m_getInstance_1__pI%(this%, p_instanceId%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage)
+    l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage)
     If (jexc <> 0) Then
         Return 0
     EndIf

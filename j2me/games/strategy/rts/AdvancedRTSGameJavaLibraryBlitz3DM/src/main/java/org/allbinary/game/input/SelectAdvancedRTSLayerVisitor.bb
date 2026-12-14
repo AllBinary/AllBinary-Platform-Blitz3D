@@ -75,11 +75,11 @@ Function SelectAdvancedRTSLayerVisitor__m_visit_1__pO%(this%, p_anyType%)
             EndIf
             If (jm_getType_0(l_currentRTSLayer) = UnitLayer__s_getStaticType_0()) Then
                 l_unitLayer = l_currentRTSLayer
-                jm_setParentLayer_1__hO(l_unitLayer, l_rtsGameLayer)
+                jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_set_2__hOO(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
+                jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
                 If (jexc <> 0) Then
                     Exit
                 EndIf

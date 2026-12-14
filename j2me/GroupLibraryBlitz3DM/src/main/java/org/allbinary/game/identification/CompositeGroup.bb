@@ -89,7 +89,7 @@ Function CompositeGroup__m_add_1__pO%(this%, p_groupInterface%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface)
+    jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -99,7 +99,7 @@ End Function
 Function CompositeGroup__m_isInGroup_1__pO%(this%, p_groupInterface%)
     Local l_groupInterface%
     l_groupInterface = p_groupInterface
-    If (jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface) <> 0) Then
+    If (jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface) <> 0) Then
         Return 1
     Else
         Return 0

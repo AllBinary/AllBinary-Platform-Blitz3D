@@ -40,7 +40,7 @@ Function CollidableInterfaceLayerProcessor__m_processAt_3__pOOI%(this%, p_allBin
     l_layerInterface = p_layerInterface
     l_index = p_index
     l_collidableInterfaceCompositeInterface = l_layerInterface
-    If (jm_isCollidable_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface) <> 0) Then
+    If (jm_isCollidable_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface) <> 0) Then
         jm_process_3__hUOI(AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(this), l_collidableInterfaceCompositeInterface, l_index)
         If (jexc <> 0) Then
             Return 0

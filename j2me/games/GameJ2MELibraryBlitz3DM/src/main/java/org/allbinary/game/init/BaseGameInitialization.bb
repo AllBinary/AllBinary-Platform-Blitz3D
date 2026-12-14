@@ -80,7 +80,7 @@ Function BaseGameInitialization__m_initKeyMapping_2__pOI%(this%, p_abeClientInfo
     l_abeClientInformation = p_abeClientInformation
     l_portion = p_portion
     If (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) <> 0) Then
-        jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
+        jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -127,7 +127,7 @@ Function BaseGameInitialization__m_init_3__pOOI%(this%, p_abeClientInformation%,
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_initKeyMapping_2__hOI(this, l_abeClientInformation, jm_getPortion_0(this))
+        jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_getPortion_0(this))
         If (jexc <> 0) Then
             Return 0
         EndIf

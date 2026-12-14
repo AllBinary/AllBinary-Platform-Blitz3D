@@ -105,12 +105,12 @@ End Function
 Function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO%(this%, p_allBinaryGameLayerManager%)
     Local l_allBinaryGameLayerManager%
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this), l_allBinaryGameLayerManager)
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this), l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (RTSPlayerGameInput__uget_selectedRtsFormInput(this) <> NullRTSFormInputFactory__s_getInstance_0()) Then
-        jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRtsFormInput(this), l_allBinaryGameLayerManager)
+        jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRtsFormInput(this), l_allBinaryGameLayerManager)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -227,7 +227,7 @@ Function RTSPlayerGameInput__m_processInput_1__pO%(this%, p_layerManager%)
     Local l_e%
     l_layerManager = p_layerManager
     Repeat
-        jm_processMotionInput_1__hO(this, l_layerManager)
+        jm_processMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -262,11 +262,11 @@ Function RTSPlayerGameInput__m_processInput_1__pO%(this%, p_layerManager%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent)
+            jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent)
+            jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -349,7 +349,7 @@ Function RTSPlayerGameInput__m_select_1__pO%(this%, p_motionGestureEvent%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        l_layer = jm_getLayerInterface_1__hO(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition)
+        l_layer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -365,7 +365,7 @@ Function RTSPlayerGameInput__m_select_1__pO%(this%, p_motionGestureEvent%)
             EndIf
         EndIf
         l_foundRTSLayer = l_layer
-        jm_setSelectedRTSLayer_2__hOO(this, l_foundRTSLayer, l_geographicMapCellPosition)
+        jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(this, l_foundRTSLayer, l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -386,7 +386,7 @@ Function RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO%(this%, p_rtsLayer%, p
     Local l_rtsLayer%, l_geographicMapCellPosition%
     l_rtsLayer = p_rtsLayer
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer)
+    jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -493,7 +493,7 @@ End Function
 Function RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO%(this%, p_selectedRtsFormInput%)
     Local l_selectedRtsFormInput%
     l_selectedRtsFormInput = p_selectedRtsFormInput
-    jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_e710b21303f40ba2)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str(jls_ae4ab42f0c3f40be))
+    jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_e710b21303f40ba2)), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str(jls_ae4ab42f0c3f40be))
     If (jexc <> 0) Then
         Return 0
     EndIf

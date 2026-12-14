@@ -95,7 +95,7 @@ Function MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO%(this%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_index = jm_indexOf_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
+    l_index = jm_indexOf_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -162,7 +162,7 @@ Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO%(this%, p_geogra
         Return 0
     EndIf
     If (l_layerIndex = ($FFFFFFFF)) Then
-        jm_add_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
+        jm_add_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -170,11 +170,11 @@ Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO%(this%, p_geogra
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(MiniMapLayer__uget_basicColorList(this), l_basicColor)
+        jm_add_1__hO__xBasicColor(MiniMapLayer__uget_basicColorList(this), l_basicColor)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(MiniMapLayer__uget_positionList(this), l_point)
+        jm_add_1__hO__xGPoint(MiniMapLayer__uget_positionList(this), l_point)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -183,7 +183,7 @@ Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO%(this%, p_geogra
             Return 0
         EndIf
     Else
-        jm_set_2__hIO(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point)
+        jm_set_2__hIO__xint_GPoint(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -223,7 +223,7 @@ Function MiniMapLayer__m_paintDots_1__pO%(this%, p_graphics%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(MiniMapLayer__uget_animationInterface(this), l_basicColor)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -241,11 +241,11 @@ End Function
 Function MiniMapLayer__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics)
+    jm_paint_1__hO__xGraphics(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintDots_1__hO(this, l_graphics)
+    jm_paintDots_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

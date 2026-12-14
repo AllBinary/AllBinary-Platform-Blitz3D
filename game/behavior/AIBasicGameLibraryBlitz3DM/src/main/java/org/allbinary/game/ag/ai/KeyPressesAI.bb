@@ -34,7 +34,7 @@ Function KeyPressesAI__init_3%(this%, p_hashtable%, p_ownerLayerInterface%, p_ga
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -49,7 +49,7 @@ Function KeyPressesAI__init_3%(this%, p_hashtable%, p_ownerLayerInterface%, p_ga
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)))
+        jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)))
         If (jexc <> 0) Then
             Exit
         EndIf

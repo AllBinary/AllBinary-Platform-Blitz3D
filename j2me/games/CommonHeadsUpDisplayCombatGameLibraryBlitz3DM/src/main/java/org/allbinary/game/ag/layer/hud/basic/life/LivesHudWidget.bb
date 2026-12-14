@@ -58,7 +58,7 @@ End Function
 Function LivesHudWidget__m_updateMeasurement_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_maxLives%, l_index%, jfirst_N69809%
     l_graphics = p_graphics
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -90,7 +90,7 @@ End Function
 Function LivesHudWidget__m_onDisplayChangeEvent_1__pO%(this%, p_displayChangeEvent%)
     Local l_displayChangeEvent%
     l_displayChangeEvent = p_displayChangeEvent
-    BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent)
+    BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -112,7 +112,7 @@ End Function
 Function LivesHudWidget__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_index%, jfirst_N70275%
     l_graphics = p_graphics
-    jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -124,7 +124,7 @@ Function LivesHudWidget__m_paint_1__pO%(this%, p_graphics%)
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+        jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
         If (jexc <> 0) Then
             Exit
         EndIf

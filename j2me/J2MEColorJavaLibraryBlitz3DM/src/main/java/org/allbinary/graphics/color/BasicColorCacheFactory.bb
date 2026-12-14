@@ -61,7 +61,7 @@ End Function
 Function BasicColorCacheFactory__m_add_1__pO%(this%, p_basicDefaultColor%)
     Local l_basicDefaultColor%
     l_basicDefaultColor = p_basicDefaultColor
-    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
+    jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -71,7 +71,7 @@ End Function
 Function BasicColorCacheFactory__m_getAndOrCreate_1__pO%(this%, p_integer%)
     Local l_integer%, l_basicColor%
     l_integer = p_integer
-    l_basicColor = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer)
+    l_basicColor = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -80,7 +80,7 @@ Function BasicColorCacheFactory__m_getAndOrCreate_1__pO%(this%, p_integer%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
+        jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
         If (jexc <> 0) Then
             Return 0
         EndIf

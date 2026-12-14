@@ -41,7 +41,7 @@ End Function
 Function ProgressPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this), l_graphics)
+    jm_paint2_1__hO__xGraphics(ProgressPaintable__uget_progressCanvas(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -64,14 +64,14 @@ Function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO%(this%, p_has
         If (Not (l_index < jr_alen(l_integerArray))) Then
             Exit
         EndIf
-        l_integerCanBeNull = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+        l_integerCanBeNull = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
         If (jexc <> 0) Then
             Exit
         EndIf
         If (l_integerCanBeNull = 0) Then
             Exit
         EndIf
-        jm_add_1__hO(l_list, l_integerCanBeNull)
+        jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
         If (jexc <> 0) Then
             Exit
         EndIf

@@ -131,8 +131,8 @@ Function CustomMapGenerator__m_getCustomType_3__pIII%(this%, p_column%, p_row%, 
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition) <> 0) Then
-        l_layer = jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)
+    If (jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition) <> 0) Then
+        l_layer = jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf

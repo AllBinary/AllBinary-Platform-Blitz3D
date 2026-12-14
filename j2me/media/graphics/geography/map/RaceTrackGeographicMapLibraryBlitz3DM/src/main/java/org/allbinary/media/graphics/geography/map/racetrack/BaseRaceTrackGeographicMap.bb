@@ -158,7 +158,7 @@ End Function
 Function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO%(this%, p_cellPosition%)
     Local l_cellPosition%
     l_cellPosition = p_cellPosition
-    Return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+    Return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
     Return 0
     Return 0
 End Function

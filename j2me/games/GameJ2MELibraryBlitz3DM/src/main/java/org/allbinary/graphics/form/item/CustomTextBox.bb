@@ -133,7 +133,7 @@ Function CustomTextBox__m_keyPressedByDevice_2__pII%(this%, p_keyCode%, p_device
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_isSubmission_1__hO(l_platformKeyFactory, l_input) <> 0) Then
+        If (jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input) <> 0) Then
             jm_submit_0(this)
             If (jexc <> 0) Then
                 Exit
@@ -192,11 +192,11 @@ Function CustomTextBox__m_paint_1__pO%(this%, p_graphics%)
             Return 0
         EndIf
     EndIf
-    jm_paintXY_3__hOII(this, l_graphics, 8, (jm_getHeight_0(jm_getFont_0(l_graphics)) + 2))
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, (jm_getHeight_0(jm_getFont_0(l_graphics)) + 2))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -208,7 +208,7 @@ Function CustomTextBox__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf

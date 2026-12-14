@@ -227,7 +227,7 @@ Function BasicTouchInputFactory__m_updateAllFromList_2__pOO%(this%, p_list%, p_i
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping)
+        jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping)
         If (jexc <> 0) Then
             Exit
         EndIf

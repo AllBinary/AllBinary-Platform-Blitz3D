@@ -40,7 +40,7 @@ Function RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO%(this%, p_allbin
     Local l_allbinaryLayerManager%, l_gameKeyEvent%
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
+    jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -160,7 +160,7 @@ Function SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII%(this%, p_graph
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -188,7 +188,7 @@ Function SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII%(this%,
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
         If (jexc <> 0) Then
             Exit
         EndIf

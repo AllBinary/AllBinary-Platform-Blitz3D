@@ -71,7 +71,7 @@ Function ImageRotationUtil__m_rotateImage_3__pOOI%(this%, p_originalImage%, p_im
     l_originalImage2 = l_originalImage
     If (jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) <> 0) Then
         If (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) Then
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -100,7 +100,7 @@ Function ImageRotationUtil__m_rotateImage_3__pOOI%(this%, p_originalImage%, p_im
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+        jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
         If (jexc <> 0) Then
             Return 0
         EndIf

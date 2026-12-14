@@ -221,7 +221,7 @@ Function DemoCanvas__init_7%(this%, p_abeClientInformation%, p_commandListener%,
     EndIf
     DemoCanvas__uset_overlayPaintable(this, l_overlayPaintable)
     DemoCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface)
-    jm_setDefaultPaintableInterface_1__hO(this, l_paintable)
+    jm_setDefaultPaintableInterface_1__hO__xPaintable(this, l_paintable)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -294,7 +294,7 @@ Function DemoCanvas__m_onDisplayChangeEvent_1__pO%(this%, p_displayChangeEvent%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+            jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -361,7 +361,7 @@ Function DemoCanvas__m_getCustomCommands_0%(this%)
             EndIf
             jt_1 = (jm_size_0(l_list) > 0)
             If jt_1 Then
-                jt_1 = (jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) = 0)
+                jt_1 = (jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) = 0)
             EndIf
             If jt_1 Then
                 jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
@@ -425,7 +425,7 @@ Function DemoCanvas__m_getCustomCommands_0%(this%)
     Return 0
 End Function
 Function DemoCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
-    Local l_cmdListener%, l_commandArray%, l_size%, l_index%, jfirst_N106395%
+    Local l_cmdListener%, l_commandArray%, l_size%, l_index%, jfirst_N106765%
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     If (jexc <> 0) Then
@@ -437,16 +437,16 @@ Function DemoCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
     EndIf
     l_size = jr_alen(l_commandArray)
     l_index = 0
-    jfirst_N106395 = 1
+    jfirst_N106765 = 1
     Repeat
-        If (Not jfirst_N106395) Then
+        If (Not jfirst_N106765) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N106395 = 0
+        jfirst_N106765 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index))
+        jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -458,7 +458,7 @@ Function DemoCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -518,7 +518,7 @@ Function DemoCanvas__m_initMenu_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setMenuForm_1__hO(this, l_scrollSelectionForm)
+    jm_setMenuForm_1__hO__xScrollSelectionForm(this, l_scrollSelectionForm)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -530,12 +530,12 @@ Function DemoCanvas__m_initMenu_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_init_2__hOO(l_scrollSelectionForm, l_rectangle2, l_formType2)
+    jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle2, l_formType2)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (jm_getMenuForm_0(this) <> ScrollSelectionFormNoneFactory__s_getInstance_0()) Then
-        jm_setMenuInputProcessor_1__hO(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ($FFFFFFFF), this, jm_getMenuForm_0(this)))
+        jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ($FFFFFFFF), this, jm_getMenuForm_0(this)))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -655,7 +655,7 @@ Function DemoCanvas__m_addGameKeyEvent_2__pIZ%(this%, p_keyCode%, p_repeated%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -702,7 +702,7 @@ Function DemoCanvas__m_removeGameKeyEvent_2__pIZ%(this%, p_keyCode%, p_repeated%
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -824,31 +824,31 @@ End Function
 Function DemoCanvas__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paint_1__hO(DemoCanvas__uget_paintableInterface(this), l_graphics)
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintXY_3__hOII(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(DemoCanvas__uget_highScoresPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_highScoresPaintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(DemoCanvas__uget_overlayPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_overlayPaintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(DemoCanvas__uget_fullscreenPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_fullscreenPaintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(DemoCanvas__uget_progressPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_progressPaintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -858,11 +858,11 @@ End Function
 Function DemoCanvas__m_paintThreed_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paintThreed_1__hO(DemoCanvas__uget_paintableInterface(this), l_graphics)
+    jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintThreedXYZ_4__hOIII(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -893,7 +893,7 @@ Function DemoCanvas__m_demoStateChange_0%(this%)
             If (l_highScores = NullHighScoresSingletonFactory__s_getInstance_0()) Then
                 l_newState = 0
             Else
-                jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this), l_highScores)
+                jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this), l_highScores)
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
@@ -1034,11 +1034,11 @@ End Function
 Function DemoCanvas__m_start_0%(this%)
     Local l_gameCanvas%
     l_gameCanvas = DemoCanvas__uget_gameCanvas(this)
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_ae94ee94d528a460)), jm_toString_1__hO(DemoCanvas__uget_stringUtil(this), l_gameCanvas))), this, jgetf_START(DemoCanvas__uget_commonStrings(this)))
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_ae94ee94d528a460)), jm_toString_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_stringUtil(this), l_gameCanvas))), this, jgetf_START(DemoCanvas__uget_commonStrings(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    DemoCanvas__uset_canvasThread(this, jm_getInstanceGameCanvasRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(this), l_gameCanvas))
+    DemoCanvas__uset_canvasThread(this, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_threadFactoryUtil(this), l_gameCanvas))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -1160,11 +1160,11 @@ Function DemoCanvas__m_process_0%(this%)
                     If (jexc <> 0) Then
                         Return 0
                     EndIf
-                    jm_setThread_1__hO(DemoCanvas__uget_demoGameRunnable(this), l_thread)
+                    jm_setThread_1__hO__xThread(DemoCanvas__uget_demoGameRunnable(this), l_thread)
                     If (jexc <> 0) Then
                         Return 0
                     EndIf
-                    jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(this), l_thread)
+                    jm_start_1__hO__xThread(DemoCanvas__uget_threadFactoryUtil(this), l_thread)
                     If (jexc <> 0) Then
                         Return 0
                     EndIf
@@ -1385,7 +1385,7 @@ Function DemoCanvas__m_run_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable)
+            jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -1411,7 +1411,7 @@ Function DemoCanvas__m_run_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable)
+            jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable)
             If (jexc <> 0) Then
                 Exit
             EndIf

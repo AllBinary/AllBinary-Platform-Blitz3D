@@ -56,7 +56,7 @@ Function AbCrypt__m_init_1__pS%(this%, p_keyAsString%)
     EndIf
     Repeat
         Repeat
-            Security__s_addProvider_1__hO(BouncyCastleProvider__new_0())
+            Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0())
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -89,7 +89,7 @@ Function AbCrypt__m_init_1__pS%(this%, p_keyAsString%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_secretKey = jm_generateSecret_1__hO(l_keyFactory, l_keySpec)
+        l_secretKey = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec)
         If (jexc <> 0) Then
             Exit
         EndIf

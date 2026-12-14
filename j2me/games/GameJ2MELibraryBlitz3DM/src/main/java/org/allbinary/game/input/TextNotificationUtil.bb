@@ -114,7 +114,7 @@ Function TextNotificationUtil__m_fire_1__pS%(this%, p_message%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent)
+    jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf

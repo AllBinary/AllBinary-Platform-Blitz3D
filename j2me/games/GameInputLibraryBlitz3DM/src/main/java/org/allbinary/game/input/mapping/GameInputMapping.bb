@@ -36,7 +36,7 @@ Function GameInputMapping__init_2%(this%, p_name%, p_gameKey%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setGameKey_1__hO(this, l_gameKey)
+    jm_setGameKey_1__hO__xGameKey(this, l_gameKey)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -59,8 +59,8 @@ Function BasicPlatormGeographicMapCellTypeFactory__init_2%(this%, p_tileTypeToTi
     l_idsWithTypeList = 0
     l_key = 0
     l_basicPlatormGeographicMapCellType = 0
-    While (jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) <> 0)
-        l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
+    While (jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) <> 0)
+        l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
         If (jexc <> 0) Then
             Exit
         EndIf

@@ -54,7 +54,7 @@ Function BasicArrayListPool__m_remove_1__pO%(this%, p_key%)
     If (l_size > 0) Then
         Return jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(this), (l_size - 1))
     Else
-        Return jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key)
+        Return jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key)
     EndIf
     Return 0
     Return 0
@@ -74,7 +74,7 @@ Function BasicArrayListPool__m_addAll_1__pO%(this%, p_usedList%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_add_1__hO(this, l_anyType)
+        jm_add_1__hO__xCacheableInterface(this, l_anyType)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -109,7 +109,7 @@ Function BasicArrayListPool__m_releaseUsedBackToPool_1__pO%(this%, p_usedList%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_add_1__hO(this, l_list)
+            jm_add_1__hO__xBasicArrayListCacheable(this, l_list)
             If (jexc <> 0) Then
                 Exit
             EndIf

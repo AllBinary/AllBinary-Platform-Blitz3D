@@ -1,12 +1,12 @@
 ; jpackage org.allbinary.media.audio
-; jclass NullJ2SEControl extends Control
+; jclass NullJ2SEControl extends SoundControl
 Global NullJ2SEControl__sinit% = 0
 Function NullJ2SEControl__clinit%()
     If (NullJ2SEControl__sinit <> 0) Then
         Return 0
     EndIf
     NullJ2SEControl__sinit = 1
-    Control__clinit()
+    SoundControl__clinit()
     Return 0
     Return 0
 End Function
@@ -17,7 +17,7 @@ End Function
 Function NullJ2SEControl__init_1%(this%, p_type%)
     Local l_type%
     l_type = p_type
-    Control__init_1(this, l_type)
+    SoundControl__init_1(this, l_type)
     If (jexc <> 0) Then
         Return 0
     EndIf

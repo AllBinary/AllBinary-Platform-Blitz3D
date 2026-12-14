@@ -43,7 +43,7 @@ Function BasePathFindingInfoFactory__m_init_3__pOOA%(this%, p_geographicMapInter
     l_geographicMapInterface = p_geographicMapInterface
     l_pathFindingInfo = p_pathFindingInfo
     l_mapArray = p_mapArray
-    jm_visit_1__hO(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray))
+    jm_visit_1__hO__xRaceTrackGeographicMapCellPositionFactoryInitVisitor(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -54,7 +54,7 @@ Function BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO%(this%, p_
     Local l_pathFindingInfo%, l_startGeographicMapCellPosition%
     l_pathFindingInfo = p_pathFindingInfo
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition
-    jm_addStartPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition))
+    jm_addStartPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -65,7 +65,7 @@ Function BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO%(this%, p_pa
     Local l_pathFindingInfo%, l_endGeographicMapCellPosition%
     l_pathFindingInfo = p_pathFindingInfo
     l_endGeographicMapCellPosition = p_endGeographicMapCellPosition
-    jm_addEndPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition))
+    jm_addEndPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -193,7 +193,7 @@ Function RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO%(t
             Exit
         EndIf
         If (jm_isPath_1__hU(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType)) <> 0) Then
-            jm_track_1__hO(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition)
+            jm_track_1__hO__xGeographicMapCellPosition(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition)
             If (jexc <> 0) Then
                 Exit
             EndIf

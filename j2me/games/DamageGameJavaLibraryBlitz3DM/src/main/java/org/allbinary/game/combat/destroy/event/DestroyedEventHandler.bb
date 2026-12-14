@@ -61,8 +61,8 @@ End Function
 Function DestroyedEventHandler__m_addListener_1__pO%(this%, p_collidableDestroyableDamageableLayer%)
     Local l_collidableDestroyableDamageableLayer%
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-    If (jm_contains_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer) = 0) Then
-        jm_add_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
+    If (jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer) = 0) Then
+        jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -85,11 +85,11 @@ End Function
 Function DestroyedEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -113,7 +113,7 @@ Function DestroyedEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer, l_eventObject)
+            jm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer, l_eventObject)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -138,7 +138,7 @@ Function DestroyedEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -150,7 +150,7 @@ Function DestroyedEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_event
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_destroyedEventListenerInterface = l_eventListenerInterface
-    jm_onDestroyed_1__hO(l_destroyedEventListenerInterface, l_eventObject)
+    jm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

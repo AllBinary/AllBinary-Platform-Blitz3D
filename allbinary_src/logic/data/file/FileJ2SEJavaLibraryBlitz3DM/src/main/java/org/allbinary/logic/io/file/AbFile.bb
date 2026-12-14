@@ -214,7 +214,7 @@ End Function
 Function AbFile__m_listWithFilter_1__pO%(this%, p_filter%)
     Local l_filter%
     l_filter = p_filter
-    Return jm_list_1__hO(AbFile__uget_file(this), l_filter)
+    Return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
     Return 0
     Return 0
 End Function
@@ -226,14 +226,14 @@ End Function
 Function AbFile__m_listFilesFileNameFilter_1__pO%(this%, p_filter%)
     Local l_filter%
     l_filter = p_filter
-    Return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    Return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
     Return 0
     Return 0
 End Function
 Function AbFile__m_listFilesFileFilter_1__pO%(this%, p_filter%)
     Local l_filter%
     l_filter = p_filter
-    Return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    Return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter)
     Return 0
     Return 0
 End Function
@@ -334,7 +334,7 @@ End Function
 Function AbFile__m_compareTo_1__pO%(this%, p_pathname%)
     Local l_pathname%
     l_pathname = p_pathname
-    Return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname)
+    Return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname)
     Return 0
     Return 0
 End Function

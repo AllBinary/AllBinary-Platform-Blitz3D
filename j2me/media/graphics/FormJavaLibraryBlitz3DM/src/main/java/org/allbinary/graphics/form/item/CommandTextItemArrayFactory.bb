@@ -45,7 +45,7 @@ End Function
 Function CommandTextItemArrayFactory__m_getInstance_3__pOOO%(this%, p_vector%, p_backgroundBasicColor%, p_foregroundBasicColor%)
     Local l_vector%, l_backgroundBasicColor%, l_foregroundBasicColor%, l_vectorUtil%, l_size%
     Local l_textItem%, l_priorityLimit%, l_displayInfo%, jt_0%, jt_1%, jt_2%, l_isLargeEnoughDisplayForBigMenu%
-    Local l_command%, l_index%, jfirst_N73768%, l_aBoolean%, l_textItemArray%, l_size2%, jfirst_N74303%
+    Local l_command%, l_index%, jfirst_N73899%, l_aBoolean%, l_textItemArray%, l_size2%, jfirst_N74434%
     l_vector = p_vector
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
@@ -53,7 +53,7 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO%(this%, p_vector%, p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_size = jm_getSize_1__hO(l_vectorUtil, l_vector)
+    l_size = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -88,21 +88,21 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO%(this%, p_vector%, p
     EndIf
     l_command = 0
     l_index = 0
-    jfirst_N73768 = 1
+    jfirst_N73899 = 1
     Repeat
-        If (Not jfirst_N73768) Then
+        If (Not jfirst_N73899) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N73768 = 0
+        jfirst_N73899 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index)
+        l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index)
         If (jexc <> 0) Then
             Exit
         EndIf
         If (jm_getPriority_0(l_command) < l_priorityLimit) Then
-            l_aBoolean = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
+            l_aBoolean = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -111,7 +111,7 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO%(this%, p_vector%, p
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem)
+                jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -127,12 +127,12 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO%(this%, p_vector%, p
     EndIf
     l_size2 = jr_alen(l_textItemArray)
     l_index = 0
-    jfirst_N74303 = 1
+    jfirst_N74434 = 1
     Repeat
-        If (Not jfirst_N74303) Then
+        If (Not jfirst_N74434) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N74303 = 0
+        jfirst_N74434 = 0
         If (Not (l_index < l_size2)) Then
             Exit
         EndIf

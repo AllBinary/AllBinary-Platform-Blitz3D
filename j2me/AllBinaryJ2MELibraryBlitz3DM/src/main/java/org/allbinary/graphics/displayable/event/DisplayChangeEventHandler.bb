@@ -58,7 +58,7 @@ Function DisplayChangeEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_e
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_displayChangeEventListener = (l_eventListenerInterface)
-    jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject)
+    jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(l_displayChangeEventListener, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

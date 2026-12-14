@@ -29,11 +29,11 @@ Function Line__init_2%(this%, p_p1%, p_p2%)
         Return 0
     EndIf
     Line__uset_p2(this, Line__uget_p1(this))
-    jm_setP1_1__hO(this, l_p1)
+    jm_setP1_1__hO__xGPoint(this, l_p1)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setP2_1__hO(this, l_p2)
+    jm_setP2_1__hO__xGPoint(this, l_p2)
     If (jexc <> 0) Then
         Return 0
     EndIf

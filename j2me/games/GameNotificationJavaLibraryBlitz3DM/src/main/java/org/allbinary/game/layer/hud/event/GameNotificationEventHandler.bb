@@ -67,7 +67,7 @@ Function GameNotificationEventHandler__m_removeAllListeners_0%(this%)
         Return 0
     EndIf
     If (l_eventListenerInterface <> NullEventListener__sget_NULL_EVENT_LISTENER()) Then
-        jm_addListenerInterface_1__hO(this, l_eventListenerInterface)
+        jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -89,7 +89,7 @@ Function GameNotificationEventHandler__m_process_2__pOO%(this%, p_eventObject%, 
         Return 0
     EndIf
     l_gameNotificationListenerInterface = l_eventListenerInterface
-    jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject)
+    jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

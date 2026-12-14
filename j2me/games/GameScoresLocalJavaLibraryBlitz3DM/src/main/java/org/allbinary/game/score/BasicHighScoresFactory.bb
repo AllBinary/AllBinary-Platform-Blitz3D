@@ -71,7 +71,7 @@ Function BasicHighScoresFactory__m_fetchHighScores_2__pOO%(this%, p_gameInfo%, p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1)
+    jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -40,7 +40,7 @@ Function Special5GameInputProcessor__m_processEvent_2__pOO%(this%, p_allbinaryLa
     Local l_allbinaryLayerManager%, l_gameKeyEvent%
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_special5_2__hOO(Special5GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent)
+    jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special5GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -82,7 +82,7 @@ Function ImageToRotationImageArrayUtil__m_generate_3__pOII%(this%, p_image%, p_a
         If (Not (l_index < l_totalFrames)) Then
             Exit
         EndIf
-        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, (l_index * l_angleIncrement)))
+        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, (l_index * l_angleIncrement)))
         If (jexc <> 0) Then
             Exit
         EndIf

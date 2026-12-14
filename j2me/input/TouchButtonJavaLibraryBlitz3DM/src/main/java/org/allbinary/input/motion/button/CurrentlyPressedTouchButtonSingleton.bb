@@ -73,7 +73,7 @@ End Function
 Function CurrentlyPressedTouchButtonSingleton__m_remove_1__pO%(this%, p_touchButtonInput%)
     Local l_touchButtonInput%
     l_touchButtonInput = p_touchButtonInput
-    Return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+    Return jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
     Return 0
     Return 0
 End Function
@@ -87,14 +87,14 @@ End Function
 Function CurrentlyPressedTouchButtonSingleton__m_contains_1__pO%(this%, p_touchButtonInput%)
     Local l_touchButtonInput%
     l_touchButtonInput = p_touchButtonInput
-    Return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+    Return jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
     Return 0
     Return 0
 End Function
 Function CurrentlyPressedTouchButtonSingleton__m_add_1__pO%(this%, p_touchButtonInput%)
     Local l_touchButtonInput%
     l_touchButtonInput = p_touchButtonInput
-    jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+    jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     EndIf

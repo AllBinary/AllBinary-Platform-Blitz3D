@@ -46,11 +46,11 @@ Function Driver__init_3%(this%, p_turnSpeed%, p_trackPathSelectionSkill%, p_aggr
         Return 0
     EndIf
     Driver__initFields(this)
-    jm_setTurnSpeed_1__hO(this, l_turnSpeed)
+    jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill)
+    jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill)
     If (jexc <> 0) Then
         Return 0
     EndIf

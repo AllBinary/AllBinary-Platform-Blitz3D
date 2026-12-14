@@ -79,11 +79,11 @@ Function UpgradeDowngradeTouchButtonsBuilder__m_getList_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_add_1__hO(l_list, l_UP)
+            jm_add_1__hO__xTouchButton(l_list, l_UP)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_add_1__hO(l_list, l_DOWN)
+            jm_add_1__hO__xTouchButton(l_list, l_DOWN)
             If (jexc <> 0) Then
                 Exit
             EndIf

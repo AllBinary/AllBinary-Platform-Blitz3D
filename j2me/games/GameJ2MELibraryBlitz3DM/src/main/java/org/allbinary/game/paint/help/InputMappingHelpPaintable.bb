@@ -202,7 +202,7 @@ Function InputMappingHelpPaintable__m_updateMeasurement_1__pO%(this%, p_graphics
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_keyMappings = jm_get_1__hO(this, l_list)
+        l_keyMappings = jm_get_1__hO__xBasicArrayList(this, l_list)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -303,7 +303,7 @@ Function InputMappingHelpPaintable__m_updateMeasurement_1__pO%(this%, p_graphics
         Return 0
     EndIf
     InputMappingHelpPaintable__uset_updateMyFontProperties(this, l_updateMyFontProperties)
-    HelpPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    HelpPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -321,7 +321,7 @@ Function InputMappingHelpPaintable__m_update_2__pOO%(this%, p_selectedGameKey%, 
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jls_6be4450bc8bc4cd2)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(jls_41e4a282d4feb48d)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jls_6be4450bc8bc4cd2)), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(jls_41e4a282d4feb48d)), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -367,7 +367,7 @@ Function InputMappingHelpPaintable__m_update_2__pOO%(this%, p_selectedGameKey%, 
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+        l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -402,7 +402,7 @@ Function InputMappingHelpPaintable__m_update_2__pOO%(this%, p_selectedGameKey%, 
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jls_adafb5f6996dcc0b)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+            jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jls_adafb5f6996dcc0b)), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -410,7 +410,7 @@ Function InputMappingHelpPaintable__m_update_2__pOO%(this%, p_selectedGameKey%, 
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_indexOfSelectedInput = jm_indexOf_1__hO(l_list, l_selectedInput)
+            l_indexOfSelectedInput = jm_indexOf_1__hO__xInput(l_list, l_selectedInput)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -419,7 +419,7 @@ Function InputMappingHelpPaintable__m_update_2__pOO%(this%, p_selectedGameKey%, 
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jls_06bb675cdd7e8c8f)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jls_06bb675cdd7e8c8f)), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -519,7 +519,7 @@ Function InputMappingHelpPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_halfWidth%, l_inputInfo%, l_size%, l_y%, l_deltaX%, l_size2%, l_actionString%
     Local l_input%, l_list%, l_sep%, l_beginWidth%, l_index%, jfirst_N78746%, l_index2%, jfirst_N79208%
     l_graphics = p_graphics
-    jm_process_1__hO(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

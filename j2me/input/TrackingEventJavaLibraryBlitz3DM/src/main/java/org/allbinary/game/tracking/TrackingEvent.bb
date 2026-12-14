@@ -28,7 +28,7 @@ Function TrackingEvent__init_1%(this%, p_allBinaryLayerInterface%)
     EndIf
     TrackingEvent__initFields(this)
     If (l_allBinaryLayerInterface <> TrackingEventHandler__s_getInstance_0()) Then
-        jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface)
+        jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -50,7 +50,7 @@ End Function
 Function TrackingEvent__m_init_1__pO%(this%, p_anyType%)
     Local l_anyType%
     l_anyType = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
+    jm_setSource_1__hO__xAny(this, l_anyType)
     If (jexc <> 0) Then
         Return 0
     EndIf

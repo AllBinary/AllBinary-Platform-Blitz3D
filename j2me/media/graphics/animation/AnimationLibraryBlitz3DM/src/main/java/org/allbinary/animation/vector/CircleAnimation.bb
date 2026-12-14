@@ -31,7 +31,7 @@ Function CircleAnimation__init_3%(this%, p_width%, p_height%, p_basicColor%)
     CircleAnimation__initFields(this)
     CircleAnimation__uset_width(this, l_width)
     CircleAnimation__uset_height(this, l_height)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -77,7 +77,7 @@ End Function
 Function CircleAnimation__m_setBasicColorP_1__pO%(this%, p_basicColor%)
     Local l_basicColor%
     l_basicColor = p_basicColor
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

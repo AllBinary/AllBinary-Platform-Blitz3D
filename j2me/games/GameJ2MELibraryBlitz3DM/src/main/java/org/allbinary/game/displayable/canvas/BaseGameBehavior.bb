@@ -97,7 +97,7 @@ Function BaseGameBehavior__m_unPause_1__pO%(this%, p_allBinaryGameCanvas%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_setDisplayable_1__hO(l_currentDisplayableFactory, l_allBinaryGameCanvas)
+        jm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory, l_allBinaryGameCanvas)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -184,7 +184,7 @@ Function BaseGameBehavior__m_setHighScore_6__pOOSLZZ%(this%, p_abeClientInformat
     l_score = p_score
     l_autoSubmit = p_autoSubmit
     l_isLast = p_isLast
-    jm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
+    jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -55,7 +55,7 @@ End Function
 Function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO%(this%, p_baseRaceTrackGeographicMap%)
     Local l_baseRaceTrackGeographicMap%, l_hashtable%
     l_baseRaceTrackGeographicMap = p_baseRaceTrackGeographicMap
-    l_hashtable = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
+    l_hashtable = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
     If (jexc <> 0) Then
         Return 0
     EndIf

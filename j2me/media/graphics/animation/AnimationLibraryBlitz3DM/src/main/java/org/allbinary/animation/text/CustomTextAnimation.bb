@@ -61,7 +61,7 @@ Function CustomTextAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -73,11 +73,11 @@ Function CustomTextAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y)
+    TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+    jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -106,7 +106,7 @@ Function CustomTextAnimation__m_setTextWithOnMeasure_2__pSO%(this%, p_text%, p_t
     Local l_text%, l_textChangeListener%
     l_text = p_text
     l_textChangeListener = p_textChangeListener
-    TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener)
+    TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener)
     If (jexc <> 0) Then
         Return 0
     EndIf

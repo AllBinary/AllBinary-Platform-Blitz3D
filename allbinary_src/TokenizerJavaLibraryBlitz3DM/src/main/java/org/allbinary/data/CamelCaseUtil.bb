@@ -78,7 +78,7 @@ Function CamelCaseUtil__m_getAsCamelCase_2__pSO%(this%, p_string%, p_stringBuild
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list)
+    jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list)
     If (jexc <> 0) Then
         Return 0
     EndIf

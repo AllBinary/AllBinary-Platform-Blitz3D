@@ -138,11 +138,11 @@ Function TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__
             Return 0
         EndIf
         TouchButtonsPaintableComposite__uset_released(this, 0)
-        jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_a0884754bf51c9a8)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKey)), jr_str(jls_6d8e8b9d1956d720)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_motionGestureInput))), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this))
+        jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_a0884754bf51c9a8)), jm_toString_1__hO__xGameKey(StringUtil__s_getInstance_0(), l_gameKey)), jr_str(jls_6d8e8b9d1956d720)), jm_toString_1__hO__xMotionGestureInput(StringUtil__s_getInstance_0(), l_motionGestureInput))), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this))
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_processInputMapping_2__hOO(TouchButtonsPaintableComposite__uget_inputMappingInterface(this), l_gameKey, l_motionGestureInput)
+        jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput(TouchButtonsPaintableComposite__uget_inputMappingInterface(this), l_gameKey, l_motionGestureInput)
         If (jexc <> 0) Then
             Exit
         EndIf

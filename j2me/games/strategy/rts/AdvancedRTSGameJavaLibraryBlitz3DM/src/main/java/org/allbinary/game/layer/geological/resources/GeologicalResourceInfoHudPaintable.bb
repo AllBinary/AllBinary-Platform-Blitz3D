@@ -59,7 +59,7 @@ End Function
 Function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_font%
     l_graphics = p_graphics
-    WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -116,7 +116,7 @@ End Function
 Function GeologicalResourceInfoHudPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics)
+    WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

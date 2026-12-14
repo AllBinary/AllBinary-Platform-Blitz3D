@@ -58,11 +58,11 @@ Function AllBinaryMediaManagerShutdown__s_shutdown_1__pO%(p_soundsFactoryInterfa
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jls_5924f03a95ee6f72))
+    jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jls_5924f03a95ee6f72))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface)
+    AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

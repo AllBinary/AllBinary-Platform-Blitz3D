@@ -104,7 +104,7 @@ Function AllBinaryMidlet__m_setDisplay_1__pO%(this%, p_newDisplay%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this))
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -113,7 +113,7 @@ Function AllBinaryMidlet__m_setDisplay_1__pO%(this%, p_newDisplay%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCurrent_1__hO(l_display, l_newDisplay)
+    jm_setCurrent_1__hO__xDisplayable(l_display, l_newDisplay)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -205,7 +205,7 @@ End Function
 Function AllBinaryMidlet__m_setStartStateHashtable_1__pO%(this%, p_hashtable%)
     Local l_hashtable%
     l_hashtable = p_hashtable
-    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str(jls_9b021bdb92734e2e))
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str(jls_9b021bdb92734e2e))
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -57,7 +57,7 @@ Function AllAnalogControllerVisitor__m_process_2__pOO%(this%, p_allbinaryLayerMa
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+        jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
         If (jexc <> 0) Then
             Exit
         EndIf

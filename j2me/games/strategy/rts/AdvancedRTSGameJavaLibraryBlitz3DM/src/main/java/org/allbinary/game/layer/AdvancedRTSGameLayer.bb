@@ -71,14 +71,14 @@ Function AdvancedRTSGameLayer__init_18%(this%, p_remoteInfo%, p_parentLayer%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setWaypointBehavior_1__hO(this, WaypointBehaviorBase__new_0())
+    jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this, WaypointBehaviorBase__new_0())
     If (jexc <> 0) Then
         Return 0
     EndIf
     AdvancedRTSGameLayer__uset_shakeListener(this, jgetf_shakeListener(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_vibration(this, jgetf_vibration(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_duration(this, jgetf_duration(l_advancedRTSProperties))
-    jm_setParentLayer_1__hO(this, l_parentLayer)
+    jm_setParentLayer_1__hO__xPathFindingLayerInterface(this, l_parentLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -99,7 +99,7 @@ End Function
 Function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO%(this%, p_geographicMapInterface%)
     Local l_geographicMapInterface%
     l_geographicMapInterface = p_geographicMapInterface
-    RTSLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+    RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -135,11 +135,11 @@ End Function
 Function AdvancedRTSGameLayer__m_construct_1__pO%(this%, p_rtsPlayerLayerInterface%)
     Local l_rtsPlayerLayerInterface%
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
-    RTSLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+    RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -246,7 +246,7 @@ Function AdvancedRTSGameLayer__m_buildingChase_2__pOO%(this%, p_allbinaryLayer%,
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
+    l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -396,7 +396,7 @@ Function AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0%(
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
+    jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

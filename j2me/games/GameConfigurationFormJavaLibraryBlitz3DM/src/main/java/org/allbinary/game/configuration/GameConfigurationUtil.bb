@@ -81,7 +81,7 @@ Function GameConfigurationUtil__m_change_2__pOO%(this%, p_gameOptionsForm%, p_ga
     Local l_gameOptionsForm%, l_gauge%, l_gameConfigurationSingleton%, l_gameConfiguration%
     l_gameOptionsForm = p_gameOptionsForm
     l_gauge = p_gauge
-    jm_update_1__hO(this, l_gauge)
+    jm_update_1__hO__xGameConfigurationGauge(this, l_gauge)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -93,7 +93,7 @@ Function GameConfigurationUtil__m_change_2__pOO%(this%, p_gameOptionsForm%, p_ga
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration)
+    jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -152,7 +152,7 @@ Function GameConfigurationUtil__m_update_1__pO%(this%, p_gauge%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setValue_1__hO(l_gameConfiguration, l_value)
+    jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -207,7 +207,7 @@ Function GameConfigurationUtil__m_setDefault_1__pO%(this%, p_gauge%)
 End Function
 Function GameConfigurationUtil__m_updateChallange_2__pOO%(this%, p_gameOptionsForm%, p_gameConfiguration%)
     Local l_gameOptionsForm%, l_gameConfiguration%, l_gameConfigurationSingleton%, l_gameConfigurationCentral%
-    Local l_size%, l_index%, jfirst_N80665%, l_item%, l_gauge%, l_name%, l_nextGameConfiguration%
+    Local l_size%, l_index%, jfirst_N81035%, l_item%, l_gauge%, l_name%, l_nextGameConfiguration%
     l_gameOptionsForm = p_gameOptionsForm
     l_gameConfiguration = p_gameConfiguration
     l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0()
@@ -244,12 +244,12 @@ Function GameConfigurationUtil__m_updateChallange_2__pOO%(this%, p_gameOptionsFo
             Return 0
         EndIf
         l_index = 0
-        jfirst_N80665 = 1
+        jfirst_N81035 = 1
         Repeat
-            If (Not jfirst_N80665) Then
+            If (Not jfirst_N81035) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N80665 = 0
+            jfirst_N81035 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

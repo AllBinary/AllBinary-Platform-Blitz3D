@@ -88,8 +88,8 @@ Function AnyRandomDropCellPositionGenerator__m_update_2__pOO%(this%, p_allBinary
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition) <> 0) Then
-            jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+        If (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition) <> 0) Then
+            jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit
             EndIf

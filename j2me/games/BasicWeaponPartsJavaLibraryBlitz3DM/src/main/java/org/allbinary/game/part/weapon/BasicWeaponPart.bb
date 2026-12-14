@@ -69,11 +69,11 @@ Function BasicWeaponPart__init_5%(this%, p_animationInterface%, p_sourceLayerInt
         Return 0
     EndIf
     BasicWeaponPart__initFields(this)
-    jm_init_4__hOOOO(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+    jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setAnimationInterface_1__hO(this, l_animationInterface)
+    jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -97,11 +97,11 @@ Function BasicWeaponPart__m_init_4__pOOOO%(this%, p_sourceLayerInterface%, p_wea
     l_weaponProperties = p_weaponProperties
     l_scoreableInterface = p_scoreableInterface
     l_relativeRelationship = p_relativeRelationship
-    jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface)
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setWeaponProperties_1__hO(this, l_weaponProperties)
+    jm_setWeaponProperties_1__hO__xWeaponProperties(this, l_weaponProperties)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -175,7 +175,7 @@ Function BasicWeaponPart__m_paint_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintXY_3__hOII(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
+    jm_paintXY_3__hOII__xGraphics_int_int(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
     If (jexc <> 0) Then
         Return 0
     EndIf

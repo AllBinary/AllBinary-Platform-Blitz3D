@@ -68,7 +68,7 @@ Function BasicPopupMenuPaintable__init_3%(this%, p_rectangle%, p_backgroundBasic
             Return 0
         EndIf
     EndIf
-    jm_init_1__hO(this, l_rectangle)
+    jm_init_1__hO__xRectangle(this, l_rectangle)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -102,13 +102,13 @@ Function BasicPopupMenuPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_updateMeasurement_2__hOS(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this))
+    jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_BORDER = 0
     If ((J2MEUtil__s_isHTML_0() <> 0) Or (l_isOpenGL <> 0)) Then
-        l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), 2)
+        l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -122,12 +122,12 @@ Function BasicPopupMenuPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%)
             jt_1 = (SWTUtil__sget_isSWT() <> 0)
         EndIf
         If jt_1 Then
-            l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO(l_font)
+            l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)
             If (jexc <> 0) Then
                 Return 0
             EndIf
         Else
-            l_BORDER = (MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * 2)
+            l_BORDER = (MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * 2)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -207,7 +207,7 @@ End Function
 Function BasicPopupMenuPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_point%, l_x%, l_y%, l_width%, l_height%
     l_graphics = p_graphics
-    jm_process_1__hO(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -231,7 +231,7 @@ Function BasicPopupMenuPaintable__m_paint_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintXY_3__hOII(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -239,7 +239,7 @@ Function BasicPopupMenuPaintable__m_paint_1__pO%(this%, p_graphics%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintVerticle_5__hOSIII(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), (l_x + BasicPopupMenuPaintable__uget_BORDER(this)), (l_y + BasicPopupMenuPaintable__uget_offset(this)), 0)
+    jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), (l_x + BasicPopupMenuPaintable__uget_BORDER(this)), (l_y + BasicPopupMenuPaintable__uget_offset(this)), 0)
     If (jexc <> 0) Then
         Return 0
     EndIf

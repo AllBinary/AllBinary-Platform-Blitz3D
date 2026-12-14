@@ -55,7 +55,7 @@ End Function
 Function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO%(this%, p_file%)
     Local l_file%, l_idFileOutputStream%, l_idOutData%
     l_file = p_file
-    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     If (jexc <> 0) Then
         Return 0
     EndIf

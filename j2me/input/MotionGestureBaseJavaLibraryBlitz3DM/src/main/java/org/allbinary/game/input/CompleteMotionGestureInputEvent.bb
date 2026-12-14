@@ -41,7 +41,7 @@ Function CompleteMotionGestureInputEvent__init_2%(this%, p_name%, p_motionGestur
         Return 0
     EndIf
     Repeat
-        jm_setMotionGestureInput_1__hO(this, l_motionGestureInput)
+        jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput)
         If (jexc <> 0) Then
             Exit
         EndIf

@@ -165,7 +165,7 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
             Exit
         EndIf
         If (jm_isFeature_0(l_featureInterface) <> 0) Then
-            jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface)
+            jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -264,7 +264,7 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
                 Exit
             EndIf
             If (jm_isFeature_0(l_featureInterface) <> 0) Then
-                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))
+                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface))
                 If (jexc <> 0) Then
                     Exit
                 EndIf

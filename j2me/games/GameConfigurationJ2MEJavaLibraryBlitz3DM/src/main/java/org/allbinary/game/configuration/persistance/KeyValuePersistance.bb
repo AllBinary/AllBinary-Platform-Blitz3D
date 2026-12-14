@@ -44,7 +44,7 @@ End Function
 Function KeyValuePersistance__m_loadAll_1__pO%(this%, p_abeClientInformation%)
     Local l_abeClientInformation%
     l_abeClientInformation = p_abeClientInformation
-    jm_loadAllSize_2__hOI(this, l_abeClientInformation, 1)
+    jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, 1)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -59,7 +59,7 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI%(this%, p_abeClientInformatio
     l_size = p_size
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
     Repeat
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -94,7 +94,7 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI%(this%, p_abeClientInformatio
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_recordAsBytes = jm_getRecord_2__hOI(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -141,7 +141,7 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI%(this%, p_abeClientInformatio
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_add_1__hO(KeyValuePersistance__uget_valueList(this), l_hashtable)
+                jm_add_1__hO__xABHashtable(KeyValuePersistance__uget_valueList(this), l_hashtable)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -197,11 +197,11 @@ Function KeyValuePersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_h
     l_hashtable = p_hashtable
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
     Repeat
-        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
+        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -218,7 +218,7 @@ Function KeyValuePersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_h
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+        l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -234,7 +234,7 @@ Function KeyValuePersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_h
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
-            jm_writeUTF_1__hO(l_outputStream, jr_aget(l_objectArray, l_index))
+            jm_writeUTF_1__hO__xString(l_outputStream, jr_aget(l_objectArray, l_index))
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -246,7 +246,7 @@ Function KeyValuePersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_h
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_value = jm_get_1__hO(l_hashtable, l_anyType)
+            l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType)
             If (jexc <> 0) Then
                 Exit
             EndIf

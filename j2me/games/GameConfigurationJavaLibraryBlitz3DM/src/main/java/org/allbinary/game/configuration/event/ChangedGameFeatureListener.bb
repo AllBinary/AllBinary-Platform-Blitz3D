@@ -55,7 +55,7 @@ End Function
 Function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO%(this%, p_gameConfiguration%)
     Local l_gameConfiguration%
     l_gameConfiguration = p_gameConfiguration
-    Return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
+    Return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
     Return 0
     Return 0
 End Function

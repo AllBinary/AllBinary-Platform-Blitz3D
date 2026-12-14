@@ -108,7 +108,7 @@ Function HighScoresCanvas__init_6%(this%, p_commandListener%, p_allBinaryGameLay
             Return 0
         EndIf
     EndIf
-    jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this))
+    jm_runTask_1__hO__xHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -137,7 +137,7 @@ Function HighScoresCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -171,21 +171,21 @@ End Function
 Function HighScoresCanvas__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_paint_1__hO(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(HighScoresCanvas__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_paintable(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (HighScoresCanvas__uget_waitPaintable(this) <> HighScoresCanvas__uget_paintable(this)) Then
-        jm_paint_1__hO(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this), l_graphics)
+        jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this), l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf
     EndIf
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -275,7 +275,7 @@ End Function
 Function HighScoresCanvas__m_updateCommand_1__pO%(this%, p_command%)
     Local l_command%, l_gameCommandsFactory%, l_index%, l_nextIndex%, l_highScoresArray%
     l_command = p_command
-    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)))
+    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -283,8 +283,8 @@ Function HighScoresCanvas__m_updateCommand_1__pO%(this%, p_command%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jm_isHighScoreCommand_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command) <> 0) Then
-        l_index = jm_getIndex_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command)
+    If (jm_isHighScoreCommand_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command) <> 0) Then
+        l_index = jm_getIndex_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -104,7 +104,7 @@ Function RTSFormInput__m_processAtPoint_4__pOOOO%(this%, p_associatedRtsLayer%, 
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerManager = p_layerManager
     l_point = p_point
-    l_index = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point)
+    l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -122,7 +122,7 @@ Function RTSFormInput__m_processAtPoint_4__pOOOO%(this%, p_associatedRtsLayer%, 
     If (l_item = 0) Then
         Return 0
     EndIf
-    jm_processGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+    jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -132,7 +132,7 @@ End Function
 Function RTSFormInput__m_process_1__pO%(this%, p_layerManager%)
     Local l_layerManager%
     l_layerManager = p_layerManager
-    jm_setAllBinaryGameLayerManager_1__hO(this, l_layerManager)
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_layerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -156,7 +156,7 @@ Function RTSFormInput__m_processSticky_4__pOOOO%(this%, p_associatedRtsLayer%, p
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerManager = p_layerManager
     l_point = p_point
-    l_index = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point)
+    l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -174,7 +174,7 @@ Function RTSFormInput__m_processSticky_4__pOOOO%(this%, p_associatedRtsLayer%, p
     If (l_item = 0) Then
         Return 0
     EndIf
-    jm_processStickyGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+    jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -196,7 +196,7 @@ Function RTSFormInput__m_getItemAt_2__pOO%(this%, p_rtsPlayerLayerInterface%, p_
     Local l_rtsPlayerLayerInterface%, l_point%, l_scrollSelectionForm%
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_point = p_point
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041))
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -204,7 +204,7 @@ Function RTSFormInput__m_getItemAt_2__pOO%(this%, p_rtsPlayerLayerInterface%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return jm_getSelectedItem_1__hO(l_scrollSelectionForm, l_point)
+    Return jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point)
     Return 0
     Return 0
 End Function
@@ -212,7 +212,7 @@ Function RTSFormInput__m_getIndexAt_2__pOO%(this%, p_rtsPlayerLayerInterface%, p
     Local l_rtsPlayerLayerInterface%, l_point%, l_scrollSelectionForm%
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_point = p_point
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041))
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -220,7 +220,7 @@ Function RTSFormInput__m_getIndexAt_2__pOO%(this%, p_rtsPlayerLayerInterface%, p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm, l_point)
+    Return jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point)
     Return 0
     Return 0
 End Function

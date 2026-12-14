@@ -30,7 +30,7 @@ Function VectorAnimationInterfaceFactory__init_3%(this%, p_currentPoints%, p_bas
     EndIf
     VectorAnimationInterfaceFactory__initFields(this)
     VectorAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

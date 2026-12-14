@@ -155,8 +155,8 @@ Function GameFeatureUtil__m_setDefault_1__pO%(this%, p_choiceGroup%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_isDefault_1__hO(l_features, l_gameFeature) <> 0) Then
-            jm_add_1__hO(l_features, l_gameFeature)
+        If (jm_isDefault_1__hO__xFeature(l_features, l_gameFeature) <> 0) Then
+            jm_add_1__hO__xFeature(l_features, l_gameFeature)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -165,7 +165,7 @@ Function GameFeatureUtil__m_setDefault_1__pO%(this%, p_choiceGroup%)
                 Exit
             EndIf
         Else
-            jm_remove_1__hO(l_features, l_gameFeature)
+            jm_remove_1__hO__xFeature(l_features, l_gameFeature)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -265,20 +265,20 @@ Function GameFeatureUtil__m_updateMultiple_1__pO%(this%, p_choiceGroup%)
         EndIf
         jt_0 = (l_isSelected = 0)
         If jt_0 Then
-            jt_0 = (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0)
+            jt_0 = (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0)
         EndIf
         If jt_0 Then
-            jm_remove_1__hO(l_features, l_gameFeature)
+            jm_remove_1__hO__xFeature(l_features, l_gameFeature)
             If (jexc <> 0) Then
                 Exit
             EndIf
         Else
             jt_1 = (l_isSelected <> 0)
             If jt_1 Then
-                jt_1 = (jm_isFeature_1__hO(l_features, l_gameFeature) = 0)
+                jt_1 = (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) = 0)
             EndIf
             If jt_1 Then
-                jm_add_1__hO(l_features, l_gameFeature)
+                jm_add_1__hO__xFeature(l_features, l_gameFeature)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -385,8 +385,8 @@ Function GameFeatureUtil__m_isExclusive_1__pS%(this%, p_itemLabel%)
         Return 0
     EndIf
     l_name = 0
-    While (jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration) <> 0)
-        l_name = jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
+    While (jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration) <> 0)
+        l_name = jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -417,7 +417,7 @@ Function GameFeatureUtil__m_updateExclusive_1__pS%(this%, p_selectedChoiceLabel%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -438,11 +438,11 @@ Function GameFeatureUtil__m_updateExclusive_1__pS%(this%, p_selectedChoiceLabel%
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_basicArrayList = jm_get_1__hO(l_hashtable, l_anyType)
+        l_basicArrayList = jm_get_1__hO__xAny(l_hashtable, l_anyType)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_updateExclusiveList_2__hOO(this, l_gameFeature, l_basicArrayList)
+        jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(this, l_gameFeature, l_basicArrayList)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -457,12 +457,12 @@ Function GameFeatureUtil__m_updateExclusiveList_2__pOO%(this%, p_gameFeature%, p
     Local l_gameFeature%, l_list%, l_features%, l_addIndex%, l_size%, l_index%, jfirst_N79084%
     l_gameFeature = p_gameFeature
     l_list = p_list
-    If (jm_contains_1__hO(l_list, l_gameFeature) <> 0) Then
+    If (jm_contains_1__hO__xFeature(l_list, l_gameFeature) <> 0) Then
         l_features = Features__s_getInstance_0()
         If (jexc <> 0) Then
             Return 0
         EndIf
-        l_addIndex = jm_indexOf_1__hO(l_list, l_gameFeature)
+        l_addIndex = jm_indexOf_1__hO__xFeature(l_list, l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -481,12 +481,12 @@ Function GameFeatureUtil__m_updateExclusiveList_2__pOO%(this%, p_gameFeature%, p
                 Exit
             EndIf
             If (l_addIndex <> l_index) Then
-                jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+                jm_remove_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
                 If (jexc <> 0) Then
                     Exit
                 EndIf
             Else
-                jm_add_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+                jm_add_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
                 If (jexc <> 0) Then
                     Exit
                 EndIf

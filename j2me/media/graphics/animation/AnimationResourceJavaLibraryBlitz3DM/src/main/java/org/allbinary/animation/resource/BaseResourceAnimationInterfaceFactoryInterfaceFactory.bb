@@ -86,13 +86,13 @@ Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO%(th
     Local l_resource%, l_animationInterfaceFactoryInterface%
     l_resource = p_resource
     l_animationInterfaceFactoryInterface = p_animationInterfaceFactoryInterface
-    If (jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) <> 0) Then
+    If (jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) <> 0) Then
         jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_0f509f828d26db73)), l_resource))))
         If (jexc <> 0) Then
             Return 0
         EndIf
     EndIf
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
+    jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -131,7 +131,7 @@ Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2
     Local l_resource%, l_rectangle%
     l_resource = p_resource
     l_rectangle = p_rectangle
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
+    jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
     If (jexc <> 0) Then
         Return 0
     EndIf

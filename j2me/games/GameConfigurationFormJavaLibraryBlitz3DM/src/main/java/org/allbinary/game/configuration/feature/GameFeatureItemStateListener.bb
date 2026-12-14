@@ -95,8 +95,8 @@ Function GameFeatureItemStateListener__s_add_1__pO%(p_gameFeature%)
     Local l_gameFeature%
     GameFeatureItemStateListener__clinit()
     l_gameFeature = p_gameFeature
-    If (jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) = 0) Then
-        jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
+    If (jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) = 0) Then
+        jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -127,12 +127,12 @@ Function GameFeatureItemStateListener__m_itemStateChanged_1__pO%(this%, p_item%)
                 Exit
             EndIf
             If (jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel) <> 0) Then
-                jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item)
+                jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
             Else
-                jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item)
+                jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
                 If (jexc <> 0) Then
                     Exit
                 EndIf

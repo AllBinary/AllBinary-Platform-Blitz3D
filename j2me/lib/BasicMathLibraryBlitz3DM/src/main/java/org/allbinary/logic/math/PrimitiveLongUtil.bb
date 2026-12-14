@@ -40,7 +40,7 @@ Function PrimitiveLongUtil__s_createPowerOfTen_1__pI%(p_powerOfTen%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jls_92c0befb64306f00)))
+        jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jls_92c0befb64306f00)))
         If (jexc <> 0) Then
             Return 0
         EndIf

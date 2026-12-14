@@ -109,7 +109,7 @@ Function ImageCopyUtil__m_createImageForRotation_1__pO%(this%, p_originalImage%)
         EndIf
         Return l_image
     Else
-        Return jm_createImage_1__hO(this, l_originalImage)
+        Return jm_createImage_1__hO__xImage(this, l_originalImage)
     EndIf
     Return 0
     Return 0
@@ -128,11 +128,11 @@ Function ImageCopyUtil__m_createImage_1__pO%(this%, p_originalImage%)
     l_originalImage2 = l_originalImage
     If (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) <> 0) Then
         If (jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) Then
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
+            l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -177,14 +177,14 @@ Function ImageCopyUtil__m_createImageWH_4__pOIIZ%(this%, p_originalImage%, p_wid
     EndIf
     If (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) <> 0) Then
         If (SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage) <> 0) Then
-            Return jm_createImage2_4__hOIIZ(this, l_originalImage, l_width, l_height, l_mutable)
+            Return jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_width, l_height, l_mutable)
         EndIf
         If (jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) Then
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
+            l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -202,7 +202,7 @@ Function ImageCopyUtil__m_createImageWH_4__pOIIZ%(this%, p_originalImage%, p_wid
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -224,7 +224,7 @@ Function ImageCopyUtil__m_createImageWH_4__pOIIZ%(this%, p_originalImage%, p_wid
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
-                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
@@ -276,7 +276,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ%(this%, p_originalImage%, p_widt
             Return 0
         EndIf
         If (jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) Then
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -299,7 +299,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ%(this%, p_originalImage%, p_widt
                 jsetf_scaleX2(l_openGLESImageProperties, jd((jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd((jf(1065353216) / jf(jl2d(l_openGLWidth))))))))
                 jsetf_scaleY2(l_openGLESImageProperties, jd((jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd((jf(1065353216) / jf(jl2d(l_openGLHeight))))))))
             EndIf
-            l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage)
+            l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -356,7 +356,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ%(this%, p_originalImage%, p_widt
                     jsetf_scaleY(l_openGLESImageProperties, 1065353216)
                 EndIf
             EndIf
-            l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage)
+            l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -373,7 +373,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ%(this%, p_originalImage%, p_widt
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
-                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
@@ -394,7 +394,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ%(this%, p_originalImage%, p_widt
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
-                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
@@ -417,8 +417,8 @@ End Function
 Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_canvasScale%, p_resize%)
     Local l_originalImage%, l_canvasScale%, l_resize%, l_newWidth%, l_newHeight%, l_image%, l_originalImageData%
     Local l_mutableImage2%, l_halfWidthDelta%, l_halfHeightDelta%, l_originalPixelArray%, l_newPixelArray%
-    Local l_width%, l_height%, l_i%, jfirst_N91669%, l_index%, jfirst_N91819%, l_index2%, jfirst_N91827%
-    Local l_originalImmutableImage%, jfirst_N90515%, jfirst_N90665%, jfirst_N90673%
+    Local l_width%, l_height%, l_i%, jfirst_N91888%, l_index%, jfirst_N92038%, l_index2%, jfirst_N92046%
+    Local l_originalImmutableImage%, jfirst_N90734%, jfirst_N90884%, jfirst_N90892%
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
     l_resize = p_resize
@@ -445,7 +445,7 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
             l_newHeight = l_newWidth
         EndIf
     EndIf
-    l_image = jm_createImageWH_4__hOIIZ(this, l_originalImage, l_newWidth, l_newHeight, 1)
+    l_image = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_newWidth, l_newHeight, 1)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -480,12 +480,12 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
             Return 0
         EndIf
         l_i = 0
-        jfirst_N91669 = 1
+        jfirst_N91888 = 1
         Repeat
-            If (Not jfirst_N91669) Then
+            If (Not jfirst_N91888) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N91669 = 0
+            jfirst_N91888 = 0
             If (Not (l_i < l_height)) Then
                 Exit
             EndIf
@@ -498,22 +498,22 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
             Return 0
         EndIf
         l_index = l_halfWidthDelta
-        jfirst_N91819 = 1
+        jfirst_N92038 = 1
         Repeat
-            If (Not jfirst_N91819) Then
+            If (Not jfirst_N92038) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N91819 = 0
+            jfirst_N92038 = 0
             If (Not (l_index < l_width)) Then
                 Exit
             EndIf
             l_index2 = l_halfHeightDelta
-            jfirst_N91827 = 1
+            jfirst_N92046 = 1
             Repeat
-                If (Not jfirst_N91827) Then
+                If (Not jfirst_N92046) Then
                     l_index2 = (l_index2 + 1)
                 EndIf
-                jfirst_N91827 = 0
+                jfirst_N92046 = 0
                 If (Not (l_index2 < l_height)) Then
                     Exit
                 EndIf
@@ -565,12 +565,12 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
             Return 0
         EndIf
         l_i = 0
-        jfirst_N90515 = 1
+        jfirst_N90734 = 1
         Repeat
-            If (Not jfirst_N90515) Then
+            If (Not jfirst_N90734) Then
                 l_i = (l_i + 1)
             EndIf
-            jfirst_N90515 = 0
+            jfirst_N90734 = 0
             If (Not (l_i < l_height)) Then
                 Exit
             EndIf
@@ -583,22 +583,22 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
             Return 0
         EndIf
         l_index = l_halfWidthDelta
-        jfirst_N90665 = 1
+        jfirst_N90884 = 1
         Repeat
-            If (Not jfirst_N90665) Then
+            If (Not jfirst_N90884) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N90665 = 0
+            jfirst_N90884 = 0
             If (Not (l_index < l_width)) Then
                 Exit
             EndIf
             l_index2 = l_halfHeightDelta
-            jfirst_N90673 = 1
+            jfirst_N90892 = 1
             Repeat
-                If (Not jfirst_N90673) Then
+                If (Not jfirst_N90892) Then
                     l_index2 = (l_index2 + 1)
                 EndIf
-                jfirst_N90673 = 0
+                jfirst_N90892 = 0
                 If (Not (l_index2 < l_height)) Then
                     Exit
                 EndIf

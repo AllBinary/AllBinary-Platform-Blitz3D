@@ -72,7 +72,7 @@ Function ImageFactory__m_createImageFromInputStream_2__pOO%(this%, p_key%, p_inp
     Local l_key%, l_inputStream%, l_image%
     l_key = p_key
     l_inputStream = p_inputStream
-    l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+    l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -83,7 +83,7 @@ End Function
 Function ImageFactory__m_createImageFromInputStream_1__pO%(this%, p_inputStream%)
     Local l_inputStream%
     l_inputStream = p_inputStream
-    Return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+    Return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     Return 0
     Return 0
 End Function

@@ -41,7 +41,7 @@ End Function
 Function UpdateMyFontProcessor__m_process_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
+    jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

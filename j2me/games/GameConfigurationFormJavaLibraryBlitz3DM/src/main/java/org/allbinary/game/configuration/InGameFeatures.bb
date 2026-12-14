@@ -42,7 +42,7 @@ Function InGameFeatures__m_init_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_exclusiveOrientationSensorVector = jm_get_1__hO(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData))
+    l_exclusiveOrientationSensorVector = jm_get_1__hO__xAny(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -51,7 +51,7 @@ Function InGameFeatures__m_init_0%(this%)
         Return 0
     EndIf
     If (l_exclusiveOrientationSensorVector <> 0) Then
-        l_inGameExclusiveOrientationSensorVectorCanBeNull = jm_get_1__hO(jm_get_0(l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData))
+        l_inGameExclusiveOrientationSensorVectorCanBeNull = jm_get_1__hO__xAny(jm_get_0(l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -103,7 +103,7 @@ Function InGameFeatures__m_init_0%(this%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_2__hSO(l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector)
+        jm_add_2__hSO__xString_BasicArrayList(l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -129,7 +129,7 @@ Function InGameFeatures__m_addToInGameMenu_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_2__hSO(InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData), l_inGameExclusiveOrientationSensorVector)
+    jm_add_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData), l_inGameExclusiveOrientationSensorVector)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -157,7 +157,7 @@ Function InGameFeatures__m_isAny_0%(this%)
     If jt_1 Then
         Return 1
     EndIf
-    l_exclusiveOrientationSensorVector = jm_get_1__hO(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(OrientationData__s_getInstance_0()))
+    l_exclusiveOrientationSensorVector = jm_get_1__hO__xAny(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(OrientationData__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     EndIf

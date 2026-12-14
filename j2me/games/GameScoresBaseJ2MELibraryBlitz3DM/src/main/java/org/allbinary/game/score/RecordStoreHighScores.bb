@@ -96,7 +96,7 @@ Function RecordStoreHighScores__s_getInstance_6__pOOSSSO%(p_abeClientInformation
     l_heading = p_heading
     l_columnTwoHeading = p_columnTwoHeading
     l_recordComparatorInterface = p_recordComparatorInterface
-    l_highScoresCanBeNull = jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
+    l_highScoresCanBeNull = jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -105,7 +105,7 @@ Function RecordStoreHighScores__s_getInstance_6__pOOSSSO%(p_abeClientInformation
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
+        jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -118,7 +118,7 @@ End Function
 Function RecordStoreHighScores__m_getRecordId_1__pO%(this%, p_abeClientInformation%)
     Local l_abeClientInformation%
     l_abeClientInformation = p_abeClientInformation
-    Return jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
+    Return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
     Return 0
     Return 0
 End Function
@@ -264,7 +264,7 @@ Function RecordStoreHighScores__m_removeLowestHighScore_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -384,7 +384,7 @@ Function RecordStoreHighScores__m_load_0%(this%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_setList_1__hO(this, BasicArrayListD__new_0())
+        jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -400,7 +400,7 @@ Function RecordStoreHighScores__m_load_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -457,7 +457,7 @@ Function RecordStoreHighScores__m_load_0%(this%)
                     If (jexc <> 0) Then
                         Exit
                     EndIf
-                    jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore)
+                    jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore)
                     If (jexc <> 0) Then
                         Exit
                     EndIf

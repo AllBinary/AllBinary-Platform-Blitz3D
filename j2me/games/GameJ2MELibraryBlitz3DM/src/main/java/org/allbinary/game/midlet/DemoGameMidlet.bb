@@ -105,7 +105,7 @@ Function DemoGameMidlet__m_setDemo_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
+    jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -135,7 +135,7 @@ Function DemoGameMidlet__m_createGame_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
+    jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
     If (jexc <> 0) Then
         Return 0
     EndIf

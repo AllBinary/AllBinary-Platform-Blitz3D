@@ -91,7 +91,7 @@ Function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
                 Exit
             EndIf
             If (l_list <> jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))) Then
-                Return jm_duplicate_2__hOO(this, l_list, l_layer)
+                Return jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this, l_list, l_layer)
             EndIf
         EndIf
     Forever
@@ -136,7 +136,7 @@ Function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO%(this%,
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
+        jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
         If (jexc <> 0) Then
             Exit
         EndIf

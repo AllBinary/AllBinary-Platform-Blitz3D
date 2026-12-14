@@ -65,7 +65,7 @@ End Function
 Function BasicPersitance__m_deleteRecoreStore_1__pO%(this%, p_abeClientInformation%)
     Local l_abeClientInformation%
     l_abeClientInformation = p_abeClientInformation
-    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this, l_abeClientInformation))
+    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -93,7 +93,7 @@ Function BasicPersitance__m_deleteAll_1__pO%(this%, p_abeClientInformation%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer))
+        jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -118,7 +118,7 @@ Function BasicPersitance__m_delete_2__pOI%(this%, p_abeClientInformation%, p_del
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -164,7 +164,7 @@ End Function
 Function BasicPersitance__m_getRecordId_1__pO%(this%, p_abeClientInformation%)
     Local l_abeClientInformation%
     l_abeClientInformation = p_abeClientInformation
-    Return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))
+    Return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))
     Return 0
     Return 0
 End Function

@@ -58,7 +58,7 @@ Function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII%(this%, p_graphic
     If (jexc <> 0) Then
         Return 0
     EndIf
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -74,7 +74,7 @@ Function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII%(this%, p_g%, p_x%, p
     If (jexc <> 0) Then
         Return 0
     EndIf
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -88,7 +88,7 @@ Function AdjustedSpriteIndexedAnimation__m_paint_1__pO%(this%, p_g%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
     If (jexc <> 0) Then
         Return 0
     EndIf

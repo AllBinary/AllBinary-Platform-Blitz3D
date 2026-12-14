@@ -85,7 +85,7 @@ Function OpenGLImageCache__m_update_1__pO%(this%, p_gl%)
             Exit
         EndIf
         If (l_openGLESImage <> OpenGLESImage__sget_NULL_OPENGL_IMAGE()) Then
-            jm_set_1__hO(l_openGLESImage, l_gl)
+            jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -115,12 +115,12 @@ Function OpenGLImageCache__m_createImage_3__pSII%(this%, p_caller%, p_width%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
+    l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (l_image <> NullImage__sget_NULL_IMAGE()) Then
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -133,16 +133,16 @@ Function OpenGLImageCache__m_createImageFromInputStream_2__pOO%(this%, p_key%, p
     Local l_key%, l_inputStream%, l_cachedImage%, l_image%
     l_key = p_key
     l_inputStream = p_inputStream
-    l_cachedImage = jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key)
+    l_cachedImage = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
+    l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (l_image <> NullImage__sget_NULL_IMAGE()) Then
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -160,17 +160,17 @@ Function OpenGLImageCache__m_init_1__pO%(this%, p_image%)
     Local l_image%, jt_0%, l_e%
     l_image = p_image
     Repeat
-        If (jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image) <> 0) Then
+        If (jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) <> 0) Then
             jthrow(RuntimeException__new_0())
             If (jexc <> 0) Then
                 Exit
             EndIf
         EndIf
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image)
         If (jexc <> 0) Then
             Exit
         EndIf

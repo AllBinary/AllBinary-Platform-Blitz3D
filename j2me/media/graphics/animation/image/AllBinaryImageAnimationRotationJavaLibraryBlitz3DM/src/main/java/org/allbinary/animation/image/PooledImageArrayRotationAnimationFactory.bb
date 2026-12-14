@@ -75,7 +75,7 @@ Function PooledImageArrayRotationAnimationFactory__init_7%(this%, p_image%, p_wi
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_imageArray = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
+    l_imageArray = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
     If (jexc <> 0) Then
         Return 0
     EndIf

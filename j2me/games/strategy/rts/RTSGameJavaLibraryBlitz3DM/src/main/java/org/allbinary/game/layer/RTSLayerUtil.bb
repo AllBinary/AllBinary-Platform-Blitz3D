@@ -219,7 +219,7 @@ Function RTSLayerUtil__m_getCost_1__pO%(this%, p_rtsLayer%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_total = (l_total + jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties))
+        l_total = (l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -263,11 +263,11 @@ Function RTSLayerUtil__m_getDowngradeCost_1__pO%(this%, p_rtsLayer%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, (jm_getLevel_0(l_rtsLayer) - 1), jm_getLevel_0(l_rtsLayer)))
+        l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, (jm_getLevel_0(l_rtsLayer) - 1), jm_getLevel_0(l_rtsLayer)))
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+        l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -317,11 +317,11 @@ Function RTSLayerUtil__m_getUpgradeCost_1__pO%(this%, p_rtsLayer%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, (jm_getLevel_0(l_rtsLayer) + 1), jm_getLevel_0(l_rtsLayer)))
+        l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, (jm_getLevel_0(l_rtsLayer) + 1), jm_getLevel_0(l_rtsLayer)))
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+        l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -385,7 +385,7 @@ Function RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO%(this%, p_baseRaceTra
     jt_1 = l_layerManager
     jt_0 = jr_newArray(1)
     jr_aput(jt_0, 0, l_baseRaceTrackGeographicMap)
-    jm_setGeographicMapInterface_1__hA(jt_1, jt_0)
+    jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA(jt_1, jt_0)
     If (jexc <> 0) Then
         Return 0
     EndIf

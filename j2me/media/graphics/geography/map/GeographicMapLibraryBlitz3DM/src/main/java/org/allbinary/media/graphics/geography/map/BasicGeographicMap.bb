@@ -155,7 +155,7 @@ Function BasicGeographicMap__m_isOfFourDirections_2__pOO%(this%, p_oldGeographic
         If (Not (l_index < 4)) Then
             Exit
         EndIf
-        If (l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition)) Then
+        If (l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)) Then
             Return 1
         EndIf
     Forever
@@ -401,7 +401,7 @@ Function BasicGeographicMap__m_getCellTypeAtXY_2__pII%(this%, p_x%, p_y%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    Return jm_getCellTypeAt_1__hO(this, l_cellPosition)
+    Return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
     Return 0
     Return 0
 End Function
@@ -453,7 +453,7 @@ End Function
 Function BasicGeographicMap__m_getCellTypeAt_1__pO%(this%, p_cellPosition%)
     Local l_cellPosition%
     l_cellPosition = p_cellPosition
-    Return SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+    Return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
     Return 0
     Return 0
 End Function

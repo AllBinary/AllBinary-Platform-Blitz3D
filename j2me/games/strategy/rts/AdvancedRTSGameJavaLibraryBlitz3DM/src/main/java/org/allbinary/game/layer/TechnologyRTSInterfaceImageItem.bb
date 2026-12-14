@@ -137,11 +137,11 @@ Function TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII%(this%, p_graphics%,
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf

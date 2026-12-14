@@ -144,7 +144,7 @@ Function InputToGameKeyMapping__m_addMapping_1__pO%(this%, p_inputToGameKeyMappi
             Exit
         EndIf
         If (l_input <> jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this))) Then
-            jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input))
+            jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input))
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -174,7 +174,7 @@ Function InputToGameKeyMapping__m_addAll_2__pOO%(this%, p_input%, p_list%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_add_2__hOO(this, l_input, l_mappedToInput)
+        jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -189,11 +189,11 @@ Function InputToGameKeyMapping__m_add_2__pOO%(this%, p_input%, p_mappedToInput%)
     Local l_input%, l_mappedToInput%
     l_input = p_input
     l_mappedToInput = p_mappedToInput
-    InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput)
+    InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_set_2__hOO(this, l_input, l_mappedToInput)
+    jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -204,11 +204,11 @@ Function InputToGameKeyMapping__m_remove_2__pOO%(this%, p_input%, p_mappedToInpu
     Local l_input%, l_mappedToInput%
     l_input = p_input
     l_mappedToInput = p_mappedToInput
-    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(jls_00a00d4ea91014b6)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str(jls_4afe12947cc89cdc))
+    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(jls_00a00d4ea91014b6)), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str(jls_4afe12947cc89cdc))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput)
+    InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -272,7 +272,7 @@ Function InputToGameKeyMapping__m_getReverseInstance_1__pI%(this%, p_id%)
                 Exit
             EndIf
             If (l_input <> 0) Then
-                jm_add_1__hO(l_list, l_input)
+                jm_add_1__hO__xInput(l_list, l_input)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -356,7 +356,7 @@ Function InputToGameKeyMapping__m_init_1__pO%(this%, p_canvas%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas)
+        l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas)
         If (jexc <> 0) Then
             Exit
         EndIf

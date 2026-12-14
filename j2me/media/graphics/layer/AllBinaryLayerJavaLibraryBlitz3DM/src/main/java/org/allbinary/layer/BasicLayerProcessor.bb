@@ -59,8 +59,8 @@ End Function
 Function BasicLayerProcessor__m_add_1__pO%(this%, p_layerInterface%)
     Local l_layerInterface%
     l_layerInterface = p_layerInterface
-    If (jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface) = 0) Then
-        jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface)
+    If (jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface) = 0) Then
+        jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -49,7 +49,7 @@ Function PaintableLayerComposite__m_paint_1__pO%(this%, p_graphics%)
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
-        jm_paint_1__hO(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics)
+        jm_paint_1__hO__xGraphics(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -76,7 +76,7 @@ Function PaintableLayerComposite__m_paintThreed_1__pO%(this%, p_graphics%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_paintThreed_1__hO(l_paintableInterface, l_graphics)
+        jm_paintThreed_1__hO__xGraphics(l_paintableInterface, l_graphics)
         If (jexc <> 0) Then
             Exit
         EndIf

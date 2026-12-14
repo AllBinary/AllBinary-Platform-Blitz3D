@@ -105,7 +105,7 @@ Function HighScoresHelper2__m_selectHighScores_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setSelectedHighScores_1__hO(this, l_highScores)
+    jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores)
     If (jexc <> 0) Then
         Return 0
     EndIf

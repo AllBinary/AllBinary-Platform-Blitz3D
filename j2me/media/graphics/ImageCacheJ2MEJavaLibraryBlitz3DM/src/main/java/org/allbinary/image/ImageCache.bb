@@ -88,7 +88,7 @@ Function ImageCache__m_getIndex_1__pO%(this%, p_key%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_7f09477b7a02e6f5)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
+    jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_7f09477b7a02e6f5)), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -139,7 +139,7 @@ Function ImageCache__m_get_3__pSII%(this%, p_caller%, p_width%, p_height%)
                 EndIf
                 ImageCache__uset_nextIndex(this, (ImageCache__uget_nextIndex(this) + 1))
             EndIf
-            jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
+            jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -152,7 +152,7 @@ End Function
 Function ImageCache__m_getWithKey_1__pO%(this%, p_key%)
     Local l_key%, l_image%, l_resourceUtil%, l_resourceInputStream%, jt_0%, l_e%
     l_key = p_key
-    l_image = jm_getImage_1__hO(this, l_key)
+    l_image = jm_getImage_1__hO__xAny(this, l_key)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -161,18 +161,18 @@ Function ImageCache__m_getWithKey_1__pO%(this%, p_key%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        l_resourceInputStream = jm_getResourceAsStream_1__hO(l_resourceUtil, l_key)
+        l_resourceInputStream = jm_getResourceAsStream_1__hO__xString(l_resourceUtil, l_key)
         If (jexc <> 0) Then
             Return 0
         EndIf
         If (l_resourceInputStream = 0) Then
-            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_bb796730d8e2dc15)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key)))))
+            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_bb796730d8e2dc15)), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key)))))
             If (jexc <> 0) Then
                 Return 0
             EndIf
         EndIf
         Repeat
-            l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -189,7 +189,7 @@ Function ImageCache__m_getWithKey_1__pO%(this%, p_key%)
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_8f93719c01c8bab8)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
+            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_8f93719c01c8bab8)), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -209,7 +209,7 @@ Function ImageCache__m_getWithKey_1__pO%(this%, p_key%)
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -224,7 +224,7 @@ Function ImageCache__m_getWithKey_1__pO%(this%, p_key%)
                 Return 0
             EndIf
         EndIf
-        jm_put_2__hOO(ImageCache__uget_hashtable(this), l_key, l_image)
+        jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this), l_key, l_image)
         If (jexc <> 0) Then
             Return 0
         EndIf

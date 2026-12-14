@@ -86,7 +86,7 @@ Function RaceTracksPathPrinter__m_printPaths_1__pO%(this%, p_list%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index))
+        jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index))
         If (jexc <> 0) Then
             Exit
         EndIf

@@ -33,7 +33,7 @@ Function PathFindingNode__init_2%(this%, p_parent%, p_geographicMapCellPosition%
     EndIf
     PathFindingNode__initFields(this)
     PathFindingNode__uset_parent(this, l_parent)
-    jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition)
+    jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf

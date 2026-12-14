@@ -39,7 +39,7 @@ Function SwtOpenGLESImageBridge__s_addImage_2__pOO%(p_util%, p_image%)
     SwtOpenGLESImageBridge__clinit()
     l_util = p_util
     l_image = p_image
-    Return jm_addImage_1__hO(l_util, l_image)
+    Return jm_addImage_1__hO__xImage(l_util, l_image)
     Return 0
     Return 0
 End Function
@@ -48,7 +48,7 @@ Function SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO%(p_util%, p_image%)
     SwtOpenGLESImageBridge__clinit()
     l_util = p_util
     l_image = p_image
-    Return jm_isCustomScaling_1__hO(l_util, l_image)
+    Return jm_isCustomScaling_1__hO__xImage(l_util, l_image)
     Return 0
     Return 0
 End Function

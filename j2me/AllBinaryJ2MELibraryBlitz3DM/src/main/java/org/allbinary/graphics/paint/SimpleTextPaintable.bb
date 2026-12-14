@@ -89,7 +89,7 @@ End Function
 Function SimpleTextPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_width%
     l_graphics = p_graphics
-    jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

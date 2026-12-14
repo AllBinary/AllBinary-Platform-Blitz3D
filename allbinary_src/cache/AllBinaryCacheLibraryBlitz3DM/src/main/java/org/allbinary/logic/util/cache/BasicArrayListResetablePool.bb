@@ -50,7 +50,7 @@ Function BasicArrayListResetablePool__m_remove_1__pO%(this%, p_key%)
     If (l_size > 0) Then
         Return jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), (l_size - 1))
     Else
-        Return jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key)
+        Return jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key)
     EndIf
     Return 0
     Return 0

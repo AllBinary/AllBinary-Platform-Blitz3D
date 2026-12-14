@@ -38,7 +38,7 @@ Function LoadGameForm__init_4%(this%, p_commandListener%, p_title%, p_backgrounB
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -79,7 +79,7 @@ Function LoadGameForm__m_initCommands_1__pO%(this%, p_cmdListener%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -97,7 +97,7 @@ Function LoadGameForm__m_update_0%(this%)
         Return 0
     EndIf
     If (jm_size_0(l_list) > 0) Then
-        jm_add_3__hOSI(this, l_list, jr_str(jls_27ba9018f6d7d1a5), Choice__sget_EXCLUSIVE())
+        jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str(jls_27ba9018f6d7d1a5), Choice__sget_EXCLUSIVE())
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -121,7 +121,7 @@ Function LoadGameForm__m_add_3__pOSI%(this%, p_list%, p_name%, p_option%)
     l_list = p_list
     l_name = p_name
     l_option = p_option
-    l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+    l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -140,7 +140,7 @@ Function LoadGameForm__m_add_3__pOSI%(this%, p_list%, p_name%, p_option%)
 End Function
 Function LoadGameForm__m_getChoiceGroup_3__pOSI%(this%, p_list%, p_name%, p_option%)
     Local l_list%, l_name%, l_option%, l_METHOD_NAME%, l_ADDING_CHOICE%, l_choiceGroup%, l_size%
-    Local l_index%, jfirst_N80856%, l_anyType%
+    Local l_index%, jfirst_N81226%, l_anyType%
     l_list = p_list
     l_name = p_name
     l_option = p_option
@@ -155,12 +155,12 @@ Function LoadGameForm__m_getChoiceGroup_3__pOSI%(this%, p_list%, p_name%, p_opti
         Return 0
     EndIf
     l_index = 0
-    jfirst_N80856 = 1
+    jfirst_N81226 = 1
     Repeat
-        If (Not jfirst_N80856) Then
+        If (Not jfirst_N81226) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N80856 = 0
+        jfirst_N81226 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

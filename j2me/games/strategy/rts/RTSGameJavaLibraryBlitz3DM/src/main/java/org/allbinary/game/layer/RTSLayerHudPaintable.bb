@@ -65,7 +65,7 @@ End Function
 Function RTSLayerHudPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_font%
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -107,7 +107,7 @@ End Function
 Function RTSLayerHudPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_size%, l_index%, jfirst_N77873%
     l_graphics = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf

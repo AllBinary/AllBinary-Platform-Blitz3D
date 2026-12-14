@@ -124,7 +124,7 @@ Function AnimationDamageFloaters__m_paint_1__pO%(this%, p_graphics%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_paintXY_3__hOII(l_animationInterface, l_graphics, (l_x + AnimationDamageFloaters__uget_dx(this)), ((l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)))
+                jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, (l_x + AnimationDamageFloaters__uget_dx(this)), ((l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)))
                 If (jexc <> 0) Then
                     Exit
                 EndIf

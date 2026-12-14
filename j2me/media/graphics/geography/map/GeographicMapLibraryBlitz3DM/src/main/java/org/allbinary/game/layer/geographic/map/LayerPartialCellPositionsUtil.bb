@@ -74,33 +74,33 @@ Function LayerPartialCellPositionsUtil__m_getAll_3__pOOO%(this%, p_geographicMap
         Return 0
     EndIf
     If (l_topLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) Then
-        jm_add_1__hO(l_reusableList, l_topLeftGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topLeftGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
     EndIf
     If ((l_topRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) And (l_topLeftGeographicMapCellPosition <> l_topRightGeographicMapCellPosition)) Then
-        jm_add_1__hO(l_reusableList, l_topRightGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topRightGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
     EndIf
     jt_0 = (l_bottomLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
     If jt_0 Then
-        jt_0 = (jm_contains_1__hO(l_reusableList, l_bottomLeftGeographicMapCellPosition) = 0)
+        jt_0 = (jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition) = 0)
     EndIf
     If jt_0 Then
-        jm_add_1__hO(l_reusableList, l_bottomLeftGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
     EndIf
     jt_1 = (l_bottomRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
     If jt_1 Then
-        jt_1 = (jm_contains_1__hO(l_reusableList, l_bottomRightGeographicMapCellPosition) = 0)
+        jt_1 = (jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition) = 0)
     EndIf
     If jt_1 Then
-        jm_add_1__hO(l_reusableList, l_bottomRightGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -139,33 +139,33 @@ Function LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO%(this%, p_geograph
         Return 0
     EndIf
     If (l_topLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) Then
-        jm_add_1__hO(l_reusableList, l_topLeftGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topLeftGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
     EndIf
     If ((l_topRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) And (l_topLeftGeographicMapCellPosition <> l_topRightGeographicMapCellPosition)) Then
-        jm_add_1__hO(l_reusableList, l_topRightGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topRightGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
     EndIf
     jt_0 = (l_bottomLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
     If jt_0 Then
-        jt_0 = (jm_contains_1__hO(l_reusableList, l_bottomLeftGeographicMapCellPosition) = 0)
+        jt_0 = (jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition) = 0)
     EndIf
     If jt_0 Then
-        jm_add_1__hO(l_reusableList, l_bottomLeftGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf
     EndIf
     jt_1 = (l_bottomRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
     If jt_1 Then
-        jt_1 = (jm_contains_1__hO(l_reusableList, l_bottomRightGeographicMapCellPosition) = 0)
+        jt_1 = (jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition) = 0)
     EndIf
     If jt_1 Then
-        jm_add_1__hO(l_reusableList, l_bottomRightGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf

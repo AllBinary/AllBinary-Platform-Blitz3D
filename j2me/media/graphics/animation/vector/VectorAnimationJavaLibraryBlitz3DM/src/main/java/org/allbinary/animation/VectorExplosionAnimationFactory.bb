@@ -33,7 +33,7 @@ Function VectorExplosionAnimationFactory__init_2%(this%, p_basicColor%, p_animat
     EndIf
     VectorExplosionAnimationFactory__initFields(this)
     VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf

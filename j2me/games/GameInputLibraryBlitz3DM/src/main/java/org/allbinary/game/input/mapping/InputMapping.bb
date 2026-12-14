@@ -94,7 +94,7 @@ Function InputMapping__m_remove_2__pOO%(this%, p_input%, p_mappedToInput%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -102,7 +102,7 @@ Function InputMapping__m_remove_2__pOO%(this%, p_input%, p_mappedToInput%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -110,16 +110,16 @@ Function InputMapping__m_remove_2__pOO%(this%, p_input%, p_mappedToInput%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_list = jm_getMappedInput_1__hO(this, l_input)
+    l_list = jm_getMappedInput_1__hO__xInput(this, l_input)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jm_contains_1__hO(l_list, l_mappedToInput) <> 0) Then
-        jm_remove_1__hO(l_list, l_mappedToInput)
+    If (jm_contains_1__hO__xInput(l_list, l_mappedToInput) <> 0) Then
+        jm_remove_1__hO__xInput(l_list, l_mappedToInput)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+        jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -131,7 +131,7 @@ Function InputMapping__m_remove_2__pOO%(this%, p_input%, p_mappedToInput%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -139,7 +139,7 @@ Function InputMapping__m_remove_2__pOO%(this%, p_input%, p_mappedToInput%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -156,7 +156,7 @@ Function InputMapping__m_remove_2__pOO%(this%, p_input%, p_mappedToInput%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -164,7 +164,7 @@ Function InputMapping__m_remove_2__pOO%(this%, p_input%, p_mappedToInput%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -190,16 +190,16 @@ Function InputMapping__m_add_2__pOO%(this%, p_input%, p_mappedToInput%)
     Local l_input%, l_mappedToInput%, l_list%
     l_input = p_input
     l_mappedToInput = p_mappedToInput
-    l_list = jm_getMappedInput_1__hO(this, l_input)
+    l_list = jm_getMappedInput_1__hO__xInput(this, l_input)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jm_contains_1__hO(l_list, l_mappedToInput) = 0) Then
-        jm_add_1__hO(l_list, l_mappedToInput)
+    If (jm_contains_1__hO__xInput(l_list, l_mappedToInput) = 0) Then
+        jm_add_1__hO__xInput(l_list, l_mappedToInput)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+        jm_add_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -210,14 +210,14 @@ End Function
 Function InputMapping__m_isMapped_1__pO%(this%, p_input%)
     Local l_input%
     l_input = p_input
-    Return jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input)
+    Return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input)
     Return 0
     Return 0
 End Function
 Function InputMapping__m_getMappedInput_1__pO%(this%, p_id%)
     Local l_id%, l_mappingInputCanBeNullList%, l_list%
     l_id = p_id
-    l_mappingInputCanBeNullList = jm_get_1__hO(InputMapping__uget_hashtable(this), l_id)
+    l_mappingInputCanBeNullList = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -226,7 +226,7 @@ Function InputMapping__m_getMappedInput_1__pO%(this%, p_id%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list)
+        jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(this), l_id, l_list)
         If (jexc <> 0) Then
             Return 0
         EndIf

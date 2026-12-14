@@ -116,7 +116,7 @@ Function LogFormatUtil__m_get_4__pSSSO%(this%, p_className%, p_functionName%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception)))
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -222,7 +222,7 @@ Function LogFormatUtil__m_getO_1__pO%(this%, p_exception%)
             Return 0
         EndIf
         If (l_exception <> jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))) Then
-            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception))
+            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
             If (jexc <> 0) Then
                 Return 0
             EndIf

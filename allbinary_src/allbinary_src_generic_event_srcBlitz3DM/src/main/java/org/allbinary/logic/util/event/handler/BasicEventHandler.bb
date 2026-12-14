@@ -83,7 +83,7 @@ Function BasicEventHandler__m_toString_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_eventListenerInterface))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xEventListenerInterface(StringUtil__s_getInstance_0(), l_eventListenerInterface))
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -128,8 +128,8 @@ End Function
 Function BasicEventHandler__m_addListenerSingleThreaded_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    If (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) Then
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    If (jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) Then
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -140,8 +140,8 @@ End Function
 Function BasicEventHandler__m_addListenerInterface_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    If (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) Then
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    If (jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) Then
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -152,7 +152,7 @@ End Function
 Function BasicEventHandler__m_removeListenerSingleThreaded_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -162,7 +162,7 @@ End Function
 Function BasicEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInterface%)
     Local l_eventListenerInterface%
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -180,7 +180,7 @@ Function BasicEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface)
+            jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -217,7 +217,7 @@ Function BasicEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_eventList
     Local l_eventObject%, l_eventListenerInterface%
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject)
+    jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

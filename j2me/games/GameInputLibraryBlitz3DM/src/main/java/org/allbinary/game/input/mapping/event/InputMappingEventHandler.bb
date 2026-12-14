@@ -58,7 +58,7 @@ Function InputMappingEventHandler__m_process_2__pOO%(this%, p_eventObject%, p_ev
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_inputMappingEventListenerInterface = l_eventListenerInterface
-    jm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface, l_eventObject)
+    jm_onInputMappingEvent_1__hO__xInputMappingEvent(l_inputMappingEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -44,7 +44,7 @@ Function ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII%(this%, p_index%, p_i
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    Return jm_getSelectedIndexForPointHorizontalDx_4__hIOII(ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy)
+    Return jm_getSelectedIndexForPointHorizontalDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy)
     Return 0
     Return 0
 End Function

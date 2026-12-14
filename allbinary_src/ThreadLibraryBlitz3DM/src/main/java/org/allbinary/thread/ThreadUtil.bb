@@ -79,7 +79,7 @@ End Function
 Function ThreadUtil__m_join_1__pO%(this%, p_thread%)
     Local l_thread%
     l_thread = p_thread
-    If (jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread) <> 0) Then
+    If (jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread) <> 0) Then
         jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str(jls_039b53b99e655714), this, ThreadUtil__uget_JOIN(this))
         If (jexc <> 0) Then
             Return 0

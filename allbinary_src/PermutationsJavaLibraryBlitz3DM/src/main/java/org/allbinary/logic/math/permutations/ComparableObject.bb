@@ -36,9 +36,9 @@ End Function
 Function ComparableObject__m_compareTo_1__pO%(this%, p_anyType%)
     Local l_anyType%
     l_anyType = p_anyType
-    If (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)) Then
+    If (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)) Then
         Return ($FFFFFFFF)
-    ElseIf (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)) Then
+    ElseIf (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)) Then
         Return 1
     EndIf
     Return 0

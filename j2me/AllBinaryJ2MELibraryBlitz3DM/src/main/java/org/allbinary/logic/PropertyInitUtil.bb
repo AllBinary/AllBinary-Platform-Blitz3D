@@ -58,7 +58,7 @@ Function PropertyInitUtil__s_getInstance_1__pI%(p_value%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_d96060a7c3790aa1)), l_value)), l_logUtil, jgetf_CONSTRUCTOR(l_commonStrings))
+    jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_d96060a7c3790aa1)), l_value)), l_logUtil, jgetf_CONSTRUCTOR(l_commonStrings))
     If (jexc <> 0) Then
         Return 0
     EndIf

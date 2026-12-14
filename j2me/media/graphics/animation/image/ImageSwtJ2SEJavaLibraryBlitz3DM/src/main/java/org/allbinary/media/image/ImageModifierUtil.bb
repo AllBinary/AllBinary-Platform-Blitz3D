@@ -74,7 +74,7 @@ End Function
 Function ImageModifierUtil__m_setColor_4__pOOIO%(this%, p_unusedOriginalImage%, p_image%, p_imageIndex%, p_basicColor%)
     Local l_unusedOriginalImage%, l_image%, l_imageIndex%, l_basicColor%, l_newBufferedImage%
     Local l_swtImage%, l_r%, l_g%, l_b%, l_width%, l_height%, l_imageData%, l_rx%, l_gx%, l_bx%
-    Local l_index3%, l_index%, jfirst_N74832%, l_index2%, jfirst_N74840%
+    Local l_index3%, l_index%, jfirst_N75051%, l_index2%, jfirst_N75059%
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -114,22 +114,22 @@ Function ImageModifierUtil__m_setColor_4__pOOIO%(this%, p_unusedOriginalImage%, 
         l_bx = 0
         l_index3 = 0
         l_index = 0
-        jfirst_N74832 = 1
+        jfirst_N75051 = 1
         Repeat
-            If (Not jfirst_N74832) Then
+            If (Not jfirst_N75051) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N74832 = 0
+            jfirst_N75051 = 0
             If (Not (l_index < l_width)) Then
                 Exit
             EndIf
             l_index2 = 0
-            jfirst_N74840 = 1
+            jfirst_N75059 = 1
             Repeat
-                If (Not jfirst_N74840) Then
+                If (Not jfirst_N75059) Then
                     l_index2 = (l_index2 + 1)
                 EndIf
-                jfirst_N74840 = 0
+                jfirst_N75059 = 0
                 If (Not (l_index2 < l_height)) Then
                     Exit
                 EndIf
@@ -175,14 +175,14 @@ End Function
 Function ImageModifierUtil__m_changeColor_4__pOOIO%(this%, p_unusedOriginalImage%, p_image%, p_imageIndex%, p_basicColor%)
     Local l_unusedOriginalImage%, l_image%, l_imageIndex%, l_basicColor%, l_openGLESImage%, l_newBufferedImage%
     Local l_swtImage%, l_MAX%, l_r%, l_g%, l_b%, l_rx%, l_gx%, l_bx%, l_imageData%, l_size%
-    Local l_index%, jfirst_N76827%
+    Local l_index%, jfirst_N77046%
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
     l_basicColor = p_basicColor
     If (jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) <> 0) Then
         If (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) Then
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -233,12 +233,12 @@ Function ImageModifierUtil__m_changeColor_4__pOOIO%(this%, p_unusedOriginalImage
     If (jgetf_depth(l_imageData) = 24) Then
         l_size = jr_alen(jgetf_data(l_imageData))
         l_index = 0
-        jfirst_N76827 = 1
+        jfirst_N77046 = 1
         Repeat
-            If (Not jfirst_N76827) Then
+            If (Not jfirst_N77046) Then
                 l_index = (l_index + 4)
             EndIf
-            jfirst_N76827 = 0
+            jfirst_N77046 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -285,7 +285,7 @@ Function ImageModifierUtil__m_setAlpha_4__pOOII%(this%, p_unusedOriginalImage%, 
     l_alphaInt = p_alphaInt
     If (jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) <> 0) Then
         If (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) Then
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -297,7 +297,7 @@ Function ImageModifierUtil__m_setAlpha_4__pOOII%(this%, p_unusedOriginalImage%, 
             Return 0
         EndIf
     EndIf
-    jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt)
+    jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -331,7 +331,7 @@ Function ImageModifierUtil__m_setAlphaSWT_2__pOI%(this%, p_image%, p_alphaInt%)
     Return 0
 End Function
 Function ImageModifierUtil__m_getImageArray_1__pA%(this%, p_originalImageArray%)
-    Local l_originalImageArray%, l_newImageArray%, l_size%, l_originalImage%, l_index%, jfirst_N78590%
+    Local l_originalImageArray%, l_newImageArray%, l_size%, l_originalImage%, l_index%, jfirst_N78809%
     Local l_image%, jt_0%, l_e%, l_commonStrings%
     l_originalImageArray = p_originalImageArray
     Repeat
@@ -342,12 +342,12 @@ Function ImageModifierUtil__m_getImageArray_1__pA%(this%, p_originalImageArray%)
         l_size = jr_alen(l_newImageArray)
         l_originalImage = 0
         l_index = 0
-        jfirst_N78590 = 1
+        jfirst_N78809 = 1
         Repeat
-            If (Not jfirst_N78590) Then
+            If (Not jfirst_N78809) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N78590 = 0
+            jfirst_N78809 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -355,7 +355,7 @@ Function ImageModifierUtil__m_getImageArray_1__pA%(this%, p_originalImageArray%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_image = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
+            l_image = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
             If (jexc <> 0) Then
                 Exit
             EndIf

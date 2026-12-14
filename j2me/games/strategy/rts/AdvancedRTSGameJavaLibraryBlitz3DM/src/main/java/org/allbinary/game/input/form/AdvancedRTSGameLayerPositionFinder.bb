@@ -56,12 +56,12 @@ End Function
 Function AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO%(this%, p_geographicMapCellPosition%)
     Local l_geographicMapCellPosition%, l_layerInterface%
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+    l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (l_layerInterface = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) Then
-        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         EndIf

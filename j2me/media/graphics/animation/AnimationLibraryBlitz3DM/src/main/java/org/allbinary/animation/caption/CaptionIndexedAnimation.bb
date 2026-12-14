@@ -139,11 +139,11 @@ Function CaptionIndexedAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, (l_x + CaptionIndexedAnimation__uget_captionDx(this)), (l_y + CaptionIndexedAnimation__uget_captionDy(this)))
+    jm_paintXY_3__hOII__xGraphics_int_int(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, (l_x + CaptionIndexedAnimation__uget_captionDx(this)), (l_y + CaptionIndexedAnimation__uget_captionDy(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintXY_3__hOII(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ((l_x + CaptionIndexedAnimation__uget_captionDx(this)) + CaptionIndexedAnimation__uget_dx(this)), ((l_y + CaptionIndexedAnimation__uget_captionDy(this)) + CaptionIndexedAnimation__uget_dy(this)))
+    jm_paintXY_3__hOII__xGraphics_int_int(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ((l_x + CaptionIndexedAnimation__uget_captionDx(this)) + CaptionIndexedAnimation__uget_dx(this)), ((l_y + CaptionIndexedAnimation__uget_captionDy(this)) + CaptionIndexedAnimation__uget_dy(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -156,11 +156,11 @@ Function CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII%(this%, p_graphics%,
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_paintThreedXYZ_4__hOIII(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, (l_x + CaptionIndexedAnimation__uget_captionDx(this)), (l_y + CaptionIndexedAnimation__uget_captionDy(this)), l_z)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, (l_x + CaptionIndexedAnimation__uget_captionDx(this)), (l_y + CaptionIndexedAnimation__uget_captionDy(this)), l_z)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paintThreedXYZ_4__hOIII(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ((l_x + CaptionIndexedAnimation__uget_captionDx(this)) + CaptionIndexedAnimation__uget_dx(this)), ((l_y + CaptionIndexedAnimation__uget_captionDy(this)) + CaptionIndexedAnimation__uget_dy(this)), l_z)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ((l_x + CaptionIndexedAnimation__uget_captionDx(this)) + CaptionIndexedAnimation__uget_dx(this)), ((l_y + CaptionIndexedAnimation__uget_captionDy(this)) + CaptionIndexedAnimation__uget_dy(this)), l_z)
     If (jexc <> 0) Then
         Return 0
     EndIf

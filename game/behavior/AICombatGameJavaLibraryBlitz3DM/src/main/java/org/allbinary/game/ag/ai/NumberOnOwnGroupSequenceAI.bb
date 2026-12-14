@@ -53,7 +53,7 @@ Function NumberOnOwnGroupSequenceAI__m_processAI_1__pO%(this%, p_allBinaryLayerM
         Return 0
     EndIf
     If (jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index) Then
-        l_size = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
+        l_size = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -64,7 +64,7 @@ Function NumberOnOwnGroupSequenceAI__m_processAI_1__pO%(this%, p_allBinaryLayerM
             EndIf
         EndIf
     EndIf
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     If (jexc <> 0) Then
         Return 0
     EndIf

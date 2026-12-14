@@ -47,7 +47,7 @@ Function AllBinaryRendererBase3__m_update_1__pO%(this%, p_gl%)
             Exit
         EndIf
         If (l_openGLESImage <> 0) Then
-            jm_set_1__hO(l_openGLESImage, l_gl)
+            jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -62,7 +62,7 @@ End Function
 Function AllBinaryRendererBase3__m_add_1__pO%(this%, p_image%)
     Local l_image%
     l_image = p_image
-    jm_add_1__hO(AllBinaryRendererBase3__uget_list(this), l_image)
+    jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image)
     If (jexc <> 0) Then
         Return 0
     EndIf

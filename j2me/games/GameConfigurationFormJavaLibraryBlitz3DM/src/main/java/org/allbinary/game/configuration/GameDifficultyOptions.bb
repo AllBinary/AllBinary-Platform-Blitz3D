@@ -41,7 +41,7 @@ Function GameDifficultyOptions__init_5%(this%, p_commandListener%, p_title%, p_l
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -115,7 +115,7 @@ Function GameDifficultyOptions__m_initCommands_1__pO%(this%, p_cmdListener%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -143,7 +143,7 @@ Function GameDifficultyOptions__m_add_3__pOSI%(this%, p_list%, p_name%, p_option
     l_list = p_list
     l_name = p_name
     l_option = p_option
-    l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+    l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
     If (jexc <> 0) Then
         Return 0
     EndIf

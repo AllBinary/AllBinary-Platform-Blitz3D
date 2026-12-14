@@ -114,7 +114,7 @@ Function RunnableCanvas__init_3%(this%, p_commandListener%, p_childNameList%, p_
         Return 0
     EndIf
     If (l_commandListener <> 0) Then
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -164,7 +164,7 @@ Function ClientInformation__m_toHashtable_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_hardwareInterface = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
+    l_hardwareInterface = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
     If (jexc <> 0) Then
         Return 0
     EndIf

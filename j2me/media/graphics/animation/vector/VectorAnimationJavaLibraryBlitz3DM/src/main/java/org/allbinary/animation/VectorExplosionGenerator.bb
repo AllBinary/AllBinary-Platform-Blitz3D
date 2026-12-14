@@ -127,7 +127,7 @@ Function VectorExplosionGenerator__m_getInstance_3__pAIO%(this%, p_points%, p_ho
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList))
+    l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -163,7 +163,7 @@ Function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ%(this%, p_po
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+            jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -230,12 +230,12 @@ Function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO%(this%, p_tem
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch)
+        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList, l_howMuch)
         If (jexc <> 0) Then
             Exit
         EndIf
         If (l_type = VectorExplosionGenerator__uget_ROTATION(this)) Then
-            l_sectionBasicArrayList = jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch)
+            l_sectionBasicArrayList = jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch)
             If (jexc <> 0) Then
                 Exit
             EndIf

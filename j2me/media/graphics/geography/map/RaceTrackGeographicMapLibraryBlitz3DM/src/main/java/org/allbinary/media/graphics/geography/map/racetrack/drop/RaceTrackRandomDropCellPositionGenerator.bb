@@ -101,7 +101,7 @@ Function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO%(this%, p_all
     Local l_allBinaryGameLayerManager%, l_geographicMapInterface%, l_tiledLayer%
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
-    RaceTrackDropCellPositionGenerator__m_update_2__hOO(this, l_allBinaryGameLayerManager, l_geographicMapInterface)
+    RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, l_allBinaryGameLayerManager, l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -161,11 +161,11 @@ Function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI%(this%, p_allBi
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_pickupLayer = jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, (jm_getZP_0(l_tiledLayer) + 3))
+    l_pickupLayer = jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, (jm_getZP_0(l_tiledLayer) + 3))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setTiledLayer_1__hO(l_pickupLayer, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer, l_tiledLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf

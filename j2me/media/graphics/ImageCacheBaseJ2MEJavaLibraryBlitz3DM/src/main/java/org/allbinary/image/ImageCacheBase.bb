@@ -115,7 +115,7 @@ End Function
 Function ImageCacheBase__m_getImage_1__pO%(this%, p_resourceId%)
     Local l_resourceId%, l_imageCanBeNull%
     l_resourceId = p_resourceId
-    l_imageCanBeNull = jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId)
+    l_imageCanBeNull = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -242,7 +242,7 @@ Function ImageCacheBase__m_createImageFromInputStream_2__pOO%(this%, p_key%, p_i
     Local l_key%, l_inputStream%
     l_key = p_key
     l_inputStream = p_inputStream
-    Return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
+    Return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
     Return 0
     Return 0
 End Function

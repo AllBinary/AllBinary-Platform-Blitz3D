@@ -326,7 +326,7 @@ Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO%(this%, p_gl%, p_filename%
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -340,7 +340,7 @@ Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO%(this%, p_gl%, p_filename%
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -354,7 +354,7 @@ Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO%(this%, p_gl%, p_filename%
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 If (jexc <> 0) Then
                     Exit
                 EndIf

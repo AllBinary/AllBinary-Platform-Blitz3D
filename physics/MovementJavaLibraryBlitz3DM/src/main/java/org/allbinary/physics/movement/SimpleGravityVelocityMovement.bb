@@ -48,7 +48,7 @@ Function SimpleGravityVelocityMovement__m_process_1__pO%(this%, p_layer%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -494,7 +494,7 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
                 jt_0 = (jm_getType_0(l_allbinaryGameCanvasRunnableInterface) <> jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))
             EndIf
             If jt_0 Then
-                jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+                jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -509,7 +509,7 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+            jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -524,7 +524,7 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
                     Exit
                 EndIf
             EndIf
-            jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
+            jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -596,10 +596,10 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
                 EndIf
                 jt_5 = (jm_size_0(l_list) > 0)
                 If jt_5 Then
-                    jt_5 = (jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature) = 0)
+                    jt_5 = (jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature) = 0)
                 EndIf
                 If jt_5 Then
-                    jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)
+                    jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)
                     If (jexc <> 0) Then
                         Exit
                     EndIf
@@ -646,7 +646,7 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_setDisplay_1__hO(this, l_displayable)
+                jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -660,7 +660,7 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_setDisplay_1__hO(this, l_displayable)
+                jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -703,7 +703,7 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
             ElseIf (l_command = jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory)) Then
                 l_tempDisplayable = l_displayable
                 If jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm) Then
-                    jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
+                    jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
                     If (jexc <> 0) Then
                         Exit
                     EndIf
@@ -721,11 +721,11 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-            ElseIf (jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command) <> 0) Then
+            ElseIf (jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), l_command) <> 0) Then
                 l_tempDisplayable = l_displayable
                 If jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas) Then
                     l_highScoresCanvas = l_tempDisplayable
-                    jm_updateCommand_1__hO(l_highScoresCanvas, l_command)
+                    jm_updateCommand_1__hO__xCommand(l_highScoresCanvas, l_command)
                     If (jexc <> 0) Then
                         Exit
                     EndIf
@@ -794,7 +794,7 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_setItemStateListener_1__hO(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
+                jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -807,7 +807,7 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
+                jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -913,7 +913,7 @@ Function GameMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
                     If (jexc <> 0) Then
                         Exit
                     EndIf
-                    jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str(jls_1c65c5c9e0040e26), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
+                    jm_setLoadGameForm_1__hO__xLoadGameForm(this, LoadGameForm__new_4(this, jr_str(jls_1c65c5c9e0040e26), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
                     If (jexc <> 0) Then
                         Exit
                     EndIf
@@ -1321,12 +1321,12 @@ Function GameMidlet__m_getCurrentStateHashtable_0%(this%)
             Return 0
         EndIf
         l_key = 0
-        While (jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration) <> 0)
-            l_key = jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration)
+        While (jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration) <> 0)
+            l_key = jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key))
+            jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key))
             If (jexc <> 0) Then
                 Exit
             EndIf

@@ -54,7 +54,7 @@ Function ArrayAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
-        jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
+        jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
         If (jexc <> 0) Then
             Exit
         EndIf

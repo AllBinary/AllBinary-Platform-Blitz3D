@@ -44,7 +44,7 @@ End Function
 Function XYOscillateVelocityMovement__m_process_1__pO%(this%, p_layer%)
     Local l_layer%
     l_layer = p_layer
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
     If (jexc <> 0) Then
         Return 0
     EndIf

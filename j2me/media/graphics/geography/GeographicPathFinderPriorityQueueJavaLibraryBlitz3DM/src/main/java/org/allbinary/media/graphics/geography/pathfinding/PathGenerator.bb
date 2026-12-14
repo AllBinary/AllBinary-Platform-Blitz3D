@@ -65,7 +65,7 @@ Function PathGenerator__m_getInstanceNoCache_3__pOOI%(this%, p_geographicMapInte
     l_geographicMapInterface = p_geographicMapInterface
     l_pathFindingInfo = p_pathFindingInfo
     l_totalPaths = p_totalPaths
-    l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
+    l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -104,7 +104,7 @@ Function PathGenerator__m_create_3__pOOI%(this%, p_geographicMapInterface%, p_pa
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
+    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -131,7 +131,7 @@ Function PathGenerator__m_createN_4__pOOIO%(this%, p_geographicMapInterface%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
+    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
     If (jexc <> 0) Then
         Return 0
     EndIf

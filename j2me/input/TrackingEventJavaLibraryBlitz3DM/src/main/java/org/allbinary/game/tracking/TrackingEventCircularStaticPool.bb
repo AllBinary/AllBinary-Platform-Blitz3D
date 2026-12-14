@@ -58,7 +58,7 @@ Function TrackingEventCircularStaticPool__s_getInstance_0%()
     Return 0
 End Function
 Function TrackingEventCircularStaticPool__m_init_0%(this%)
-    jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0())
+    jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -72,7 +72,7 @@ Function TrackingEventCircularStaticPool__m_getNextInstance_1__pO%(this%, p_laye
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface)
+    jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     EndIf

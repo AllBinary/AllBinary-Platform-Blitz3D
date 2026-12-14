@@ -46,7 +46,7 @@ Function SingleAnalogControllerVisitor__m_process_2__pOO%(this%, p_allbinaryLaye
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+    jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
     If (jexc <> 0) Then
         Return 0
     EndIf

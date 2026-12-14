@@ -76,12 +76,12 @@ Function LevelLayersFinder__m_get_1__pO%(this%, p_hashtable%)
     l_layerHashtableCanBeNull = 0
     l_integerCanBeNull = 0
     l_cachedIntegerCanBeNull = 0
-    While (jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration) <> 0)
-        l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))
+    While (jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration) <> 0)
+        l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID())
+        l_integerCanBeNull = jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID())
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -89,8 +89,8 @@ Function LevelLayersFinder__m_get_1__pO%(this%, p_hashtable%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull) = 0) Then
-            jm_add_1__hO(l_list, l_cachedIntegerCanBeNull)
+        If (jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull) = 0) Then
+            jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull)
             If (jexc <> 0) Then
                 Exit
             EndIf

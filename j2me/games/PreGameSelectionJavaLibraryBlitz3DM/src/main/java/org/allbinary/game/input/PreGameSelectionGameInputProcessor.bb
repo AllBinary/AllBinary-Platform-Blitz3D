@@ -90,7 +90,7 @@ Function PreGameSelectionGameInputProcessor__m_onInput_1__pO%(this%, p_list%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+        l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -133,7 +133,7 @@ Function PreGameSelectionGameInputProcessor__m_onInput_1__pO%(this%, p_list%)
                     If (jexc <> 0) Then
                         Exit
                     EndIf
-                    jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
+                    jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
                     If (jexc <> 0) Then
                         Exit
                     EndIf

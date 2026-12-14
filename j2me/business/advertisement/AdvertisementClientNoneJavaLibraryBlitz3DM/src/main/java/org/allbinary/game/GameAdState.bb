@@ -49,7 +49,7 @@ End Function
 Function GameAdState__m_onEvent_1__pO%(this%, p_eventObject%)
     Local l_eventObject%
     l_eventObject = p_eventObject
-    GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
+    GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -85,7 +85,7 @@ End Function
 Function ImageCopyUtil__m_createImageForRotation_1__pO%(this%, p_originalImage%)
     Local l_originalImage%
     l_originalImage = p_originalImage
-    Return jm_createImage_1__hO(this, l_originalImage)
+    Return jm_createImage_1__hO__xImage(this, l_originalImage)
     Return 0
     Return 0
 End Function
@@ -104,7 +104,7 @@ Function ImageCopyUtil__m_createImage_1__pO%(this%, p_originalImage%)
         Return 0
     EndIf
     If (jm_isMutable_0(l_image) <> 0) Then
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
+        jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -164,7 +164,7 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ%(this%, p_originalImage%, p_c
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
+        jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
         If (jexc <> 0) Then
             Return 0
         EndIf

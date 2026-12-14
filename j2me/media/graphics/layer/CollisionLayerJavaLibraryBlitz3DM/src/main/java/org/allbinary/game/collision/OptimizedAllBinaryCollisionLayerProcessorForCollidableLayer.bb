@@ -46,7 +46,7 @@ Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface) <> 0) Then
+    If (jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface) <> 0) Then
         l_layerManager = jm_getLayerManager_0(this)
         If (jexc <> 0) Then
             Return 0
@@ -75,16 +75,16 @@ Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jt_0 = (jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface) <> 0)
+            jt_0 = (jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface) <> 0)
             If jt_0 Then
-                jt_0 = (jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) <> 0)
+                jt_0 = (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) <> 0)
             EndIf
             If jt_0 Then
-                jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+                jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
+                jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
                 If (jexc <> 0) Then
                     Exit
                 EndIf

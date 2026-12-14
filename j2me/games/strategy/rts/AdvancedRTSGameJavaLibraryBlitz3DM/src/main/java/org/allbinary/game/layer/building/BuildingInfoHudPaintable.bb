@@ -143,7 +143,7 @@ Function BuildingInfoHudPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), (BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_totalLength)))
+    jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), (BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -157,23 +157,23 @@ End Function
 Function BuildingInfoHudPaintable__m_setBasicColorP_1__pO%(this%, p_basicColor%)
     Local l_basicColor%
     l_basicColor = p_basicColor
-    SelectionHudPaintable__m_setBasicColorP_1__hO(this, l_basicColor)
+    SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -183,27 +183,27 @@ End Function
 Function BuildingInfoHudPaintable__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_process_1__hO(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics)
+    jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics)
+    jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics)
+    jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_paint_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics)
+    jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -313,7 +313,7 @@ Function BuildingNumberHud__m_updateMeasurement_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_font%
     l_graphics = p_graphics
     If (BuildingNumberHud__uget_positionBeforeMeasurement(this) = 0) Then
-        NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+        NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -331,7 +331,7 @@ Function BuildingNumberHud__m_updateMeasurement_1__pO%(this%, p_graphics%)
         Return 0
     EndIf
     If (BuildingNumberHud__uget_positionBeforeMeasurement(this) <> 0) Then
-        NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+        NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf

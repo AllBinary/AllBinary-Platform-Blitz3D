@@ -137,7 +137,7 @@ Function PathFinder__m_searchTotalPath_3__pOOI%(this%, p_startPathFindingNodeLis
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_totalPaths = p_totalPaths
     Repeat
-        Return jm_search_2__hOO(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0))
+        Return jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0))
         Exit
     Forever
     jt_0 = (jexc <> 0)
@@ -172,12 +172,12 @@ Function PathFinder__m_searchTotalPathN_4__pOOIO%(this%, p_startPathFindingNodeL
     If (jgetf_step(l_multipassState) = 0) Then
         jsetf_step(l_multipassState, (jgetf_step(l_multipassState) + 1))
     ElseIf (jgetf_step(l_multipassState) = 1) Then
-        jm_searchStart_3__hOOO(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState)
+        jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState)
         If (jexc <> 0) Then
             Return 0
         EndIf
     ElseIf (jgetf_step(l_multipassState) = 2) Then
-        Return jm_searchN_3__hOOO(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState)
+        Return jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState)
     EndIf
     Return jm_getImmutableInstance_0(PathFinder__uget_basicArrayListUtil(this))
     Return 0
@@ -195,7 +195,7 @@ Function PathFinder__m_search_2__pOO%(this%, p_startPathFindingNode%, p_endPathF
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(l_pathList, l_list)
+    jm_add_1__hO__xBasicArrayList(l_pathList, l_list)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -231,7 +231,7 @@ Function PathFinder__m_searchN_3__pOOO%(this%, p_startPathFindingNode%, p_endPat
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(l_pathList, l_list)
+    jm_add_1__hO__xBasicArrayList(l_pathList, l_list)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -314,7 +314,7 @@ Function PathFinder__m_findPath_2__pOO%(this%, p_start%, p_target%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_startNode)
+    jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_startNode)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -346,12 +346,12 @@ Function PathFinder__m_findPath_2__pOO%(this%, p_start%, p_target%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_add_1__hO(PathFinder__uget_closedSet(this), l_current)
+        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_current)
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_equals_1__hO(l_current, l_targetNode) <> 0) Then
-            Return jm_extractPath_2__hOO(this, l_start, l_current)
+        If (jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode) <> 0) Then
+            Return jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this, l_start, l_current)
         EndIf
         l_neighbor = 0
         l_neighborInfo = 0
@@ -393,21 +393,21 @@ Function PathFinder__m_findPath_2__pOO%(this%, p_start%, p_target%)
                     If (jexc <> 0) Then
                         Exit
                     EndIf
-                    If (jm_contains_1__hO(PathFinder__uget_closedSet(this), l_neighbor) <> 0) Then
+                    If (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor) <> 0) Then
                         Goto jlbl_0
                     EndIf
                     l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor)
                     l_calculatedCost = ((jgetf_costToEndP(l_neighborInfo) + jgetf_costFromStartP(l_neighborInfo)) + jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)))
                     jt_4 = (l_calculatedCost < jgetf_totalCostP(l_neighborInfo))
                     If Not jt_4 Then
-                        jt_4 = (jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor) = 0)
+                        jt_4 = (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor) = 0)
                     EndIf
                     If jt_4 Then
                         jsetf_totalCostP(l_neighborInfo, l_calculatedCost)
                         jsetf_parent(l_neighbor, l_current)
-                        If (jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor) = 0) Then
+                        If (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor) = 0) Then
                             If (jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor)) <> 0) Then
-                                jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor)
+                                jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)
                                 If (jexc <> 0) Then
                                     Exit
                                 EndIf
@@ -507,7 +507,7 @@ Function PathFinder__m_findPathStart_3__pOOO%(this%, p_start%, p_target%, p_mult
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_startNode)
+    jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_startNode)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -552,12 +552,12 @@ Function PathFinder__m_findPathEnd_3__pOOO%(this%, p_start%, p_target%, p_multip
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_add_1__hO(PathFinder__uget_closedSet(this), l_current)
+        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_current)
         If (jexc <> 0) Then
             Exit
         EndIf
-        If (jm_equals_1__hO(l_current, l_targetNode) <> 0) Then
-            Return jm_extractPath_2__hOO(this, l_start, l_current)
+        If (jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode) <> 0) Then
+            Return jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this, l_start, l_current)
         EndIf
         l_neighbor = 0
         l_neighborInfo = 0
@@ -599,21 +599,21 @@ Function PathFinder__m_findPathEnd_3__pOOO%(this%, p_start%, p_target%, p_multip
                     If (jexc <> 0) Then
                         Exit
                     EndIf
-                    If (jm_contains_1__hO(PathFinder__uget_closedSet(this), l_neighbor) <> 0) Then
+                    If (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor) <> 0) Then
                         Goto jlbl_0
                     EndIf
                     l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor)
                     l_calculatedCost = ((jgetf_costToEndP(l_neighborInfo) + jgetf_costFromStartP(l_neighborInfo)) + jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)))
                     jt_4 = (l_calculatedCost < jgetf_totalCostP(l_neighborInfo))
                     If Not jt_4 Then
-                        jt_4 = (jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor) = 0)
+                        jt_4 = (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor) = 0)
                     EndIf
                     If jt_4 Then
                         jsetf_totalCostP(l_neighborInfo, l_calculatedCost)
                         jsetf_parent(l_neighbor, l_current)
-                        If (jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor) = 0) Then
+                        If (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor) = 0) Then
                             If (jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor)) <> 0) Then
-                                jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor)
+                                jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)
                                 If (jexc <> 0) Then
                                     Exit
                                 EndIf
@@ -663,11 +663,11 @@ Function PathFinder__m_extractPath_2__pOO%(this%, p_start%, p_current%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_add_1__hO(l_path, l_start)
+    jm_add_1__hO__xGeographicMapCellPosition(l_path, l_start)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_reverse_1__hO(PathFinder__uget_basicArrayListUtil(this), l_path)
+    jm_reverse_1__hO__xBasicArrayList(PathFinder__uget_basicArrayListUtil(this), l_path)
     If (jexc <> 0) Then
         Return 0
     EndIf

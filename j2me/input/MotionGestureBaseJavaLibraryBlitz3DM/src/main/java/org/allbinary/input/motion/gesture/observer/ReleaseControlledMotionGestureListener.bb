@@ -75,7 +75,7 @@ End Function
 Function ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -85,7 +85,7 @@ End Function
 Function ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -95,7 +95,7 @@ End Function
 Function ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -105,7 +105,7 @@ End Function
 Function ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -115,7 +115,7 @@ End Function
 Function ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -125,7 +125,7 @@ End Function
 Function ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -135,7 +135,7 @@ End Function
 Function ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -145,7 +145,7 @@ End Function
 Function ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO%(this%, p_ev%)
     Local l_ev%
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -160,7 +160,7 @@ Function ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -220,12 +220,12 @@ Function ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO%(t
         Return 0
     EndIf
     If (l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())) Then
-        jm_onPressedMotionGestureEvent_1__hO(this, l_ev)
+        jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         If (jexc <> 0) Then
             Return 0
         EndIf
     ElseIf (l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())) Then
-        jm_released_1__hO(this, l_ev)
+        jm_released_1__hO__xMotionGestureEvent(this, l_ev)
         If (jexc <> 0) Then
             Return 0
         EndIf

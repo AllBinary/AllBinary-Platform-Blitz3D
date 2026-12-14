@@ -155,7 +155,7 @@ Function HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO%(this%, p_l
         If (jexc <> 0) Then
             Return 0
         EndIf
-        If (jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point) <> 0) Then
+        If (jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point) <> 0) Then
             HumanRTSPlayerGameInput__uset_isDragging(this, jm_processSticky_4__hOUOO(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point))
             If (jexc <> 0) Then
                 Return 0
@@ -166,14 +166,14 @@ Function HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO%(this%, p_l
         If (jexc <> 0) Then
             Return 0
         EndIf
-        If (jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point) <> 0) Then
+        If (jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point) <> 0) Then
             jm_processAtPoint_4__hOUOO(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point)
             If (jexc <> 0) Then
                 Return 0
             EndIf
         ElseIf (jm_isStickyItemSelected_0(l_rtsFormInput) <> 0) Then
             l_previousRtsFormInput = l_rtsFormInput
-            jm_select_1__hO(this, l_motionGestureEvent)
+            jm_select_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -190,7 +190,7 @@ Function HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO%(this%, p_l
                 Return 0
             EndIf
         Else
-            jm_select_1__hO(this, l_motionGestureEvent)
+            jm_select_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -354,7 +354,7 @@ Function HumanRTSPlayerGameInput__m_makeSelection_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_addSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer)
+            jm_addSelectedRTSLayer_1__hO__xRTSLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -374,7 +374,7 @@ Function HumanRTSPlayerGameInput__m_makeSelection_0%(this%)
             If (jexc <> 0) Then
                 Return 0
             EndIf
-            jm_setSelectedRtsLayer_1__hO(this, l_lastRTSLayer)
+            jm_setSelectedRtsLayer_1__hO__xRTSLayer(this, l_lastRTSLayer)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -444,12 +444,12 @@ Function HumanRTSPlayerGameInput__m_processMotionInput_1__pO%(this%, p_layerMana
     Local l_layerManager%, l_endDrag%
     l_layerManager = p_layerManager
     If (jm_size_0(jm_getMotionGestureInputList_0(this)) > 0) Then
-        l_endDrag = jm_processDraggingMotionInput_1__hO(this, l_layerManager)
+        l_endDrag = jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager)
         If (jexc <> 0) Then
             Return 0
         EndIf
         If (HumanRTSPlayerGameInput__uget_isDragging(this) = 0) Then
-            jm_processSelectionBoxMotionInput_1__hO(this, l_layerManager)
+            jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -472,11 +472,11 @@ Function HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO%(this%, p_sele
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str(jls_ae4ab42f0c3f40be))
+    jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str(jls_ae4ab42f0c3f40be))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO(this, l_selectedRtsFormInput)
+    RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput(this, l_selectedRtsFormInput)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -507,7 +507,7 @@ Function HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO%(this%, p_rtsLayer%
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_setSelectedRtsLayer_1__hO(this, l_rtsLayer)
+        jm_setSelectedRtsLayer_1__hO__xRTSLayer(this, l_rtsLayer)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -532,11 +532,11 @@ Function HumanRTSPlayerGameInput__m_updateForm_2__pOO%(this%, p_scrollSelectionF
     Local l_scrollSelectionForm%, l_rtfFormInput%
     l_scrollSelectionForm = p_scrollSelectionForm
     l_rtfFormInput = p_rtfFormInput
-    jm_setCurrentScrollSelectionForm_1__hO(jm_getRtsPlayerLayerInterface_0(this), l_scrollSelectionForm)
+    jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm(jm_getRtsPlayerLayerInterface_0(this), l_scrollSelectionForm)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setSelectedRtsFormInput_1__hO(this, l_rtfFormInput)
+    jm_setSelectedRtsFormInput_1__hO__xRTSFormInput(this, l_rtfFormInput)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -577,18 +577,18 @@ Function HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO%(this%, p_rtSLaye
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_updateFormForLayer_1__hO(this, l_rtsLayer_c1)
+        jm_updateFormForLayer_1__hO__xRTSLayer(this, l_rtsLayer_c1)
         If (jexc <> 0) Then
             Return 0
         EndIf
         If (jm_getGameState_0(l_gameCanvas) = jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this))) Then
             If (jm_isSelfUpgradeable_0(l_rtsLayer_c1) <> 0) Then
-                jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, RTSTouchButtonsBuilder__new_0())
+                jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder(l_gameCanvas, RTSTouchButtonsBuilder__new_0())
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
             Else
-                jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
+                jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
                 If (jexc <> 0) Then
                     Return 0
                 EndIf
@@ -604,7 +604,7 @@ Function HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO%(this%, p_rtSLaye
                     Return 0
                 EndIf
             EndIf
-            jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, l_endLevelTouchButtonsBuilder)
+            jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder(l_gameCanvas, l_endLevelTouchButtonsBuilder)
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -627,7 +627,7 @@ Function HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO%(this%, p_rtSLaye
             Return 0
         EndIf
         If (jm_getGameState_0(l_gameCanvas) = jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this))) Then
-            jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
+            jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
             If (jexc <> 0) Then
                 Return 0
             EndIf
@@ -642,17 +642,17 @@ Function HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO%(this%, p_rtSLaye
                     Return 0
                 EndIf
             EndIf
-            jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder)
+            jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder)
             If (jexc <> 0) Then
                 Return 0
             EndIf
         EndIf
     EndIf
-    jm_setSelectedGeographicCellPosition_1__hO(jm_getSelectedRtsFormInput_0(this), l_geographicMapCellPosition)
+    jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition(jm_getSelectedRtsFormInput_0(this), l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtSLayer)
+    jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtSLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -682,7 +682,7 @@ Function HumanRTSPlayerGameInput__m_updatePaintable_0%(this%)
         If (jexc <> 0) Then
             Return 0
         EndIf
-        jm_update_1__hO(HumanRTSPlayerGameInput__uget_multiSelectPaintable(this), l_list)
+        jm_update_1__hO__xBasicArrayList(HumanRTSPlayerGameInput__uget_multiSelectPaintable(this), l_list)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -711,7 +711,7 @@ End Function
 Function HumanRTSPlayerGameInput__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, jt_0%, l_rectX1%, l_rectY1%, l_rectX2%, l_rectY2%
     l_graphics = p_graphics
-    RTSPlayerGameInput__m_paint_1__hO(this, l_graphics)
+    RTSPlayerGameInput__m_paint_1__hO__xGraphics(this, l_graphics)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -765,7 +765,7 @@ End Function
 Function HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO%(this%, p_motionGestureEvent%)
     Local l_motionGestureEvent%
     l_motionGestureEvent = p_motionGestureEvent
-    jm_add_1__hO(jm_getMotionGestureInputList_0(this), l_motionGestureEvent)
+    jm_add_1__hO__xMotionGestureEvent(jm_getMotionGestureInputList_0(this), l_motionGestureEvent)
     If (jexc <> 0) Then
         Return 0
     EndIf

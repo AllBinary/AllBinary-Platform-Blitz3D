@@ -52,7 +52,7 @@ Function LogConfigTypeFactory__init_0%(this%)
         Return 0
     EndIf
     LogConfigTypeFactory__initFields(this)
-    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this))
+    jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

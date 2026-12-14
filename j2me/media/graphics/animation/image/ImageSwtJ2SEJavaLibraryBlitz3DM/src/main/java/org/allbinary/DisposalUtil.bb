@@ -65,7 +65,7 @@ Function DisposalUtil__m_disposeImage_1__pO%(this%, p_image%)
     EndIf
     If (jm_isMutable_0(l_image) <> 0) Then
         l_mutableImage = l_image
-        jm_disposeResource_1__hO(this, jm_getImage_0(l_mutableImage))
+        jm_disposeResource_1__hO__xResource(this, jm_getImage_0(l_mutableImage))
         If (jexc <> 0) Then
             Return 0
         EndIf

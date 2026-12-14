@@ -44,7 +44,7 @@ End Function
 Function UpgradableWideRTSLayerPaintable__m_update_1__pO%(this%, p_rtsLayer%)
     Local l_rtsLayer%
     l_rtsLayer = p_rtsLayer
-    RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer)
+    RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this, l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf

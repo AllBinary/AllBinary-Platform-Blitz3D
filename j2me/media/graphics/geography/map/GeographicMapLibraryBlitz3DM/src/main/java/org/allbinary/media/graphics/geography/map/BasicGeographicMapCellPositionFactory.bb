@@ -161,7 +161,7 @@ Function BasicGeographicMapCellPositionFactory__m_visit_1__pO%(this%, p_geograph
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
+                jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
                 If (jexc <> 0) Then
                     Exit
                 EndIf

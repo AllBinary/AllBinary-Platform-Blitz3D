@@ -555,7 +555,7 @@ End Function
 Function BasicArrayList__m_contains_1__pO%(this%, p_anyType%)
     Local l_anyType%
     l_anyType = p_anyType
-    Return (jm_indexOf_1__hO(this, l_anyType) >= 0)
+    Return (jm_indexOf_1__hO__xAny(this, l_anyType) >= 0)
     Return 0
     Return 0
 End Function
@@ -609,7 +609,7 @@ Function BasicArrayList__m_clone_0%(this%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_add_1__hO(l_list, l_anyType)
+        jm_add_1__hO__xAny(l_list, l_anyType)
         If (jexc <> 0) Then
             Exit
         EndIf

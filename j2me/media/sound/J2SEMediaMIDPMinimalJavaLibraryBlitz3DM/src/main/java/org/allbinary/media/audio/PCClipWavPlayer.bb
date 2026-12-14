@@ -36,11 +36,11 @@ Function PCClipWavPlayer__init_1%(this%, p_inputStream%)
         Return 0
     EndIf
     Repeat
-        l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO(l_inputStream)
+        l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_clip = jm_create_1__hO(this, l_audioInputStream)
+        l_clip = jm_create_1__hO__xAudioInputStream(this, l_audioInputStream)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -88,7 +88,7 @@ Function PCClipWavPlayer__new_1%(p_inputStream%)
     Return 0
 End Function
 Function PCClipWavPlayer__m_close_0%(this%)
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this))
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -117,7 +117,7 @@ Function PCClipWavPlayer__m_getContentType_0%(this%)
     Return 0
 End Function
 Function PCClipWavPlayer__m_start_0%(this%)
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this))
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -155,7 +155,7 @@ Function PCClipWavPlayer__m_create_1__pO%(this%, p_audioInputStream%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_open_1__hO(l_clip, l_audioInputStream)
+    jm_open_1__hO__xAudioInputStream(l_clip, l_audioInputStream)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -164,7 +164,7 @@ Function PCClipWavPlayer__m_create_1__pO%(this%, p_audioInputStream%)
     Return 0
 End Function
 Function PCClipWavPlayer__m_stop_0%(this%)
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this))
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

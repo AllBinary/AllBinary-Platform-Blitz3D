@@ -38,7 +38,7 @@ Function TouchJ2ME__init_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addListenerInterface_1__hO(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
+    jm_addListenerInterface_1__hO__xGameMotionGestureListener(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     EndIf

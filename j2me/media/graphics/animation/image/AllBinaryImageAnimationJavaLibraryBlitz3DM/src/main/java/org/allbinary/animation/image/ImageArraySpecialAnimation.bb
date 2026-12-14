@@ -115,7 +115,7 @@ Function ImageArraySpecialAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%
         Return 0
     EndIf
     l_y = 5
-    ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     EndIf
