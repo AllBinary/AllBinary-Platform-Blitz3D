@@ -63,7 +63,7 @@
         <module>../../../../workblitz3d/j2me/media/graphics/FormJSEJavaLibraryBlitz3DM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryBlitz3DM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryBlitz3DM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryBlitz3DM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryBlitz3DM</module>-->
 
