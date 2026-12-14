@@ -97,11 +97,11 @@ Function GeographicMapEventHandler__m_removeListener_1__pO%(this%, p_eventListen
     Return 0
 End Function
 Function GeographicMapEventHandler__m_fireEvent_0%(this%)
-    Local l_index%, jfirst_N69961%, l_gameLayer%, jt_0%, l_e%
+    Local l_index%, jfirst_N69976%, l_gameLayer%, jt_0%, l_e%
     l_index = jm_size_0(GeographicMapEventHandler__uget_list(this))
-    jfirst_N69961 = 1
+    jfirst_N69976 = 1
     Repeat
-        jfirst_N69961 = 0
+        jfirst_N69976 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

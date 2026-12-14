@@ -65,7 +65,7 @@ Function GameScrollMenuPaintable__m_onEvent_1__pO%(this%, p_eventObject%)
 End Function
 Function GameScrollMenuPaintable__m_setColor_1__pO%(this%, p_basicColor%)
     Local l_basicColor%, l_mainGameDemoStatePaintable%, l_formPaintable%, l_scrollSelectionForm%
-    Local l_item%, l_stringComponent%, l_index%, jfirst_N74560%
+    Local l_item%, l_stringComponent%, l_index%, jfirst_N74595%
     l_basicColor = p_basicColor
     l_mainGameDemoStatePaintable = jm_getMainDemoStatePaintable_0(this)
     If (jexc <> 0) Then
@@ -90,12 +90,12 @@ Function GameScrollMenuPaintable__m_setColor_1__pO%(this%, p_basicColor%)
     l_item = 0
     l_stringComponent = 0
     l_index = (jm_size_0(l_scrollSelectionForm) - 1)
-    jfirst_N74560 = 1
+    jfirst_N74595 = 1
     Repeat
-        If (Not jfirst_N74560) Then
+        If (Not jfirst_N74595) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N74560 = 0
+        jfirst_N74595 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

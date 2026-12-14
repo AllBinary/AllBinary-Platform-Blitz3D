@@ -51,7 +51,7 @@ Function LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0%(
     Return 0
 End Function
 Function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
-    Local l_graphics%, l_x%, l_y%, l_index%, jfirst_N75991%
+    Local l_graphics%, l_x%, l_y%, l_index%, jfirst_N76026%
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
@@ -60,9 +60,9 @@ Function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII%(this%, p_graphics%, 
         Return 0
     EndIf
     l_index = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this))
-    jfirst_N75991 = 1
+    jfirst_N76026 = 1
     Repeat
-        jfirst_N75991 = 0
+        jfirst_N76026 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

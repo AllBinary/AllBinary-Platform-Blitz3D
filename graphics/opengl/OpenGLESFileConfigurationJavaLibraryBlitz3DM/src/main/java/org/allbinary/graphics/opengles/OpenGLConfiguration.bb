@@ -264,7 +264,7 @@ Function OpenGLConfiguration__m_read_0%(this%)
 End Function
 Function OpenGLConfiguration__m_write_0%(this%)
     Local l_closeable%, l_fileInputStreamFactory%, l_fileOutputStream%, l_dataOutputStream%
-    Local jt_0%, l_e%, jsave_N75077%
+    Local jt_0%, l_e%, jsave_N75197%
     l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
     Repeat
         PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jls_eb34348b7bac344a), jm_toString_0(this)), this, jr_str(jls_efb2a684e4afb7d5))
@@ -329,14 +329,14 @@ Function OpenGLConfiguration__m_write_0%(this%)
             Return 0
         EndIf
     EndIf
-    jsave_N75077 = jexc
+    jsave_N75197 = jexc
     jexc = 0
     jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N75077
+        jexc = jsave_N75197
     EndIf
     If (jexc <> 0) Then
         Return 0

@@ -43,15 +43,15 @@ Function HighScoreCommandsBaseFactory__new_1%(p_HIGH_SCORE_COMMANDS%)
     Return 0
 End Function
 Function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO%(this%, p_command%)
-    Local l_command%, l_index%, jfirst_N69092%
+    Local l_command%, l_index%, jfirst_N69178%
     l_command = p_command
     l_index = (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)
-    jfirst_N69092 = 1
+    jfirst_N69178 = 1
     Repeat
-        If (Not jfirst_N69092) Then
+        If (Not jfirst_N69178) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N69092 = 0
+        jfirst_N69178 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -67,15 +67,15 @@ Function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO%(this%, p_comm
     Return 0
 End Function
 Function HighScoreCommandsBaseFactory__m_getIndex_1__pO%(this%, p_command%)
-    Local l_command%, l_index%, jfirst_N69295%
+    Local l_command%, l_index%, jfirst_N69381%
     l_command = p_command
     l_index = (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)
-    jfirst_N69295 = 1
+    jfirst_N69381 = 1
     Repeat
-        If (Not jfirst_N69295) Then
+        If (Not jfirst_N69381) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N69295 = 0
+        jfirst_N69381 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

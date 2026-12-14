@@ -38,7 +38,7 @@ Function DemoCanvasBasicStartInputProcessor__new_2%(p_gameKeyEventList%, p_gameC
     Return 0
 End Function
 Function DemoCanvasBasicStartInputProcessor__m_processInputList_0%(this%)
-    Local l_list%, l_size%, l_gameKeyEvent%, l_index%, jfirst_N76742%
+    Local l_list%, l_size%, l_gameKeyEvent%, l_index%, jfirst_N76820%
     l_list = jm_getGameKeyEventList_0(this)
     If (jexc <> 0) Then
         Return 0
@@ -49,12 +49,12 @@ Function DemoCanvasBasicStartInputProcessor__m_processInputList_0%(this%)
     EndIf
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N76742 = 1
+    jfirst_N76820 = 1
     Repeat
-        If (Not jfirst_N76742) Then
+        If (Not jfirst_N76820) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N76742 = 0
+        jfirst_N76820 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

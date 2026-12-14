@@ -122,12 +122,12 @@ Function TerrainEventHandler__m_removeListener_1__pO%(this%, p_eventListenerInte
     Return 0
 End Function
 Function TerrainEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
-    Local l_eventObject%, l_index%, jfirst_N69420%, l_terrainEventListener%, jt_0%, l_e%
+    Local l_eventObject%, l_index%, jfirst_N69463%, l_terrainEventListener%, jt_0%, l_e%
     l_eventObject = p_eventObject
     l_index = jm_size_0(TerrainEventHandler__uget_list(this))
-    jfirst_N69420 = 1
+    jfirst_N69463 = 1
     Repeat
-        jfirst_N69420 = 0
+        jfirst_N69463 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

@@ -223,7 +223,7 @@ Function RTSPlayerGameInput__m_initInputProcessors_0%(this%)
     Return 0
 End Function
 Function RTSPlayerGameInput__m_processInput_1__pO%(this%, p_layerManager%)
-    Local l_layerManager%, l_size%, l_key%, l_index%, jfirst_N97708%, l_gameKeyEvent%, jt_0%
+    Local l_layerManager%, l_size%, l_key%, l_index%, jfirst_N97809%, l_gameKeyEvent%, jt_0%
     Local l_e%
     l_layerManager = p_layerManager
     Repeat
@@ -237,12 +237,12 @@ Function RTSPlayerGameInput__m_processInput_1__pO%(this%, p_layerManager%)
         EndIf
         l_key = 0
         l_index = 0
-        jfirst_N97708 = 1
+        jfirst_N97809 = 1
         Repeat
-            If (Not jfirst_N97708) Then
+            If (Not jfirst_N97809) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N97708 = 0
+            jfirst_N97809 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -395,7 +395,7 @@ Function RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO%(this%, p_rtsLayer%, p
 End Function
 Function RTSPlayerGameInput__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_geographicMapCellPosition%, l_geographicMapCompositeInterface%, l_geographicMapInterface%
-    Local l_allBinaryTiledLayer%, l_list%, l_width%, l_height%, l_index%, jfirst_N100237%, l_rtsLayer%
+    Local l_allBinaryTiledLayer%, l_list%, l_width%, l_height%, l_index%, jfirst_N100338%, l_rtsLayer%
     Local l_point%
     l_graphics = p_graphics
     l_geographicMapCellPosition = jm_getSelectedGeographicCellPosition_0(jm_getSelectedRtsFormInput_0(this))
@@ -426,12 +426,12 @@ Function RTSPlayerGameInput__m_paint_1__pO%(this%, p_graphics%)
     l_height = 0
     If (jm_size_0(l_list) > 0) Then
         l_index = (jm_size_0(l_list) - 1)
-        jfirst_N100237 = 1
+        jfirst_N100338 = 1
         Repeat
-            If (Not jfirst_N100237) Then
+            If (Not jfirst_N100338) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N100237 = 0
+            jfirst_N100338 = 0
             If (Not (l_index >= 0)) Then
                 Exit
             EndIf

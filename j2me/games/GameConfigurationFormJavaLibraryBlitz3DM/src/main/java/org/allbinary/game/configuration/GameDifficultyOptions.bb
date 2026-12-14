@@ -162,7 +162,7 @@ Function GameDifficultyOptions__m_add_3__pOSI%(this%, p_list%, p_name%, p_option
 End Function
 Function GameDifficultyOptions__m_getChoiceGroup_3__pOSI%(this%, p_list%, p_name%, p_option%)
     Local l_list%, l_name%, l_option%, l_METHOD_NAME%, l_NAME_c1%, l_choiceGroup%, l_size%, l_anyType%
-    Local l_index%, jfirst_N80069%
+    Local l_index%, jfirst_N80178%
     l_list = p_list
     l_name = p_name
     l_option = p_option
@@ -178,12 +178,12 @@ Function GameDifficultyOptions__m_getChoiceGroup_3__pOSI%(this%, p_list%, p_name
     EndIf
     l_anyType = 0
     l_index = 0
-    jfirst_N80069 = 1
+    jfirst_N80178 = 1
     Repeat
-        If (Not jfirst_N80069) Then
+        If (Not jfirst_N80178) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N80069 = 0
+        jfirst_N80178 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

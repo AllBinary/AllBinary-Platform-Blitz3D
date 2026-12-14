@@ -55,7 +55,7 @@ Function AllBinaryCollisionManager__s_getInstance_0%()
 End Function
 Function AllBinaryCollisionManager__m_process_3__pOOI%(this%, p_layerManager%, p_collidableInterfaceCompositeInterface%, p_startIndex%)
     Local l_layerManager%, l_collidableInterfaceCompositeInterface%, l_startIndex%, l_size%
-    Local l_index%, jfirst_N69963%, l_collidableInterfaceCompositeInterface2%
+    Local l_index%, jfirst_N69978%, l_collidableInterfaceCompositeInterface2%
     l_layerManager = p_layerManager
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     l_startIndex = p_startIndex
@@ -64,12 +64,12 @@ Function AllBinaryCollisionManager__m_process_3__pOOI%(this%, p_layerManager%, p
         Return 0
     EndIf
     l_index = (l_startIndex + 1)
-    jfirst_N69963 = 1
+    jfirst_N69978 = 1
     Repeat
-        If (Not jfirst_N69963) Then
+        If (Not jfirst_N69978) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69963 = 0
+        jfirst_N69978 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

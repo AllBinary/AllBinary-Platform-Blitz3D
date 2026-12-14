@@ -130,15 +130,15 @@ Function CombatGameCanvas__m_initConfigurablePortion_1__pI%(this%, p_portion%)
     Return 0
 End Function
 Function CombatGameCanvas__m_processPlayingGame_0%(this%)
-    Local l_index%, jfirst_N84425%
+    Local l_index%, jfirst_N84503%
     AllBinaryGameCanvas__m_processPlayingGame_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-    jfirst_N84425 = 1
+    jfirst_N84503 = 1
     Repeat
-        jfirst_N84425 = 0
+        jfirst_N84503 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -155,15 +155,15 @@ Function CombatGameCanvas__m_processPlayingGame_0%(this%)
     Return 0
 End Function
 Function CombatGameCanvas__m_cleanupGame_0%(this%)
-    Local l_index%, jfirst_N84620%
+    Local l_index%, jfirst_N84698%
     AllBinaryGameCanvas__m_cleanupGame_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-    jfirst_N84620 = 1
+    jfirst_N84698 = 1
     Repeat
-        jfirst_N84620 = 0
+        jfirst_N84698 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

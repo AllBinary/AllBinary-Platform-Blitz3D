@@ -105,7 +105,7 @@ Function HighScoreUtil__m_update_1__pS%(this%, p_name%)
     Return 0
 End Function
 Function HighScoreUtil__m_saveHighScore_0%(this%)
-    Local l_size%, l_highScores%, l_highScoresAsString%, l_index%, jfirst_N80081%
+    Local l_size%, l_highScores%, l_highScoresAsString%, l_index%, jfirst_N80167%
     jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jls_8190d211cf39cdd4))
     If (jexc <> 0) Then
         Return 0
@@ -125,12 +125,12 @@ Function HighScoreUtil__m_saveHighScore_0%(this%)
     l_highScores = 0
     l_highScoresAsString = 0
     l_index = 0
-    jfirst_N80081 = 1
+    jfirst_N80167 = 1
     Repeat
-        If (Not jfirst_N80081) Then
+        If (Not jfirst_N80167) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N80081 = 0
+        jfirst_N80167 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

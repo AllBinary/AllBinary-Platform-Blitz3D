@@ -107,7 +107,7 @@ Function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO%(this%, 
     Return 0
 End Function
 Function TestingInputSingleton__m_processInputList_2__pOO%(this%, p_allbinaryLayerManager%, p_list%)
-    Local l_allbinaryLayerManager%, l_list%, l_key%, l_gameKeyEvent%, l_size%, l_index%, jfirst_N79115%
+    Local l_allbinaryLayerManager%, l_list%, l_key%, l_gameKeyEvent%, l_size%, l_index%, jfirst_N79235%
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_list = p_list
     l_key = 0
@@ -117,12 +117,12 @@ Function TestingInputSingleton__m_processInputList_2__pOO%(this%, p_allbinaryLay
         Return 0
     EndIf
     l_index = 0
-    jfirst_N79115 = 1
+    jfirst_N79235 = 1
     Repeat
-        If (Not jfirst_N79115) Then
+        If (Not jfirst_N79235) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N79115 = 0
+        jfirst_N79235 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

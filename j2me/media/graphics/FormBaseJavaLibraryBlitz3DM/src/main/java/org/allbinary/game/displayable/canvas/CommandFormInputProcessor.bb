@@ -161,7 +161,7 @@ Function CommandFormInputProcessor__m_processCommand_0%(this%)
     Return 0
 End Function
 Function CommandFormInputProcessor__m_processInputList_0%(this%)
-    Local l_motionInputsIndex%, l_list%, l_size%, l_key%, l_gameKeyEvent%, l_index%, jfirst_N83522%
+    Local l_motionInputsIndex%, l_list%, l_size%, l_key%, l_gameKeyEvent%, l_index%, jfirst_N83635%
     Local jt_0%, l_e%
     Repeat
         l_motionInputsIndex = jm_processMotionInputs_0(this)
@@ -179,12 +179,12 @@ Function CommandFormInputProcessor__m_processInputList_0%(this%)
         l_key = 0
         l_gameKeyEvent = 0
         l_index = 0
-        jfirst_N83522 = 1
+        jfirst_N83635 = 1
         Repeat
-            If (Not jfirst_N83522) Then
+            If (Not jfirst_N83635) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N83522 = 0
+            jfirst_N83635 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

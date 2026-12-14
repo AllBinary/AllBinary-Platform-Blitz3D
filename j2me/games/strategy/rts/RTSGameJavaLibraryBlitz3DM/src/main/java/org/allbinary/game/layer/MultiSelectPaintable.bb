@@ -78,8 +78,8 @@ Function MultiSelectPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%)
     Return 0
 End Function
 Function MultiSelectPaintable__m_update_1__pO%(this%, p_list%)
-    Local l_list%, l_size%, l_index%, jfirst_N77804%, l_rtsLayer%, l_COMMA_SEP%, l_stringBuffer%
-    Local jfirst_N78161%, l_rootName%
+    Local l_list%, l_size%, l_index%, jfirst_N77819%, l_rtsLayer%, l_COMMA_SEP%, l_stringBuffer%
+    Local jfirst_N78176%, l_rootName%
     l_list = p_list
     jm_clear_0(this)
     If (jexc <> 0) Then
@@ -94,12 +94,12 @@ Function MultiSelectPaintable__m_update_1__pO%(this%, p_list%)
         Return 0
     EndIf
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N77804 = 1
+    jfirst_N77819 = 1
     Repeat
-        If (Not jfirst_N77804) Then
+        If (Not jfirst_N77819) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N77804 = 0
+        jfirst_N77819 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -126,12 +126,12 @@ Function MultiSelectPaintable__m_update_1__pO%(this%, p_list%)
         Return 0
     EndIf
     l_index = (jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1)
-    jfirst_N78161 = 1
+    jfirst_N78176 = 1
     Repeat
-        If (Not jfirst_N78161) Then
+        If (Not jfirst_N78176) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N78161 = 0
+        jfirst_N78176 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

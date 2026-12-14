@@ -77,16 +77,16 @@ Function WaypointCellPositionHistory__m_add_2__pOO%(this%, p_cellPosition%, p_la
     Return 0
 End Function
 Function WaypointCellPositionHistory__m_addList_2__pOO%(this%, p_list%, p_layerInterface%)
-    Local l_list%, l_layerInterface%, l_index%, jfirst_N68961%
+    Local l_list%, l_layerInterface%, l_index%, jfirst_N68976%
     l_list = p_list
     l_layerInterface = p_layerInterface
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N68961 = 1
+    jfirst_N68976 = 1
     Repeat
-        If (Not jfirst_N68961) Then
+        If (Not jfirst_N68976) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N68961 = 0
+        jfirst_N68976 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -167,15 +167,15 @@ Function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO%(this%, p_c
     Return 0
 End Function
 Function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO%(this%, p_list%)
-    Local l_list%, l_index%, jfirst_N69772%
+    Local l_list%, l_index%, jfirst_N69787%
     l_list = p_list
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N69772 = 1
+    jfirst_N69787 = 1
     Repeat
-        If (Not jfirst_N69772) Then
+        If (Not jfirst_N69787) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N69772 = 0
+        jfirst_N69787 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

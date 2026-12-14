@@ -20,7 +20,7 @@ Function AnimationDamageFloaters__initFields%(this%)
     Return 0
 End Function
 Function AnimationDamageFloaters__init_4%(this%, p_layerInterface%, p_animationInterfaceArray%, p_dx%, p_dy%)
-    Local l_layerInterface%, l_animationInterfaceArray%, l_dx%, l_dy%, l_index%, jfirst_N71420%
+    Local l_layerInterface%, l_animationInterfaceArray%, l_dx%, l_dy%, l_index%, jfirst_N71435%
     l_layerInterface = p_layerInterface
     l_animationInterfaceArray = p_animationInterfaceArray
     l_dx = p_dx
@@ -32,12 +32,12 @@ Function AnimationDamageFloaters__init_4%(this%, p_layerInterface%, p_animationI
     AnimationDamageFloaters__initFields(this)
     AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     l_index = (jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1)
-    jfirst_N71420 = 1
+    jfirst_N71435 = 1
     Repeat
-        If (Not jfirst_N71420) Then
+        If (Not jfirst_N71435) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N71420 = 0
+        jfirst_N71435 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -89,7 +89,7 @@ Function AnimationDamageFloaters__m_add_1__pI%(this%, p_damage%)
     Return 0
 End Function
 Function AnimationDamageFloaters__m_paint_1__pO%(this%, p_graphics%)
-    Local l_graphics%, l_viewPosition%, l_x%, l_y%, l_index%, jfirst_N72148%, l_animationInterface%
+    Local l_graphics%, l_viewPosition%, l_x%, l_y%, l_index%, jfirst_N72163%, l_animationInterface%
     Local l_delta%, jt_0%, l_e%, l_commonStrings%, l_canvasStrings%
     l_graphics = p_graphics
     Repeat
@@ -106,12 +106,12 @@ Function AnimationDamageFloaters__m_paint_1__pO%(this%, p_graphics%)
             Exit
         EndIf
         l_index = 0
-        jfirst_N72148 = 1
+        jfirst_N72163 = 1
         Repeat
-            If (Not jfirst_N72148) Then
+            If (Not jfirst_N72163) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N72148 = 0
+            jfirst_N72163 = 0
             If (Not (l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))) Then
                 Exit
             EndIf

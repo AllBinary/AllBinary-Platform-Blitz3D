@@ -37,7 +37,7 @@ End Function
 Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI%(this%, p_allBinaryLayerManager%, p_layerInterface%, p_startIndex%)
     Local l_allBinaryLayerManager%, l_layerInterface%, l_startIndex%, l_collidableInterfaceCompositeInterface%
     Local l_collidableBase%, l_layerManager%, l_size%, l_collidableInterfaceCompositeInterface2%
-    Local l_collidableBase2%, l_index%, jfirst_N70569%, jt_0%
+    Local l_collidableBase2%, l_index%, jfirst_N70584%, jt_0%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_startIndex = p_startIndex
@@ -58,12 +58,12 @@ Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
         l_collidableInterfaceCompositeInterface2 = 0
         l_collidableBase2 = 0
         l_index = (l_startIndex + 1)
-        jfirst_N70569 = 1
+        jfirst_N70584 = 1
         Repeat
-            If (Not jfirst_N70569) Then
+            If (Not jfirst_N70584) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N70569 = 0
+            jfirst_N70584 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

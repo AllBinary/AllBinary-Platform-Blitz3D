@@ -94,19 +94,19 @@ Function Waypoint__m_setAllBinaryGameLayerManager_1__pO%(this%, p_allBinaryGameL
     Return 0
 End Function
 Function Waypoint__m_releaseCachedPaths_0%(this%)
-    Local l_columnIndex%, jfirst_N80662%, l_rowIndex%, jfirst_N80670%, l_pathsList%
+    Local l_columnIndex%, jfirst_N80677%, l_rowIndex%, jfirst_N80685%, l_pathsList%
     l_columnIndex = jr_alen(Waypoint__uget_paths(this))
-    jfirst_N80662 = 1
+    jfirst_N80677 = 1
     Repeat
-        jfirst_N80662 = 0
+        jfirst_N80677 = 0
         l_columnIndex = l_columnIndex - 1
         If (Not (l_columnIndex >= 0)) Then
             Exit
         EndIf
         l_rowIndex = jr_alen(Waypoint__uget_paths(this))
-        jfirst_N80670 = 1
+        jfirst_N80685 = 1
         Repeat
-            jfirst_N80670 = 0
+            jfirst_N80685 = 0
             l_rowIndex = l_rowIndex - 1
             If (Not (l_rowIndex >= 0)) Then
                 Exit
@@ -161,7 +161,7 @@ Function Waypoint__m_getPathsListRunnable_1__pO%(this%, p_geographicMapCellPosit
     Return 0
 End Function
 Function Waypoint__m_getEndGeographicMapCellPosition_1__pO%(this%, p_startGeographicMapCellPosition%)
-    Local l_startGeographicMapCellPosition%, l_endGeographicMapCellPosition%, l_index%, jfirst_N81540%
+    Local l_startGeographicMapCellPosition%, l_endGeographicMapCellPosition%, l_index%, jfirst_N81555%
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition
     l_endGeographicMapCellPosition = jm_getRandom_1__hO(Waypoint__uget_basicArrayListUtil(this), Waypoint__uget_endList(this))
     If (jexc <> 0) Then
@@ -169,12 +169,12 @@ Function Waypoint__m_getEndGeographicMapCellPosition_1__pO%(this%, p_startGeogra
     EndIf
     If (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) Then
         l_index = (jm_size_0(Waypoint__uget_endList(this)) - 1)
-        jfirst_N81540 = 1
+        jfirst_N81555 = 1
         Repeat
-            If (Not jfirst_N81540) Then
+            If (Not jfirst_N81555) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N81540 = 0
+            jfirst_N81555 = 0
             If (Not (l_index >= 0)) Then
                 Exit
             EndIf
@@ -288,19 +288,19 @@ Function Waypoint__m_onBuildingEvent_1__pO%(this%, p_event%)
     Return 0
 End Function
 Function Waypoint__m_clearPaths_0%(this%)
-    Local l_columnIndex%, jfirst_N83161%, l_rowIndex%, jfirst_N83169%
+    Local l_columnIndex%, jfirst_N83176%, l_rowIndex%, jfirst_N83184%
     l_columnIndex = jr_alen(Waypoint__uget_paths(this))
-    jfirst_N83161 = 1
+    jfirst_N83176 = 1
     Repeat
-        jfirst_N83161 = 0
+        jfirst_N83176 = 0
         l_columnIndex = l_columnIndex - 1
         If (Not (l_columnIndex >= 0)) Then
             Exit
         EndIf
         l_rowIndex = jr_alen(Waypoint__uget_paths(this))
-        jfirst_N83169 = 1
+        jfirst_N83184 = 1
         Repeat
-            jfirst_N83169 = 0
+            jfirst_N83184 = 0
             l_rowIndex = l_rowIndex - 1
             If (Not (l_rowIndex >= 0)) Then
                 Exit

@@ -133,15 +133,15 @@ Function SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO%(this%, p_rtsLayer
     Return 0
 End Function
 Function SelectedRTSLayersPlayerGameInput__m_upgrade_0%(this%)
-    Local l_anyChanged%, l_index%, jfirst_N90781%, l_rtsLayer%, l_capital%, l_upgradeCost%, l_rtsPlayerGameInput%
+    Local l_anyChanged%, l_index%, jfirst_N90874%, l_rtsLayer%, l_capital%, l_upgradeCost%, l_rtsPlayerGameInput%
     l_anyChanged = 0
     l_index = (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)
-    jfirst_N90781 = 1
+    jfirst_N90874 = 1
     Repeat
-        If (Not jfirst_N90781) Then
+        If (Not jfirst_N90874) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N90781 = 0
+        jfirst_N90874 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -209,13 +209,13 @@ Function SelectedRTSLayersPlayerGameInput__m_upgrade_0%(this%)
     Return 0
 End Function
 Function SelectedRTSLayersPlayerGameInput__m_downgrade_0%(this%)
-    Local l_anyChanged%, l_index%, jfirst_N91596%, l_rtsLayer%, l_downgradeCost%, l_capital%
+    Local l_anyChanged%, l_index%, jfirst_N91689%, l_rtsLayer%, l_downgradeCost%, l_capital%
     Local l_rtsPlayerGameInput%
     l_anyChanged = 0
     l_index = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this))
-    jfirst_N91596 = 1
+    jfirst_N91689 = 1
     Repeat
-        jfirst_N91596 = 0
+        jfirst_N91689 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -299,7 +299,7 @@ Function SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI%(this%, p_key
     Return 0
 End Function
 Function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO%(this%, p_layerManager%)
-    Local l_layerManager%, l_size%, l_key%, l_index%, jfirst_N92598%, l_gameKeyEvent%, jt_0%
+    Local l_layerManager%, l_size%, l_key%, l_index%, jfirst_N92691%, l_gameKeyEvent%, jt_0%
     Local l_e%
     l_layerManager = p_layerManager
     Repeat
@@ -309,12 +309,12 @@ Function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO%(this%, p_layerM
         EndIf
         l_key = 0
         l_index = 0
-        jfirst_N92598 = 1
+        jfirst_N92691 = 1
         Repeat
-            If (Not jfirst_N92598) Then
+            If (Not jfirst_N92691) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N92598 = 0
+            jfirst_N92691 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -467,7 +467,7 @@ Function SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0%(this%)
     Return 0
 End Function
 Function SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0%(this%)
-    Local l_stringBuffer%, l_index%, jfirst_N94374%, l_rtsLayer%
+    Local l_stringBuffer%, l_index%, jfirst_N94467%, l_rtsLayer%
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
         Return 0
@@ -485,12 +485,12 @@ Function SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0%(this%)
         Return 0
     EndIf
     l_index = (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)
-    jfirst_N94374 = 1
+    jfirst_N94467 = 1
     Repeat
-        If (Not jfirst_N94374) Then
+        If (Not jfirst_N94467) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N94374 = 0
+        jfirst_N94467 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -510,7 +510,7 @@ Function SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0%(this%)
     Return 0
 End Function
 Function SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0%(this%)
-    Local l_stringBuffer%, l_index%, jfirst_N94746%, l_rtsLayer%
+    Local l_stringBuffer%, l_index%, jfirst_N94839%, l_rtsLayer%
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
         Return 0
@@ -528,12 +528,12 @@ Function SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0%(this%)
         Return 0
     EndIf
     l_index = (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)
-    jfirst_N94746 = 1
+    jfirst_N94839 = 1
     Repeat
-        If (Not jfirst_N94746) Then
+        If (Not jfirst_N94839) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N94746 = 0
+        jfirst_N94839 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -557,14 +557,14 @@ Function SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0%(this%)
     Return 0
 End Function
 Function SelectedRTSLayersPlayerGameInput__m_deselectAll_0%(this%)
-    Local l_index%, jfirst_N94977%, l_rtsLayer%
+    Local l_index%, jfirst_N95070%, l_rtsLayer%
     l_index = (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)
-    jfirst_N94977 = 1
+    jfirst_N95070 = 1
     Repeat
-        If (Not jfirst_N94977) Then
+        If (Not jfirst_N95070) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N94977 = 0
+        jfirst_N95070 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

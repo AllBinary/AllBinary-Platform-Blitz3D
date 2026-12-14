@@ -99,7 +99,7 @@ Function TouchButtonRecognizer__m_processRelease_2__pOI%(this%, p_touchButtonInp
 End Function
 Function TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII%(this%, p_x%, p_y%, p_deviceId%)
     Local l_x%, l_y%, l_deviceId%, l_touchButtonInput%, l_list%, l_rectangle%, l_point%, l_touchButton%
-    Local l_index%, jfirst_N70813%
+    Local l_index%, jfirst_N70825%
     l_x = p_x
     l_y = p_y
     l_deviceId = p_deviceId
@@ -123,12 +123,12 @@ Function TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII%(this%, p_x%, 
         l_point = 0
         l_touchButton = 0
         l_index = (jm_size_0(l_list) - 1)
-        jfirst_N70813 = 1
+        jfirst_N70825 = 1
         Repeat
-            If (Not jfirst_N70813) Then
+            If (Not jfirst_N70825) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N70813 = 0
+            jfirst_N70825 = 0
             If (Not (l_index >= 0)) Then
                 Exit
             EndIf
@@ -166,7 +166,7 @@ Function TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII%(this%, p_x%, 
 End Function
 Function TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII%(this%, p_x%, p_y%, p_deviceId%)
     Local l_x%, l_y%, l_deviceId%, l_list%, l_rectangle%, l_point%, l_touchButton%, l_touchButtonInput%
-    Local l_gameKeyEvent%, l_index%, jfirst_N71611%
+    Local l_gameKeyEvent%, l_index%, jfirst_N71623%
     l_x = p_x
     l_y = p_y
     l_deviceId = p_deviceId
@@ -180,12 +180,12 @@ Function TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII%(this%, p_x%, p_
     l_touchButtonInput = 0
     l_gameKeyEvent = 0
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N71611 = 1
+    jfirst_N71623 = 1
     Repeat
-        If (Not jfirst_N71611) Then
+        If (Not jfirst_N71623) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N71611 = 0
+        jfirst_N71623 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

@@ -55,18 +55,18 @@ Function TopViewCharacterBehavior__m_terrainMove_4__pOAII%(this%, p_layer%, p_ge
 End Function
 Function TopViewCharacterBehavior__m_hasSolidBlock_2__pAA%(this%, p_geographicMapInterfaceArray%, p_geographicMapCellTypeArray%)
     Local l_geographicMapInterfaceArray%, l_geographicMapCellTypeArray%, l_size%, l_basicTopViewGeographicMapCellTypeFactory%
-    Local l_index%, jfirst_N70375%
+    Local l_index%, jfirst_N70390%
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
     l_size = jr_alen(l_geographicMapInterfaceArray)
     l_basicTopViewGeographicMapCellTypeFactory = 0
     l_index = 0
-    jfirst_N70375 = 1
+    jfirst_N70390 = 1
     Repeat
-        If (Not jfirst_N70375) Then
+        If (Not jfirst_N70390) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70375 = 0
+        jfirst_N70390 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

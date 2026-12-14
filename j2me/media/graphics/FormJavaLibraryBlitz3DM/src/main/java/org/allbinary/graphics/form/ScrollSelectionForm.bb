@@ -357,7 +357,7 @@ Function ScrollSelectionForm__m_getSelectedItem_1__pO%(this%, p_point%)
     Return 0
 End Function
 Function ScrollSelectionForm__m_getItemIndex_1__pO%(this%, p_item%)
-    Local l_item%, l_nextItem%, l_size%, l_index%, jfirst_N84409%
+    Local l_item%, l_nextItem%, l_size%, l_index%, jfirst_N84507%
     l_item = p_item
     l_nextItem = 0
     l_size = jm_size_0(this)
@@ -365,12 +365,12 @@ Function ScrollSelectionForm__m_getItemIndex_1__pO%(this%, p_item%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N84409 = 1
+    jfirst_N84507 = 1
     Repeat
-        If (Not jfirst_N84409) Then
+        If (Not jfirst_N84507) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N84409 = 0
+        jfirst_N84507 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -396,7 +396,7 @@ Function ScrollSelectionForm__m_getStartIndex_0%(this%)
 End Function
 Function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO%(this%, p_point%)
     Local l_point%, l_start%, l_size%, l_dx%, l_dy%, l_formTypeFactory%, l_commonLabels%, l_stringBuffer%
-    Local l_item%, l_width%, l_height%, l_diffX%, l_index%, jfirst_N85371%
+    Local l_item%, l_width%, l_height%, l_diffX%, l_index%, jfirst_N85469%
     l_point = p_point
     l_start = jm_getStartIndex_0(this)
     If (jexc <> 0) Then
@@ -455,12 +455,12 @@ Function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO%(this%, p_point%)
     l_height = 0
     l_diffX = 0
     l_index = l_start
-    jfirst_N85371 = 1
+    jfirst_N85469 = 1
     Repeat
-        If (Not jfirst_N85371) Then
+        If (Not jfirst_N85469) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N85371 = 0
+        jfirst_N85469 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

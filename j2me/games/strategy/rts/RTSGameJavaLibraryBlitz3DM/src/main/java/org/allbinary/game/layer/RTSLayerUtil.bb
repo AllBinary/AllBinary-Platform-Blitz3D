@@ -88,7 +88,7 @@ Function RTSLayerUtil__m_createWeaponProperties_3__pOII%(this%, p_weaponProperti
     Return 0
 End Function
 Function RTSLayerUtil__m_downgrade_1__pO%(this%, p_rtsLayer%)
-    Local l_rtsLayer%, l_partInterfaceArray%, l_size%, l_partInterface%, l_index%, jfirst_N80758%
+    Local l_rtsLayer%, l_partInterfaceArray%, l_size%, l_partInterface%, l_index%, jfirst_N80816%
     l_rtsLayer = p_rtsLayer
     jm_setLevel_1__hI(l_rtsLayer, (jm_getLevel_0(l_rtsLayer) - 1))
     If (jexc <> 0) Then
@@ -101,9 +101,9 @@ Function RTSLayerUtil__m_downgrade_1__pO%(this%, p_rtsLayer%)
     l_size = jr_alen(l_partInterfaceArray)
     l_partInterface = 0
     l_index = l_size
-    jfirst_N80758 = 1
+    jfirst_N80816 = 1
     Repeat
-        jfirst_N80758 = 0
+        jfirst_N80816 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -128,7 +128,7 @@ Function RTSLayerUtil__m_downgrade_1__pO%(this%, p_rtsLayer%)
     Return 0
 End Function
 Function RTSLayerUtil__m_upgrade_1__pO%(this%, p_rtsLayer%)
-    Local l_rtsLayer%, l_partInterfaceArray%, l_size%, l_partInterface%, l_index%, jfirst_N81212%
+    Local l_rtsLayer%, l_partInterfaceArray%, l_size%, l_partInterface%, l_index%, jfirst_N81270%
     l_rtsLayer = p_rtsLayer
     jm_setLevel_1__hI(l_rtsLayer, (jm_getLevel_0(l_rtsLayer) + 1))
     If (jexc <> 0) Then
@@ -141,9 +141,9 @@ Function RTSLayerUtil__m_upgrade_1__pO%(this%, p_rtsLayer%)
     l_size = jr_alen(l_partInterfaceArray)
     l_partInterface = 0
     l_index = l_size
-    jfirst_N81212 = 1
+    jfirst_N81270 = 1
     Repeat
-        jfirst_N81212 = 0
+        jfirst_N81270 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -191,7 +191,7 @@ Function RTSLayerUtil__m_getWeaponPropertiesCost_1__pO%(this%, p_weaponPropertie
 End Function
 Function RTSLayerUtil__m_getCost_1__pO%(this%, p_rtsLayer%)
     Local l_rtsLayer%, l_total%, l_partInterfaceArray%, l_size%, l_partInterface%, l_weaponProperties%
-    Local l_index%, jfirst_N82102%
+    Local l_index%, jfirst_N82160%
     l_rtsLayer = p_rtsLayer
     l_total = 0
     l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -202,12 +202,12 @@ Function RTSLayerUtil__m_getCost_1__pO%(this%, p_rtsLayer%)
     l_partInterface = 0
     l_weaponProperties = 0
     l_index = (l_size - 1)
-    jfirst_N82102 = 1
+    jfirst_N82160 = 1
     Repeat
-        If (Not jfirst_N82102) Then
+        If (Not jfirst_N82160) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N82102 = 0
+        jfirst_N82160 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -233,7 +233,7 @@ Function RTSLayerUtil__m_getCost_1__pO%(this%, p_rtsLayer%)
 End Function
 Function RTSLayerUtil__m_getDowngradeCost_1__pO%(this%, p_rtsLayer%)
     Local l_rtsLayer%, l_partInterfaceArray%, l_size%, l_downgradeCost%, l_partInterface%, l_weaponProperties%
-    Local l_downgradeWeaponCost%, l_currentWeaponCost%, l_index%, jfirst_N82592%
+    Local l_downgradeWeaponCost%, l_currentWeaponCost%, l_index%, jfirst_N82650%
     l_rtsLayer = p_rtsLayer
     l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer)
     If (jexc <> 0) Then
@@ -246,12 +246,12 @@ Function RTSLayerUtil__m_getDowngradeCost_1__pO%(this%, p_rtsLayer%)
     l_downgradeWeaponCost = 0
     l_currentWeaponCost = 0
     l_index = (l_size - 1)
-    jfirst_N82592 = 1
+    jfirst_N82650 = 1
     Repeat
-        If (Not jfirst_N82592) Then
+        If (Not jfirst_N82650) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N82592 = 0
+        jfirst_N82650 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -287,7 +287,7 @@ Function RTSLayerUtil__m_getDowngradeCost_1__pO%(this%, p_rtsLayer%)
 End Function
 Function RTSLayerUtil__m_getUpgradeCost_1__pO%(this%, p_rtsLayer%)
     Local l_rtsLayer%, l_upgradeCost%, l_partInterfaceArray%, l_size%, l_partInterface%, l_weaponProperties%
-    Local l_upgradedWeaponCost%, l_currentWeaponCost%, l_index%, jfirst_N83355%
+    Local l_upgradedWeaponCost%, l_currentWeaponCost%, l_index%, jfirst_N83413%
     l_rtsLayer = p_rtsLayer
     l_upgradeCost = 0
     l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -300,12 +300,12 @@ Function RTSLayerUtil__m_getUpgradeCost_1__pO%(this%, p_rtsLayer%)
     l_upgradedWeaponCost = 0
     l_currentWeaponCost = 0
     l_index = (l_size - 1)
-    jfirst_N83355 = 1
+    jfirst_N83413 = 1
     Repeat
-        If (Not jfirst_N83355) Then
+        If (Not jfirst_N83413) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N83355 = 0
+        jfirst_N83413 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -339,16 +339,16 @@ Function RTSLayerUtil__m_getUpgradeCost_1__pO%(this%, p_rtsLayer%)
     Return 0
 End Function
 Function RTSLayerUtil__m_destroyAndClear_1__pO%(this%, p_list%)
-    Local l_list%, l_rtsLayer%, l_index%, jfirst_N83874%
+    Local l_list%, l_rtsLayer%, l_index%, jfirst_N83932%
     l_list = p_list
     l_rtsLayer = 0
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N83874 = 1
+    jfirst_N83932 = 1
     Repeat
-        If (Not jfirst_N83874) Then
+        If (Not jfirst_N83932) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N83874 = 0
+        jfirst_N83932 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

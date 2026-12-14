@@ -69,7 +69,7 @@ Function CustomMapGenerator__new_1%(p_raceTrackGeographicMap%)
     Return 0
 End Function
 Function CustomMapGenerator__m_copyMapIntoCustomMap_0%(this%)
-    Local l_mapArray%, l_startIndex2%, l_index%, jfirst_N77438%, l_index2%, jfirst_N77446%
+    Local l_mapArray%, l_startIndex2%, l_index%, jfirst_N77453%, l_index2%, jfirst_N77461%
     l_mapArray = jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this)))
     If (jexc <> 0) Then
         Return 0
@@ -79,22 +79,22 @@ Function CustomMapGenerator__m_copyMapIntoCustomMap_0%(this%)
         Return 0
     EndIf
     l_index = (jr_alen(l_mapArray) - 1)
-    jfirst_N77438 = 1
+    jfirst_N77453 = 1
     Repeat
-        If (Not jfirst_N77438) Then
+        If (Not jfirst_N77453) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N77438 = 0
+        jfirst_N77453 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
         l_index2 = l_startIndex2
-        jfirst_N77446 = 1
+        jfirst_N77461 = 1
         Repeat
-            If (Not jfirst_N77446) Then
+            If (Not jfirst_N77461) Then
                 l_index2 = (l_index2 - 1)
             EndIf
-            jfirst_N77446 = 0
+            jfirst_N77461 = 0
             If (Not (l_index2 >= 0)) Then
                 Exit
             EndIf

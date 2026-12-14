@@ -54,7 +54,7 @@ Function ChoiceGroupImageUtil__s_getInstance_0%()
 End Function
 Function ChoiceGroupImageUtil__m_init_0%(this%)
     Local l_features%, l_choiceGroupFactory%, l_imageArray%, l_preResourceImageUtil%, l_size%
-    Local l_index%, jfirst_N71876%
+    Local l_index%, jfirst_N71903%
     l_features = Features__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -74,12 +74,12 @@ Function ChoiceGroupImageUtil__m_init_0%(this%)
         EndIf
         l_size = jr_alen(l_imageArray)
         l_index = 0
-        jfirst_N71876 = 1
+        jfirst_N71903 = 1
         Repeat
-            If (Not jfirst_N71876) Then
+            If (Not jfirst_N71903) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N71876 = 0
+            jfirst_N71903 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -101,7 +101,7 @@ Function ChoiceGroupImageUtil__m_init_0%(this%)
 End Function
 Function ChoiceGroupImageUtil__m_update_1__pO%(this%, p_gl%)
     Local l_gl%, l_features%, l_choiceGroupFactory%, l_imageArray%, l_preResourceImageUtil%
-    Local l_size%, l_index%, jfirst_N72379%
+    Local l_size%, l_index%, jfirst_N72406%
     l_gl = p_gl
     l_features = Features__s_getInstance_0()
     If (jexc <> 0) Then
@@ -122,12 +122,12 @@ Function ChoiceGroupImageUtil__m_update_1__pO%(this%, p_gl%)
         EndIf
         l_size = jr_alen(l_imageArray)
         l_index = 0
-        jfirst_N72379 = 1
+        jfirst_N72406 = 1
         Repeat
-            If (Not jfirst_N72379) Then
+            If (Not jfirst_N72406) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N72379 = 0
+            jfirst_N72406 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -149,7 +149,7 @@ Function ChoiceGroupImageUtil__m_update_1__pO%(this%, p_gl%)
 End Function
 Function ChoiceGroupImageUtil__m_update_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_features%, l_choiceGroupFactory%, l_imageArray%, l_preResourceImageUtil%
-    Local l_size%, l_index%, jfirst_N72885%
+    Local l_size%, l_index%, jfirst_N72912%
     l_graphics = p_graphics
     l_features = Features__s_getInstance_0()
     If (jexc <> 0) Then
@@ -170,12 +170,12 @@ Function ChoiceGroupImageUtil__m_update_1__pO%(this%, p_graphics%)
         EndIf
         l_size = jr_alen(l_imageArray)
         l_index = 0
-        jfirst_N72885 = 1
+        jfirst_N72912 = 1
         Repeat
-            If (Not jfirst_N72885) Then
+            If (Not jfirst_N72912) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N72885 = 0
+            jfirst_N72912 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

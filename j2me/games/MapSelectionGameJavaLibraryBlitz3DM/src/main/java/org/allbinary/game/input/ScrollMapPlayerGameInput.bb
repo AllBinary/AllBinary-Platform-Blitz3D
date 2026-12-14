@@ -288,7 +288,7 @@ Function ScrollMapPlayerGameInput__m_processInputKey_1__pI%(this%, p_key%)
     Return 0
 End Function
 Function ScrollMapPlayerGameInput__m_processInput_1__pO%(this%, p_layerManager%)
-    Local l_layerManager%, l_size%, l_key%, l_index%, jfirst_N81940%, l_gameKeyEvent%, jt_0%
+    Local l_layerManager%, l_size%, l_key%, l_index%, jfirst_N82018%, l_gameKeyEvent%, jt_0%
     Local l_e%
     l_layerManager = p_layerManager
     Repeat
@@ -298,12 +298,12 @@ Function ScrollMapPlayerGameInput__m_processInput_1__pO%(this%, p_layerManager%)
         EndIf
         l_key = 0
         l_index = 0
-        jfirst_N81940 = 1
+        jfirst_N82018 = 1
         Repeat
-            If (Not jfirst_N81940) Then
+            If (Not jfirst_N82018) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N81940 = 0
+            jfirst_N82018 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

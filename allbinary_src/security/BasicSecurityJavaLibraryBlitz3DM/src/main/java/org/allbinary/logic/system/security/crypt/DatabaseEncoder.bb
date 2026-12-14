@@ -35,7 +35,7 @@ Function DatabaseEncoder__new_0%()
     Return 0
 End Function
 Function DatabaseEncoder__s_encode_1__pA%(p_value%)
-    Local l_value%, l_array%, l_stringBuffer%, l_index%, jfirst_N67942%, jt_0%, l_e%, l_commonStrings%
+    Local l_value%, l_array%, l_stringBuffer%, l_index%, jfirst_N69125%, jt_0%, l_e%, l_commonStrings%
     DatabaseEncoder__clinit()
     l_value = p_value
     Repeat
@@ -45,12 +45,12 @@ Function DatabaseEncoder__s_encode_1__pA%(p_value%)
             Exit
         EndIf
         l_index = 0
-        jfirst_N67942 = 1
+        jfirst_N69125 = 1
         Repeat
-            If (Not jfirst_N67942) Then
+            If (Not jfirst_N69125) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N67942 = 0
+            jfirst_N69125 = 0
             If (Not (l_index < jr_alen(l_array))) Then
                 Exit
             EndIf
@@ -95,7 +95,7 @@ Function DatabaseEncoder__s_encode_1__pA%(p_value%)
     Return 0
 End Function
 Function DatabaseEncoder__s_decode_1__pS%(p_value%)
-    Local l_value%, l_tokenizer%, l_vector%, l_size%, l_decode%, l_byteOfData%, l_index%, jfirst_N68725%
+    Local l_value%, l_tokenizer%, l_vector%, l_size%, l_decode%, l_byteOfData%, l_index%, jfirst_N69908%
     Local jt_0%, l_e%, l_commonStrings%
     DatabaseEncoder__clinit()
     l_value = p_value
@@ -118,12 +118,12 @@ Function DatabaseEncoder__s_decode_1__pS%(p_value%)
         EndIf
         l_byteOfData = 0
         l_index = 0
-        jfirst_N68725 = 1
+        jfirst_N69908 = 1
         Repeat
-            If (Not jfirst_N68725) Then
+            If (Not jfirst_N69908) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N68725 = 0
+            jfirst_N69908 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

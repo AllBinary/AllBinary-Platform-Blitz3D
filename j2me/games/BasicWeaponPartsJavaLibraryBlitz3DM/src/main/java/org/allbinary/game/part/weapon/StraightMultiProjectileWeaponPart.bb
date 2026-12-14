@@ -62,7 +62,7 @@ End Function
 Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO%(this%, p_allbinaryLayerManager%, p_angle%, p_otherAngle%, p_weaponProperties%, p_scoreableInterface%)
     Local l_allbinaryLayerManager%, l_angle%, l_otherAngle%, l_weaponProperties%, l_scoreableInterface%
     Local l_sourceLayerInterface%, l_reducedWidth%, l_halfWidth%, l_x%, l_y%, l_sine%, l_beamX%
-    Local l_cosine%, l_beamY%, l_weaponLayer%, l_increment%, l_next%, l_index%, jfirst_N74354%
+    Local l_cosine%, l_beamY%, l_weaponLayer%, l_increment%, l_next%, l_index%, jfirst_N74369%
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -93,12 +93,12 @@ Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO%(this%, p_a
     l_increment = jidiv(l_reducedWidth, ((StraightMultiProjectileWeaponPart__uget_total(this) - 1)))
     l_next = (0 - l_halfWidth)
     l_index = 0
-    jfirst_N74354 = 1
+    jfirst_N74369 = 1
     Repeat
-        If (Not jfirst_N74354) Then
+        If (Not jfirst_N74369) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N74354 = 0
+        jfirst_N74369 = 0
         If (Not (l_index < StraightMultiProjectileWeaponPart__uget_total(this))) Then
             Exit
         EndIf

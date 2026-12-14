@@ -66,7 +66,7 @@ Function BasicRandomAI__new_4%(p_ownerLayerInterface%, p_gameInput%, p_inputProb
 End Function
 Function BasicRandomAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
     Local l_allBinaryLayerManager%, l_repeat%, l_repeatLikelyhoodIntegerArray%, jt_0%, l_likelyhoodIntegerArray%
-    Local l_size%, l_likelyhoodIntegerKeyArray%, l_index%, jfirst_N78216%, l_key%, jt_1%, jt_2%
+    Local l_size%, l_likelyhoodIntegerKeyArray%, l_index%, jfirst_N78309%, l_key%, jt_1%, jt_2%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     If (jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) <> 0) Then
         BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))))
@@ -97,12 +97,12 @@ Function BasicRandomAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
             l_size = jr_alen(BasicRandomAI__uget_keyArray(this))
             l_likelyhoodIntegerKeyArray = 0
             l_index = 0
-            jfirst_N78216 = 1
+            jfirst_N78309 = 1
             Repeat
-                If (Not jfirst_N78216) Then
+                If (Not jfirst_N78309) Then
                     l_index = (l_index + 1)
                 EndIf
-                jfirst_N78216 = 0
+                jfirst_N78309 = 0
                 If (Not (l_index < l_size)) Then
                     Exit
                 EndIf

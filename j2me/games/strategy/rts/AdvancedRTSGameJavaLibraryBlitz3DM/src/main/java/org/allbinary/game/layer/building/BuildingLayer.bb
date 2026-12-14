@@ -383,7 +383,7 @@ End Function
 Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0%(this%)
     Local l_occupyList%, l_surroundList%, l_NO_DIRECTION%, l_geographicMapDirectionUtil%, l_pathsList%
     Local l_occupyGeographicMapCellPosition%, l_surroundGeographicMapCellPosition%, l_list%
-    Local l_index2%, jfirst_N90315%, l_index%, jfirst_N90408%
+    Local l_index2%, jfirst_N91561%, l_index%, jfirst_N91654%
     l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this))
     If (jexc <> 0) Then
         Return 0
@@ -405,12 +405,12 @@ Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0%(this%)
     l_surroundGeographicMapCellPosition = 0
     l_list = 0
     l_index2 = (jm_size_0(l_occupyList) - 1)
-    jfirst_N90315 = 1
+    jfirst_N91561 = 1
     Repeat
-        If (Not jfirst_N90315) Then
+        If (Not jfirst_N91561) Then
             l_index2 = (l_index2 - 1)
         EndIf
-        jfirst_N90315 = 0
+        jfirst_N91561 = 0
         If (Not (l_index2 >= 0)) Then
             Exit
         EndIf
@@ -423,12 +423,12 @@ Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0%(this%)
             Exit
         EndIf
         l_index = (jm_size_0(l_surroundList) - 1)
-        jfirst_N90408 = 1
+        jfirst_N91654 = 1
         Repeat
-            If (Not jfirst_N90408) Then
+            If (Not jfirst_N91654) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N90408 = 0
+            jfirst_N91654 = 0
             If (Not (l_index >= 0)) Then
                 Exit
             EndIf

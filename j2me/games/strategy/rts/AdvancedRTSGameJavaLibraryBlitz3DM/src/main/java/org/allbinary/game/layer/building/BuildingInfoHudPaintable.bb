@@ -256,7 +256,7 @@ Function BuildingInfoHudPaintable__m_setRtsLayer_1__pO%(this%, p_rtsLayer%)
     Return 0
     Return 0
 End Function
-; jclass BuildingNumberHud extends SelectionHudPaintable
+; jclass BuildingNumberHud extends NumberStringHud
 ; jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 ; jouter BuildingNumberHud BuildingInfoHudPaintable
 Global BuildingNumberHud__sinit% = 0
@@ -265,7 +265,7 @@ Function BuildingNumberHud__clinit%()
         Return 0
     EndIf
     BuildingNumberHud__sinit = 1
-    SelectionHudPaintable__clinit()
+    NumberStringHud__clinit()
     Return 0
     Return 0
 End Function
@@ -273,7 +273,7 @@ Function BuildingNumberHud__initFields%(this%)
     Return 0
     Return 0
 End Function
-Function BuildingInfoHudPaintable__init_9%(this%, p_label%, p_maximum%, p_basicHudFactory%, p_basicColor%, p_baseTextX%, p_baseY%, p_row%, p_prefixLength%, p_positionBeforeMeasurement%)
+Function BuildingNumberHud__init_9%(this%, p_label%, p_maximum%, p_basicHudFactory%, p_basicColor%, p_baseTextX%, p_baseY%, p_row%, p_prefixLength%, p_positionBeforeMeasurement%)
     Local l_label%, l_maximum%, l_basicHudFactory%, l_basicColor%, l_baseTextX%, l_baseY%, l_row%
     Local l_prefixLength%, l_positionBeforeMeasurement%
     l_label = p_label
@@ -285,35 +285,35 @@ Function BuildingInfoHudPaintable__init_9%(this%, p_label%, p_maximum%, p_basicH
     l_row = p_row
     l_prefixLength = p_prefixLength
     l_positionBeforeMeasurement = p_positionBeforeMeasurement
-    SelectionHudPaintable__init_6(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor)
+    NumberStringHud__init_6(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BuildingInfoHudPaintable__initFields(this)
-    BuildingInfoHudPaintable__uset_baseTextX(this, l_baseTextX)
-    BuildingInfoHudPaintable__uset_baseY(this, l_baseY)
-    BuildingInfoHudPaintable__uset_row(this, l_row)
-    BuildingInfoHudPaintable__uset_prefixLength(this, l_prefixLength)
-    BuildingInfoHudPaintable__uset_positionBeforeMeasurement(this, l_positionBeforeMeasurement)
+    BuildingNumberHud__initFields(this)
+    BuildingNumberHud__uset_baseTextX(this, l_baseTextX)
+    BuildingNumberHud__uset_baseY(this, l_baseY)
+    BuildingNumberHud__uset_row(this, l_row)
+    BuildingNumberHud__uset_prefixLength(this, l_prefixLength)
+    BuildingNumberHud__uset_positionBeforeMeasurement(this, l_positionBeforeMeasurement)
     Return 0
     Return 0
 End Function
-Function BuildingInfoHudPaintable__new_9%(p_label%, p_maximum%, p_basicHudFactory%, p_basicColor%, p_baseTextX%, p_baseY%, p_row%, p_prefixLength%, p_positionBeforeMeasurement%)
+Function BuildingNumberHud__new_9%(p_label%, p_maximum%, p_basicHudFactory%, p_basicColor%, p_baseTextX%, p_baseY%, p_row%, p_prefixLength%, p_positionBeforeMeasurement%)
     Local this%
-    BuildingInfoHudPaintable__clinit()
-    this = jnew(jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable)
-    BuildingInfoHudPaintable__init_9(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement)
+    BuildingNumberHud__clinit()
+    this = jnew(jcid_BuildingNumberHud, jsize_BuildingNumberHud)
+    BuildingNumberHud__init_9(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement)
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return this
     Return 0
 End Function
-Function BuildingInfoHudPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%)
+Function BuildingNumberHud__m_updateMeasurement_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_font%
     l_graphics = p_graphics
-    If (BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this) = 0) Then
-        SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    If (BuildingNumberHud__uget_positionBeforeMeasurement(this) = 0) Then
+        NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -322,16 +322,16 @@ Function BuildingInfoHudPaintable__m_updateMeasurement_1__pO%(this%, p_graphics%
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BuildingInfoHudPaintable__uset_updateMaxWidth(this, (BuildingInfoHudPaintable__uget_baseTextX(this) + (BuildingInfoHudPaintable__uget_prefixLength(this) * jm_getHeight_0(l_font))))
+    BuildingNumberHud__uset_updateMaxWidth(this, (BuildingNumberHud__uget_baseTextX(this) + (BuildingNumberHud__uget_prefixLength(this) * jm_getHeight_0(l_font))))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    BuildingInfoHudPaintable__uset_updateMaxHeight(this, (BuildingInfoHudPaintable__uget_baseY(this) + (BuildingInfoHudPaintable__uget_row(this) * jm_getHeight_0(l_font))))
+    BuildingNumberHud__uset_updateMaxHeight(this, (BuildingNumberHud__uget_baseY(this) + (BuildingNumberHud__uget_row(this) * jm_getHeight_0(l_font))))
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this) <> 0) Then
-        SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    If (BuildingNumberHud__uget_positionBeforeMeasurement(this) <> 0) Then
+        NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
         If (jexc <> 0) Then
             Return 0
         EndIf

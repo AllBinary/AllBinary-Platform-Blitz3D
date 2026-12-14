@@ -20,7 +20,7 @@ Function BasicTopViewGeographicMapCellTypeFactory__init_2%(this%, p_tileTypeToTi
     Local l_geographicMapCellTypeFactory%, l_geographicMapCellTypeArray%, l_type%, l_BLOCK_CELL_TYPE%
     Local l_OFF_MAP_CELL_TYPE%, l_FLOOR_CELL_TYPE%, l_DOOR_CELL_TYPE%, l_STAIRS_UP_CELL_TYPE%
     Local l_STAIRS_DOWN_CELL_TYPE%, l_OTHER_CELL_TYPE%, l_keyArray%, l_size%, l_idsWithTypeList%
-    Local l_key%, l_basicPlatormGeographicMapCellType%, l_index%, jfirst_N69310%
+    Local l_key%, l_basicPlatormGeographicMapCellType%, l_index%, jfirst_N69353%
     l_tileTypeToTileIdsMap = p_tileTypeToTileIdsMap
     l_maxTileId = p_maxTileId
     GeographicMapCellTypeFactory__init_0(this)
@@ -76,12 +76,12 @@ Function BasicTopViewGeographicMapCellTypeFactory__init_2%(this%, p_tileTypeToTi
     l_key = 0
     l_basicPlatormGeographicMapCellType = 0
     l_index = 0
-    jfirst_N69310 = 1
+    jfirst_N69353 = 1
     Repeat
-        If (Not jfirst_N69310) Then
+        If (Not jfirst_N69353) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69310 = 0
+        jfirst_N69353 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

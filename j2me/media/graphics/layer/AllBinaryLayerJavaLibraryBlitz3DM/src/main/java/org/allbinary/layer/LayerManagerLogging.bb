@@ -200,7 +200,7 @@ Function LayerManagerLogging__m_removeResult_3__pOOZ%(this%, p_layerManager%, p_
     Return 0
 End Function
 Function LayerManagerLogging__m_log_1__pO%(this%, p_layerManager%)
-    Local l_layerManager%, l_size%, l_commonSeps%, l_allBinaryLayer%, l_index%, jfirst_N72931%
+    Local l_layerManager%, l_size%, l_commonSeps%, l_allBinaryLayer%, l_index%, jfirst_N72946%
     l_layerManager = p_layerManager
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
     If (jexc <> 0) Then
@@ -224,12 +224,12 @@ Function LayerManagerLogging__m_log_1__pO%(this%, p_layerManager%)
     EndIf
     l_allBinaryLayer = 0
     l_index = 0
-    jfirst_N72931 = 1
+    jfirst_N72946 = 1
     Repeat
-        If (Not jfirst_N72931) Then
+        If (Not jfirst_N72946) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N72931 = 0
+        jfirst_N72946 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

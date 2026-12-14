@@ -74,7 +74,7 @@ End Function
 Function ImageModifierUtil__m_setColor_4__pOOIO%(this%, p_unusedOriginalImage%, p_image%, p_imageIndex%, p_basicColor%)
     Local l_unusedOriginalImage%, l_image%, l_imageIndex%, l_basicColor%, l_newBufferedImage%
     Local l_swtImage%, l_r%, l_g%, l_b%, l_width%, l_height%, l_imageData%, l_rx%, l_gx%, l_bx%
-    Local l_index3%, l_index%, jfirst_N74799%, l_index2%, jfirst_N74807%
+    Local l_index3%, l_index%, jfirst_N74832%, l_index2%, jfirst_N74840%
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -114,22 +114,22 @@ Function ImageModifierUtil__m_setColor_4__pOOIO%(this%, p_unusedOriginalImage%, 
         l_bx = 0
         l_index3 = 0
         l_index = 0
-        jfirst_N74799 = 1
+        jfirst_N74832 = 1
         Repeat
-            If (Not jfirst_N74799) Then
+            If (Not jfirst_N74832) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N74799 = 0
+            jfirst_N74832 = 0
             If (Not (l_index < l_width)) Then
                 Exit
             EndIf
             l_index2 = 0
-            jfirst_N74807 = 1
+            jfirst_N74840 = 1
             Repeat
-                If (Not jfirst_N74807) Then
+                If (Not jfirst_N74840) Then
                     l_index2 = (l_index2 + 1)
                 EndIf
-                jfirst_N74807 = 0
+                jfirst_N74840 = 0
                 If (Not (l_index2 < l_height)) Then
                     Exit
                 EndIf
@@ -175,7 +175,7 @@ End Function
 Function ImageModifierUtil__m_changeColor_4__pOOIO%(this%, p_unusedOriginalImage%, p_image%, p_imageIndex%, p_basicColor%)
     Local l_unusedOriginalImage%, l_image%, l_imageIndex%, l_basicColor%, l_openGLESImage%, l_newBufferedImage%
     Local l_swtImage%, l_MAX%, l_r%, l_g%, l_b%, l_rx%, l_gx%, l_bx%, l_imageData%, l_size%
-    Local l_index%, jfirst_N76794%
+    Local l_index%, jfirst_N76827%
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -233,12 +233,12 @@ Function ImageModifierUtil__m_changeColor_4__pOOIO%(this%, p_unusedOriginalImage
     If (jgetf_depth(l_imageData) = 24) Then
         l_size = jr_alen(jgetf_data(l_imageData))
         l_index = 0
-        jfirst_N76794 = 1
+        jfirst_N76827 = 1
         Repeat
-            If (Not jfirst_N76794) Then
+            If (Not jfirst_N76827) Then
                 l_index = (l_index + 4)
             EndIf
-            jfirst_N76794 = 0
+            jfirst_N76827 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -331,7 +331,7 @@ Function ImageModifierUtil__m_setAlphaSWT_2__pOI%(this%, p_image%, p_alphaInt%)
     Return 0
 End Function
 Function ImageModifierUtil__m_getImageArray_1__pA%(this%, p_originalImageArray%)
-    Local l_originalImageArray%, l_newImageArray%, l_size%, l_originalImage%, l_index%, jfirst_N78557%
+    Local l_originalImageArray%, l_newImageArray%, l_size%, l_originalImage%, l_index%, jfirst_N78590%
     Local l_image%, jt_0%, l_e%, l_commonStrings%
     l_originalImageArray = p_originalImageArray
     Repeat
@@ -342,12 +342,12 @@ Function ImageModifierUtil__m_getImageArray_1__pA%(this%, p_originalImageArray%)
         l_size = jr_alen(l_newImageArray)
         l_originalImage = 0
         l_index = 0
-        jfirst_N78557 = 1
+        jfirst_N78590 = 1
         Repeat
-            If (Not jfirst_N78557) Then
+            If (Not jfirst_N78590) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N78557 = 0
+            jfirst_N78590 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

@@ -73,15 +73,15 @@ Function CommandCurrentSelectionForm__m_updateMeasurement_1__pO%(this%, p_graphi
     Return 0
 End Function
 Function CommandCurrentSelectionForm__m_initAnimations_0%(this%)
-    Local l_nullAnimation%, l_index%, jfirst_N75324%, jfirst_N75438%
+    Local l_nullAnimation%, l_index%, jfirst_N75437%, jfirst_N75551%
     l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-    jfirst_N75324 = 1
+    jfirst_N75437 = 1
     Repeat
-        jfirst_N75324 = 0
+        jfirst_N75437 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -95,9 +95,9 @@ Function CommandCurrentSelectionForm__m_initAnimations_0%(this%)
         Return 0
     EndIf
     l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-    jfirst_N75438 = 1
+    jfirst_N75551 = 1
     Repeat
-        jfirst_N75438 = 0
+        jfirst_N75551 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -114,12 +114,12 @@ Function CommandCurrentSelectionForm__m_initAnimations_0%(this%)
     Return 0
 End Function
 Function CommandCurrentSelectionForm__m_addAll_1__pA%(this%, p_items%)
-    Local l_items%, l_index%, jfirst_N75577%
+    Local l_items%, l_index%, jfirst_N75690%
     l_items = p_items
     l_index = jr_alen(l_items)
-    jfirst_N75577 = 1
+    jfirst_N75690 = 1
     Repeat
-        jfirst_N75577 = 0
+        jfirst_N75690 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -193,13 +193,13 @@ Function CommandCurrentSelectionForm__m_addAt_2__pIO%(this%, p_index%, p_item%)
     Return 0
 End Function
 Function CommandCurrentSelectionForm__m_updateAll_2__pOA%(this%, p_graphics%, p_items%)
-    Local l_graphics%, l_items%, l_index%, jfirst_N76762%
+    Local l_graphics%, l_items%, l_index%, jfirst_N76875%
     l_graphics = p_graphics
     l_items = p_items
     l_index = jr_alen(l_items)
-    jfirst_N76762 = 1
+    jfirst_N76875 = 1
     Repeat
-        jfirst_N76762 = 0
+        jfirst_N76875 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

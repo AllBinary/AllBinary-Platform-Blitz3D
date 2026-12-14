@@ -97,12 +97,12 @@ Function GeographicMapCellPositionEventHandler__m_removeListener_1__pO%(this%, p
     Return 0
 End Function
 Function GeographicMapCellPositionEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
-    Local l_eventObject%, l_index%, jfirst_N70512%, l_miniMapLayer%, jt_0%, l_e%
+    Local l_eventObject%, l_index%, jfirst_N70527%, l_miniMapLayer%, jt_0%, l_e%
     l_eventObject = p_eventObject
     l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
-    jfirst_N70512 = 1
+    jfirst_N70527 = 1
     Repeat
-        jfirst_N70512 = 0
+        jfirst_N70527 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -145,14 +145,14 @@ Function GeographicMapCellPositionEventHandler__m_fireEvent_1__pO%(this%, p_even
     Return 0
 End Function
 Function GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO%(this%, p_eventObject%)
-    Local l_eventObject%, l_list%, l_index%, jfirst_N70951%, l_miniMapLayer%, jt_0%, l_e%, l_eventListenerInterface%
-    Local l_geographicMapCellPositionEventListenerInterface%, l_size%, jfirst_N71359%, jt_1%
+    Local l_eventObject%, l_list%, l_index%, jfirst_N70966%, l_miniMapLayer%, jt_0%, l_e%, l_eventListenerInterface%
+    Local l_geographicMapCellPositionEventListenerInterface%, l_size%, jfirst_N71374%, jt_1%
     l_eventObject = p_eventObject
     l_list = GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(this)
     l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
-    jfirst_N70951 = 1
+    jfirst_N70966 = 1
     Repeat
-        jfirst_N70951 = 0
+        jfirst_N70966 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -194,12 +194,12 @@ Function GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO%(this%, 
         Return 0
     EndIf
     l_index = 0
-    jfirst_N71359 = 1
+    jfirst_N71374 = 1
     Repeat
-        If (Not jfirst_N71359) Then
+        If (Not jfirst_N71374) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71359 = 0
+        jfirst_N71374 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

@@ -507,7 +507,7 @@ Function OpenGLCapabilities__m_isTextureSizeValid_1__pI%(this%, p_widthAndHeight
     Return 0
 End Function
 Function OpenGLCapabilities__m_toString_0%(this%)
-    Local l_commonSeps%, l_stringBuffer%, l_tokenizer%, l_list%, l_size%, l_index%, jfirst_N79144%
+    Local l_commonSeps%, l_stringBuffer%, l_tokenizer%, l_list%, l_size%, l_index%, jfirst_N80327%
     Local jt_0%, l_e%, l_commonStrings%
     l_commonSeps = CommonSeps__s_getInstance_0()
     If (jexc <> 0) Then
@@ -607,12 +607,12 @@ Function OpenGLCapabilities__m_toString_0%(this%)
             Exit
         EndIf
         l_index = 0
-        jfirst_N79144 = 1
+        jfirst_N80327 = 1
         Repeat
-            If (Not jfirst_N79144) Then
+            If (Not jfirst_N80327) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N79144 = 0
+            jfirst_N80327 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

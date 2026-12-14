@@ -35,7 +35,7 @@ Function IndexedAnimationToImageArrayUtil__new_0%()
 End Function
 Function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO%(p_width%, p_height%, p_sequentialAnimationInterface%)
     Local l_width%, l_height%, l_sequentialAnimationInterface%, l_size%, l_imageArray%, l_index%
-    Local jfirst_N71234%
+    Local jfirst_N71261%
     IndexedAnimationToImageArrayUtil__clinit()
     l_width = p_width
     l_height = p_height
@@ -49,12 +49,12 @@ Function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO%(p_width%, p_he
         Return 0
     EndIf
     l_index = 0
-    jfirst_N71234 = 1
+    jfirst_N71261 = 1
     Repeat
-        If (Not jfirst_N71234) Then
+        If (Not jfirst_N71261) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71234 = 0
+        jfirst_N71261 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

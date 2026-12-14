@@ -75,7 +75,7 @@ Function GameFeatureUtil__s_getInstance_0%()
 End Function
 Function GameFeatureUtil__m_setDefault_1__pO%(this%, p_choiceGroup%)
     Local l_choiceGroup%, l_stringBuffer%, l_METHOD_NAME%, l_SELECTED_ARRAY_RETURN%, l_SELECTED_SEP%
-    Local l_selectedArray_return%, l_total%, l_features%, l_index%, jfirst_N75207%, l_isSelected%
+    Local l_selectedArray_return%, l_total%, l_features%, l_index%, jfirst_N75258%, l_isSelected%
     Local l_selectedChoiceLabel%, l_gameFeature%
     l_choiceGroup = p_choiceGroup
     l_stringBuffer = StringMaker__new_0()
@@ -110,12 +110,12 @@ Function GameFeatureUtil__m_setDefault_1__pO%(this%, p_choiceGroup%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N75207 = 1
+    jfirst_N75258 = 1
     Repeat
-        If (Not jfirst_N75207) Then
+        If (Not jfirst_N75258) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75207 = 0
+        jfirst_N75258 = 0
         If (Not (l_index < jr_alen(l_selectedArray_return))) Then
             Exit
         EndIf
@@ -183,7 +183,7 @@ Function GameFeatureUtil__m_setDefault_1__pO%(this%, p_choiceGroup%)
 End Function
 Function GameFeatureUtil__m_updateMultiple_1__pO%(this%, p_choiceGroup%)
     Local l_choiceGroup%, l_stringBuffer%, l_METHOD_NAME%, l_SELECTED_ARRAY_RETURN%, l_SELECTED_SEP%
-    Local l_selectedArray_return%, l_total%, l_features%, l_index%, jfirst_N76309%, l_isSelected%
+    Local l_selectedArray_return%, l_total%, l_features%, l_index%, jfirst_N76360%, l_isSelected%
     Local l_selectedChoiceLabel%, l_gameFeature%, jt_0%, jt_1%
     l_choiceGroup = p_choiceGroup
     l_stringBuffer = StringMaker__new_0()
@@ -218,12 +218,12 @@ Function GameFeatureUtil__m_updateMultiple_1__pO%(this%, p_choiceGroup%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N76309 = 1
+    jfirst_N76360 = 1
     Repeat
-        If (Not jfirst_N76309) Then
+        If (Not jfirst_N76360) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N76309 = 0
+        jfirst_N76360 = 0
         If (Not (l_index < jr_alen(l_selectedArray_return))) Then
             Exit
         EndIf
@@ -293,7 +293,7 @@ Function GameFeatureUtil__m_updateMultiple_1__pO%(this%, p_choiceGroup%)
 End Function
 Function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO%(this%, p_choiceGroup%)
     Local l_choiceGroup%, l_stringBuffer%, l_METHOD_NAME%, l_SELECTED_ARRAY_RETURN%, l_SELECTED_SEP%
-    Local l_selectedArray_return%, l_total%, l_index%, jfirst_N77365%, l_isSelected%, l_selectedChoiceLabel%
+    Local l_selectedArray_return%, l_total%, l_index%, jfirst_N77416%, l_isSelected%, l_selectedChoiceLabel%
     l_choiceGroup = p_choiceGroup
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -323,12 +323,12 @@ Function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO%(this%, p_choice
         Return 0
     EndIf
     l_index = 0
-    jfirst_N77365 = 1
+    jfirst_N77416 = 1
     Repeat
-        If (Not jfirst_N77365) Then
+        If (Not jfirst_N77416) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N77365 = 0
+        jfirst_N77416 = 0
         If (Not (l_index < jr_alen(l_selectedArray_return))) Then
             Exit
         EndIf
@@ -403,7 +403,7 @@ Function GameFeatureUtil__m_isExclusive_1__pS%(this%, p_itemLabel%)
 End Function
 Function GameFeatureUtil__m_updateExclusive_1__pS%(this%, p_selectedChoiceLabel%)
     Local l_selectedChoiceLabel%, l_gameFeature%, l_hashtable%, l_objectArray%, l_basicArrayList%
-    Local l_anyType%, l_size%, l_index%, jfirst_N78590%
+    Local l_anyType%, l_size%, l_index%, jfirst_N78641%
     l_selectedChoiceLabel = p_selectedChoiceLabel
     jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_selectedChoiceLabel)), this, jr_str(jls_a40b0f2a7e2bf625))
     If (jexc <> 0) Then
@@ -425,12 +425,12 @@ Function GameFeatureUtil__m_updateExclusive_1__pS%(this%, p_selectedChoiceLabel%
     l_anyType = 0
     l_size = jr_alen(l_objectArray)
     l_index = 0
-    jfirst_N78590 = 1
+    jfirst_N78641 = 1
     Repeat
-        If (Not jfirst_N78590) Then
+        If (Not jfirst_N78641) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N78590 = 0
+        jfirst_N78641 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -454,7 +454,7 @@ Function GameFeatureUtil__m_updateExclusive_1__pS%(this%, p_selectedChoiceLabel%
     Return 0
 End Function
 Function GameFeatureUtil__m_updateExclusiveList_2__pOO%(this%, p_gameFeature%, p_list%)
-    Local l_gameFeature%, l_list%, l_features%, l_addIndex%, l_size%, l_index%, jfirst_N79033%
+    Local l_gameFeature%, l_list%, l_features%, l_addIndex%, l_size%, l_index%, jfirst_N79084%
     l_gameFeature = p_gameFeature
     l_list = p_list
     If (jm_contains_1__hO(l_list, l_gameFeature) <> 0) Then
@@ -471,12 +471,12 @@ Function GameFeatureUtil__m_updateExclusiveList_2__pOO%(this%, p_gameFeature%, p
             Return 0
         EndIf
         l_index = 0
-        jfirst_N79033 = 1
+        jfirst_N79084 = 1
         Repeat
-            If (Not jfirst_N79033) Then
+            If (Not jfirst_N79084) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N79033 = 0
+            jfirst_N79084 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

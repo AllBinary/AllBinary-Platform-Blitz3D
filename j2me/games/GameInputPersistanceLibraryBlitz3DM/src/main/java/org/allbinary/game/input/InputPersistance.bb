@@ -49,7 +49,7 @@ Function InputPersistance__m_loadAll_1__pO%(this%, p_abeClientInformation%)
     Local l_abeClientInformation%, l_recordStore%, l_recordEnum%, l_gameActionInputId%, l_inputId%
     Local l_gameActionInput%, l_input%, l_hashtable%, l_gameKeyFactory%, l_stringBuffer%, l_inputFactory%
     Local l_smallIntegerSingletonFactory%, l_stdUtil%, l_recordAsBytes%, l_byteArrayInputStream%
-    Local l_inputStream%, l_id%, l_value%, l_gameActionInputIdAsString%, jt_0%, l_e%, jsave_N72849%
+    Local l_inputStream%, l_id%, l_value%, l_gameActionInputIdAsString%, jt_0%, l_e%, jsave_N72892%
     l_abeClientInformation = p_abeClientInformation
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
     Repeat
@@ -238,7 +238,7 @@ Function InputPersistance__m_loadAll_1__pO%(this%, p_abeClientInformation%)
             Return 0
         EndIf
     EndIf
-    jsave_N72849 = jexc
+    jsave_N72892 = jexc
     jexc = 0
     If (l_recordStore <> 0) Then
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)))
@@ -251,7 +251,7 @@ Function InputPersistance__m_loadAll_1__pO%(this%, p_abeClientInformation%)
         EndIf
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N72849
+        jexc = jsave_N72892
     EndIf
     If (jexc <> 0) Then
         Return 0
@@ -262,9 +262,9 @@ End Function
 Function InputPersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hashtable%)
     Local l_abeClientInformation%, l_hashtable%, l_recordStore%, l_stringBuffer%, l_byteArrayOutputStream%
     Local l_outputStream%, l_gameActionInput%, l_list%, l_input%, l_savedGameBytes%, l_commonSeps%
-    Local l_smallIntegerSingletonFactory%, l_inputObjectArray%, l_size%, l_index%, jfirst_N76155%
-    Local l_index2%, jfirst_N76292%, l_gameActionInputIdAsString%, l_inputIdAsString%, jt_0%
-    Local l_e%, jsave_N75367%
+    Local l_smallIntegerSingletonFactory%, l_inputObjectArray%, l_size%, l_index%, jfirst_N76198%
+    Local l_index2%, jfirst_N76335%, l_gameActionInputIdAsString%, l_inputIdAsString%, jt_0%
+    Local l_e%, jsave_N75410%
     l_abeClientInformation = p_abeClientInformation
     l_hashtable = p_hashtable
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -307,12 +307,12 @@ Function InputPersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hash
         EndIf
         l_size = jr_alen(l_inputObjectArray)
         l_index = 0
-        jfirst_N76155 = 1
+        jfirst_N76198 = 1
         Repeat
-            If (Not jfirst_N76155) Then
+            If (Not jfirst_N76198) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N76155 = 0
+            jfirst_N76198 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -325,12 +325,12 @@ Function InputPersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hash
                 Exit
             EndIf
             l_index2 = 0
-            jfirst_N76292 = 1
+            jfirst_N76335 = 1
             Repeat
-                If (Not jfirst_N76292) Then
+                If (Not jfirst_N76335) Then
                     l_index2 = (l_index2 + 1)
                 EndIf
-                jfirst_N76292 = 0
+                jfirst_N76335 = 0
                 If (Not (l_index2 < jm_size_0(l_list))) Then
                     Exit
                 EndIf
@@ -388,7 +388,7 @@ Function InputPersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hash
             Return 0
         EndIf
     EndIf
-    jsave_N75367 = jexc
+    jsave_N75410 = jexc
     jexc = 0
     If (l_recordStore <> 0) Then
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
@@ -401,7 +401,7 @@ Function InputPersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hash
         EndIf
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N75367
+        jexc = jsave_N75410
     EndIf
     If (jexc <> 0) Then
         Return 0

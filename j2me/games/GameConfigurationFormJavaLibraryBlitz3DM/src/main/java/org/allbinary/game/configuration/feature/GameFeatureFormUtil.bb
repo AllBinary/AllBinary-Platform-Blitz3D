@@ -63,7 +63,7 @@ Function GameFeatureFormUtil__s_getInstance_0%()
 End Function
 Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI%(this%, p_hashtable%, p_name%, p_option%)
     Local l_hashtable%, l_name%, l_option%, l_stringMaker%, l_choiceGroup%, l_list%, l_features%
-    Local l_ADD_CHOICE%, l_GET_CHOICE_GROUP%, l_size%, l_index%, jfirst_N80676%, l_gameFeature%
+    Local l_ADD_CHOICE%, l_GET_CHOICE_GROUP%, l_size%, l_index%, jfirst_N80828%, l_gameFeature%
     l_hashtable = p_hashtable
     l_name = p_name
     l_option = p_option
@@ -90,12 +90,12 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI%(this%, p_hashtable%, p_n
         Return 0
     EndIf
     l_index = 0
-    jfirst_N80676 = 1
+    jfirst_N80828 = 1
     Repeat
-        If (Not jfirst_N80676) Then
+        If (Not jfirst_N80828) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N80676 = 0
+        jfirst_N80828 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -131,7 +131,7 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI%(this%, p_hashtable%, p_n
 End Function
 Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI%(this%, p_form%, p_hashtable%, p_option%)
     Local l_form%, l_hashtable%, l_option%, l_stringMaker%, l_ADDING_CHOICE_GROUP%, l_ADD_CHOICE_GROUP%
-    Local l_size%, l_objectArray%, l_name%, l_index%, jfirst_N81493%
+    Local l_size%, l_objectArray%, l_name%, l_index%, jfirst_N81645%
     l_form = p_form
     l_hashtable = p_hashtable
     l_option = p_option
@@ -151,12 +151,12 @@ Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI%(this%, p_form%, p_hashta
     EndIf
     l_name = 0
     l_index = 0
-    jfirst_N81493 = 1
+    jfirst_N81645 = 1
     Repeat
-        If (Not jfirst_N81493) Then
+        If (Not jfirst_N81645) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N81493 = 0
+        jfirst_N81645 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -184,19 +184,19 @@ Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI%(this%, p_form%, p_hashta
     Return 0
 End Function
 Function GameFeatureFormUtil__m_setDefault_1__pO%(this%, p_form%)
-    Local l_form%, l_size%, l_index%, jfirst_N81983%, l_item%
+    Local l_form%, l_size%, l_index%, jfirst_N82135%, l_item%
     l_form = p_form
     l_size = jm_size_0(l_form)
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = 0
-    jfirst_N81983 = 1
+    jfirst_N82135 = 1
     Repeat
-        If (Not jfirst_N81983) Then
+        If (Not jfirst_N82135) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N81983 = 0
+        jfirst_N82135 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

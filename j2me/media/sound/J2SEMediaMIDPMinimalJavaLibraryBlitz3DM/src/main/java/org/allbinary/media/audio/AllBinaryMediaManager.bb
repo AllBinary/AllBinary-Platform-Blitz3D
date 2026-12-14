@@ -126,10 +126,19 @@ Function AllBinaryMediaManager__s_shutdown_1__pO%(p_soundsFactoryInterface%)
     Return 0
 End Function
 Function AllBinaryMediaManager__s_createPlayer_1__pS%(p_resource%)
-    Local l_resource%, l_inputStream%, l_bufferedInputStream%, jt_0%, l_e%, l_logUtil%, l_commonString%
+    Local l_resource%, jt_0%, jt_1%, l_inputStream%, l_bufferedInputStream%, jt_2%, l_e%, l_logUtil%
+    Local l_commonString%
     AllBinaryMediaManager__clinit()
     l_resource = p_resource
-    If (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) <> 0) Then
+    jt_0 = (l_resource <> 0)
+    If jt_0 Then
+        jt_0 = (Manager__sget_TONE_DEVICE_LOCATOR() <> 0)
+    EndIf
+    jt_1 = jt_0
+    If jt_1 Then
+        jt_1 = (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) <> 0)
+    EndIf
+    If jt_1 Then
         Return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
     ElseIf (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) <> 0) Then
         Repeat
@@ -144,11 +153,11 @@ Function AllBinaryMediaManager__s_createPlayer_1__pS%(p_resource%)
             Return PCClipWavPlayer__new_1(l_bufferedInputStream)
             Exit
         Forever
-        jt_0 = (jexc <> 0)
-        If jt_0 Then
-            jt_0 = (jr_catch(jcid_Exception))
+        jt_2 = (jexc <> 0)
+        If jt_2 Then
+            jt_2 = (jr_catch(jcid_Exception))
         EndIf
-        If jt_0 Then
+        If jt_2 Then
             l_e = jexc
             jexc = 0
             l_logUtil = LogUtil__s_getInstance_0()

@@ -45,7 +45,7 @@ End Function
 Function CommandTextItemArrayFactory__m_getInstance_3__pOOO%(this%, p_vector%, p_backgroundBasicColor%, p_foregroundBasicColor%)
     Local l_vector%, l_backgroundBasicColor%, l_foregroundBasicColor%, l_vectorUtil%, l_size%
     Local l_textItem%, l_priorityLimit%, l_displayInfo%, jt_0%, jt_1%, jt_2%, l_isLargeEnoughDisplayForBigMenu%
-    Local l_command%, l_index%, jfirst_N73682%, l_aBoolean%, l_textItemArray%, l_size2%, jfirst_N74217%
+    Local l_command%, l_index%, jfirst_N73768%, l_aBoolean%, l_textItemArray%, l_size2%, jfirst_N74303%
     l_vector = p_vector
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
@@ -88,12 +88,12 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO%(this%, p_vector%, p
     EndIf
     l_command = 0
     l_index = 0
-    jfirst_N73682 = 1
+    jfirst_N73768 = 1
     Repeat
-        If (Not jfirst_N73682) Then
+        If (Not jfirst_N73768) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N73682 = 0
+        jfirst_N73768 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -127,12 +127,12 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO%(this%, p_vector%, p
     EndIf
     l_size2 = jr_alen(l_textItemArray)
     l_index = 0
-    jfirst_N74217 = 1
+    jfirst_N74303 = 1
     Repeat
-        If (Not jfirst_N74217) Then
+        If (Not jfirst_N74303) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N74217 = 0
+        jfirst_N74303 = 0
         If (Not (l_index < l_size2)) Then
             Exit
         EndIf

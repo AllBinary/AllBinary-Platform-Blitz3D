@@ -79,7 +79,7 @@ Function PopupMenuInputProcessor__m_processInput_1__pI%(this%, p_key%)
     Return 0
 End Function
 Function PopupMenuInputProcessor__m_processInputList_0%(this%)
-    Local l_motionInputsIndex%, l_list%, l_size%, l_key%, l_gameKeyEvent%, l_index%, jfirst_N82819%
+    Local l_motionInputsIndex%, l_list%, l_size%, l_key%, l_gameKeyEvent%, l_index%, jfirst_N82909%
     Local jt_0%, l_e%
     Repeat
         l_motionInputsIndex = jm_processMotionInputs_0(this)
@@ -97,12 +97,12 @@ Function PopupMenuInputProcessor__m_processInputList_0%(this%)
         l_key = 0
         l_gameKeyEvent = 0
         l_index = 0
-        jfirst_N82819 = 1
+        jfirst_N82909 = 1
         Repeat
-            If (Not jfirst_N82819) Then
+            If (Not jfirst_N82909) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N82819 = 0
+            jfirst_N82909 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

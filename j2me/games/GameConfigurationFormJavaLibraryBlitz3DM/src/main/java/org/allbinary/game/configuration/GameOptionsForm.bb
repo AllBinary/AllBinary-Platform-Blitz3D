@@ -120,7 +120,7 @@ Function GameOptionsForm__m_addTextFieldsIfSimulated_0%(this%)
 End Function
 Function GameOptionsForm__m_addTextFields_0%(this%)
     Local l_hashtable%, l_size%, l_objectArray%, l_gameConfigurationTextInput%, l_textField%
-    Local l_index%, jfirst_N82421%
+    Local l_index%, jfirst_N83157%
     l_hashtable = GameConfigurationTextInput__s_getHashtable_0()
     If (jexc <> 0) Then
         Return 0
@@ -136,12 +136,12 @@ Function GameOptionsForm__m_addTextFields_0%(this%)
     l_gameConfigurationTextInput = 0
     l_textField = 0
     l_index = 0
-    jfirst_N82421 = 1
+    jfirst_N83157 = 1
     Repeat
-        If (Not jfirst_N82421) Then
+        If (Not jfirst_N83157) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N82421 = 0
+        jfirst_N83157 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -166,7 +166,7 @@ Function GameOptionsForm__m_addTextFields_0%(this%)
 End Function
 Function GameOptionsForm__m_addConfiguration_0%(this%)
     Local l_METHOD_NAME%, l_NAME%, l_list%, l_GAUGE_CHANGE%, l_stringMaker%, l_size%, l_gameConfiguration%
-    Local l_gauge%, l_index%, jfirst_N83059%
+    Local l_gauge%, l_index%, jfirst_N83795%
     l_METHOD_NAME = jr_str(jls_edb8be92cd5cbd4c)
     l_NAME = jr_str(jls_ade219425cdcce27)
     l_list = jm_getOptionsBasicArrayList_0(GameConfigurationSingleton__s_getInstance_0())
@@ -188,12 +188,12 @@ Function GameOptionsForm__m_addConfiguration_0%(this%)
     l_gameConfiguration = 0
     l_gauge = 0
     l_index = 0
-    jfirst_N83059 = 1
+    jfirst_N83795 = 1
     Repeat
-        If (Not jfirst_N83059) Then
+        If (Not jfirst_N83795) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N83059 = 0
+        jfirst_N83795 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -259,8 +259,8 @@ Function GameOptionsForm__m_initCommands_1__pO%(this%, p_cmdListener%)
     Return 0
 End Function
 Function GameOptionsForm__m_save_1__pO%(this%, p_abeClientInformation%)
-    Local l_abeClientInformation%, l_size%, l_item%, l_index%, jfirst_N83800%, l_hashtable%
-    Local l_SCALE%, l_keyValuePersistance%, l_list%, l_size2%, l_integer%, jfirst_N84577%
+    Local l_abeClientInformation%, l_size%, l_item%, l_index%, jfirst_N84536%, l_hashtable%
+    Local l_SCALE%, l_keyValuePersistance%, l_list%, l_size2%, l_integer%, jfirst_N85313%
     l_abeClientInformation = p_abeClientInformation
     l_size = jm_size_0(this)
     If (jexc <> 0) Then
@@ -268,12 +268,12 @@ Function GameOptionsForm__m_save_1__pO%(this%, p_abeClientInformation%)
     EndIf
     l_item = 0
     l_index = 0
-    jfirst_N83800 = 1
+    jfirst_N84536 = 1
     Repeat
-        If (Not jfirst_N83800) Then
+        If (Not jfirst_N84536) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N83800 = 0
+        jfirst_N84536 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -338,12 +338,12 @@ Function GameOptionsForm__m_save_1__pO%(this%, p_abeClientInformation%)
     EndIf
     l_integer = 0
     l_index = 0
-    jfirst_N84577 = 1
+    jfirst_N85313 = 1
     Repeat
-        If (Not jfirst_N84577) Then
+        If (Not jfirst_N85313) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N84577 = 0
+        jfirst_N85313 = 0
         If (Not (l_index < l_size2)) Then
             Exit
         EndIf

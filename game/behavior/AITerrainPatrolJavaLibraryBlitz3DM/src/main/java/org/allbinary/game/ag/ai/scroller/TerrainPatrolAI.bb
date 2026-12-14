@@ -72,7 +72,7 @@ Function TerrainPatrolAI__m_update_0%(this%)
     Return 0
 End Function
 Function TerrainPatrolAI__m_changeDirectionIfCliffReached_0%(this%)
-    Local l_list%, l_size%, l_index%, jfirst_N71593%, l_terrainEvent%, l_basicTerrainInfo%, l_angle%
+    Local l_list%, l_size%, l_index%, jfirst_N71651%, l_terrainEvent%, l_basicTerrainInfo%, l_angle%
     l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this))
     If (jexc <> 0) Then
         Return 0
@@ -82,12 +82,12 @@ Function TerrainPatrolAI__m_changeDirectionIfCliffReached_0%(this%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N71593 = 1
+    jfirst_N71651 = 1
     Repeat
-        If (Not jfirst_N71593) Then
+        If (Not jfirst_N71651) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71593 = 0
+        jfirst_N71651 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

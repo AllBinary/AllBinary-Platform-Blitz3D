@@ -348,7 +348,7 @@ Function UnitLayer__m_updateSensorGeographicMapCellPositionList_0%(this%)
     Local l_currentGeographicMapCellPosition%, l_sensorRange%, l_geographicMapCompositeInterface%
     Local l_geographicMapInterface%, l_tiledLayer%, l_totalCells%, l_geographicMapCellPositionFactory%
     Local l_column%, l_row%, l_lastColumn%, l_lastRow%, l_firstColumn%, l_firstRow%, l_index%
-    Local jfirst_N105285%, l_index2%, jfirst_N105293%, l_geographicMapCellPosition%
+    Local jfirst_N106235%, l_index2%, jfirst_N106243%, l_geographicMapCellPosition%
     If (jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0()) <> 0) Then
         l_currentGeographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(this)
         If (jexc <> 0) Then
@@ -411,22 +411,22 @@ Function UnitLayer__m_updateSensorGeographicMapCellPositionList_0%(this%)
             l_firstRow = 0
         EndIf
         l_index = (l_lastColumn - 1)
-        jfirst_N105285 = 1
+        jfirst_N106235 = 1
         Repeat
-            If (Not jfirst_N105285) Then
+            If (Not jfirst_N106235) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N105285 = 0
+            jfirst_N106235 = 0
             If (Not (l_index >= l_firstColumn)) Then
                 Exit
             EndIf
             l_index2 = (l_lastRow - 1)
-            jfirst_N105293 = 1
+            jfirst_N106243 = 1
             Repeat
-                If (Not jfirst_N105293) Then
+                If (Not jfirst_N106243) Then
                     l_index2 = (l_index2 - 1)
                 EndIf
-                jfirst_N105293 = 0
+                jfirst_N106243 = 0
                 If (Not (l_index2 >= l_firstRow)) Then
                     Exit
                 EndIf
@@ -512,7 +512,7 @@ Function UnitLayer__m_setSelected_1__pZ%(this%, p_selected%)
     Return 0
 End Function
 Function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO%(this%, p_pathsList%)
-    Local l_pathsList%, l_closestIndex%, l_shortestDistance%, l_currentDistance%, l_index%, jfirst_N106319%
+    Local l_pathsList%, l_closestIndex%, l_shortestDistance%, l_currentDistance%, l_index%, jfirst_N107269%
     Local l_geographicMapCellPositionBasicArrayList%, l_geographicMapCellPosition%
     l_pathsList = p_pathsList
     jm_setClosestGeographicMapCellHistory_2__hOO(UnitLayer__uget_rtsLogHelper(this), this, l_pathsList)
@@ -523,12 +523,12 @@ Function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO%(this%, p_pathsLi
     l_shortestDistance = Integer__sget_MAX_VALUE()
     l_currentDistance = Integer__sget_MAX_VALUE()
     l_index = (jm_size_0(l_pathsList) - 1)
-    jfirst_N106319 = 1
+    jfirst_N107269 = 1
     Repeat
-        If (Not jfirst_N106319) Then
+        If (Not jfirst_N107269) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N106319 = 0
+        jfirst_N107269 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -883,7 +883,7 @@ Function UnitLayer__m_initInputProcessors_0%(this%)
     Return 0
 End Function
 Function UnitLayer__m_processInput_1__pO%(this%, p_layerManager%)
-    Local l_layerManager%, l_list%, l_size%, l_index%, jfirst_N110784%, l_anyType%, l_key%
+    Local l_layerManager%, l_list%, l_size%, l_index%, jfirst_N111734%, l_anyType%, l_key%
     l_layerManager = p_layerManager
     l_list = jm_getGameKeyEventList_0(this)
     If (jexc <> 0) Then
@@ -894,12 +894,12 @@ Function UnitLayer__m_processInput_1__pO%(this%, p_layerManager%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N110784 = 1
+    jfirst_N111734 = 1
     Repeat
-        If (Not jfirst_N110784) Then
+        If (Not jfirst_N111734) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N110784 = 0
+        jfirst_N111734 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -1265,7 +1265,7 @@ Function UnitLayer__m_handleDeltalY_2__pII%(this%, p_dx%, p_dy%)
     Return 0
 End Function
 Function UnitLayer__m_trackToDXYTargetAngle_3__pIII%(this%, p_dx%, p_dy%, p_targetAngle%)
-    Local l_dx%, l_dy%, l_targetAngle%, l_list%, l_index%, jfirst_N115749%, l_steeringVisitor%
+    Local l_dx%, l_dy%, l_targetAngle%, l_list%, l_index%, jfirst_N116699%, l_steeringVisitor%
     Local l_anyType%
     l_dx = p_dx
     l_dy = p_dy
@@ -1276,12 +1276,12 @@ Function UnitLayer__m_trackToDXYTargetAngle_3__pIII%(this%, p_dx%, p_dy%, p_targ
     EndIf
     If (jm_size_0(l_list) > 0) Then
         l_index = (jm_size_0(l_list) - 1)
-        jfirst_N115749 = 1
+        jfirst_N116699 = 1
         Repeat
-            If (Not jfirst_N115749) Then
+            If (Not jfirst_N116699) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N115749 = 0
+            jfirst_N116699 = 0
             If (Not (l_index >= 0)) Then
                 Exit
             EndIf

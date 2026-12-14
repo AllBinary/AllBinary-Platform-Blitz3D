@@ -71,15 +71,15 @@ Function WaypointEventHandlerFactory__s_getInstance_1__pO%(p_groupInterface%)
     Return 0
 End Function
 Function WaypointEventHandlerFactory__s_removeAll_0%()
-    Local l_index%, jfirst_N67895%
+    Local l_index%, jfirst_N69105%
     WaypointEventHandlerFactory__clinit()
     l_index = (jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1)
-    jfirst_N67895 = 1
+    jfirst_N69105 = 1
     Repeat
-        If (Not jfirst_N67895) Then
+        If (Not jfirst_N69105) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N67895 = 0
+        jfirst_N69105 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

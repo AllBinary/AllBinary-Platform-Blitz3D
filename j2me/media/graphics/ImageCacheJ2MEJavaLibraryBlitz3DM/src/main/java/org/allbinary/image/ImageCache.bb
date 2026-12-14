@@ -63,7 +63,7 @@ Function ImageCache__m_addListener_1__pO%(this%, p_renderer%)
     Return 0
 End Function
 Function ImageCache__m_getIndex_1__pO%(this%, p_key%)
-    Local l_key%, l_gdResources%, l_resourceStringArray%, l_size%, l_index%, jfirst_N75331%
+    Local l_key%, l_gdResources%, l_resourceStringArray%, l_size%, l_index%, jfirst_N75556%
     l_key = p_key
     l_gdResources = GDResources__s_getInstance_0()
     If (jexc <> 0) Then
@@ -72,12 +72,12 @@ Function ImageCache__m_getIndex_1__pO%(this%, p_key%)
     l_resourceStringArray = jgetf_resourceStringArray(l_gdResources)
     l_size = jr_alen(l_resourceStringArray)
     l_index = 0
-    jfirst_N75331 = 1
+    jfirst_N75556 = 1
     Repeat
-        If (Not jfirst_N75331) Then
+        If (Not jfirst_N75556) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75331 = 0
+        jfirst_N75556 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

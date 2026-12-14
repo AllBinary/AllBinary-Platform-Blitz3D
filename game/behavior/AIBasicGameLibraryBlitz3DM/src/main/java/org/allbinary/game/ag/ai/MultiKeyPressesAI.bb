@@ -58,7 +58,7 @@ Function MultiKeyPressesAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
     Return 0
 End Function
 Function MultiKeyPressesAI__m_update_0%(this%)
-    Local l_gameInput%, l_keys%, l_size%, l_index%, jfirst_N71785%, l_key%, jfirst_N71564%
+    Local l_gameInput%, l_keys%, l_size%, l_index%, jfirst_N71843%, l_key%, jfirst_N71622%
     l_gameInput = jm_getGameInput_0(this)
     If (jexc <> 0) Then
         Return 0
@@ -67,12 +67,12 @@ Function MultiKeyPressesAI__m_update_0%(this%)
     l_size = jr_alen(l_keys)
     If (jm_isOn_0(this) <> 0) Then
         l_index = 0
-        jfirst_N71785 = 1
+        jfirst_N71843 = 1
         Repeat
-            If (Not jfirst_N71785) Then
+            If (Not jfirst_N71843) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N71785 = 0
+            jfirst_N71843 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -92,12 +92,12 @@ Function MultiKeyPressesAI__m_update_0%(this%)
         EndIf
     Else
         l_index = 0
-        jfirst_N71564 = 1
+        jfirst_N71622 = 1
         Repeat
-            If (Not jfirst_N71564) Then
+            If (Not jfirst_N71622) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N71564 = 0
+            jfirst_N71622 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

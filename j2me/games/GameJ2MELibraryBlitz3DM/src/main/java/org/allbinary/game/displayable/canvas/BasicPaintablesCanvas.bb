@@ -46,7 +46,7 @@ Function BasicPaintablesCanvas__new_4%(p_cmdListener%, p_name%, p_allBinaryGameL
     Return 0
 End Function
 Function BasicPaintablesCanvas__m_paint_1__pO%(this%, p_graphics%)
-    Local l_graphics%, l_index%, jfirst_N78999%
+    Local l_graphics%, l_index%, jfirst_N79104%
     l_graphics = p_graphics
     jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
     If (jexc <> 0) Then
@@ -57,12 +57,12 @@ Function BasicPaintablesCanvas__m_paint_1__pO%(this%, p_graphics%)
         Return 0
     EndIf
     l_index = (jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1)
-    jfirst_N78999 = 1
+    jfirst_N79104 = 1
     Repeat
-        If (Not jfirst_N78999) Then
+        If (Not jfirst_N79104) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N78999 = 0
+        jfirst_N79104 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

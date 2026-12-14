@@ -140,7 +140,7 @@ Function LoadGameForm__m_add_3__pOSI%(this%, p_list%, p_name%, p_option%)
 End Function
 Function LoadGameForm__m_getChoiceGroup_3__pOSI%(this%, p_list%, p_name%, p_option%)
     Local l_list%, l_name%, l_option%, l_METHOD_NAME%, l_ADDING_CHOICE%, l_choiceGroup%, l_size%
-    Local l_index%, jfirst_N80747%, l_anyType%
+    Local l_index%, jfirst_N80856%, l_anyType%
     l_list = p_list
     l_name = p_name
     l_option = p_option
@@ -155,12 +155,12 @@ Function LoadGameForm__m_getChoiceGroup_3__pOSI%(this%, p_list%, p_name%, p_opti
         Return 0
     EndIf
     l_index = 0
-    jfirst_N80747 = 1
+    jfirst_N80856 = 1
     Repeat
-        If (Not jfirst_N80747) Then
+        If (Not jfirst_N80856) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N80747 = 0
+        jfirst_N80856 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

@@ -387,7 +387,7 @@ Function StartCanvas__m_getCustomCommands_0%(this%)
     Return 0
 End Function
 Function StartCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
-    Local l_cmdListener%, l_commandArray%, l_size%, l_index%, jfirst_N100178%
+    Local l_cmdListener%, l_commandArray%, l_size%, l_index%, jfirst_N100342%
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     If (jexc <> 0) Then
@@ -399,12 +399,12 @@ Function StartCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
     EndIf
     l_size = jr_alen(l_commandArray)
     l_index = 0
-    jfirst_N100178 = 1
+    jfirst_N100342 = 1
     Repeat
-        If (Not jfirst_N100178) Then
+        If (Not jfirst_N100342) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N100178 = 0
+        jfirst_N100342 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

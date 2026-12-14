@@ -246,19 +246,19 @@ Function OpenGLUtil__m_addRunnable_1__pO%(this%, p_runnable%)
     Return 0
 End Function
 Function OpenGLUtil__m_processRunnables_0%(this%)
-    Local l_runnable%, l_size%, l_index%, jfirst_N88818%
+    Local l_runnable%, l_size%, l_index%, jfirst_N88931%
     l_runnable = 0
     l_size = jm_size_0(OpenGLUtil__uget_runnableList(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = 0
-    jfirst_N88818 = 1
+    jfirst_N88931 = 1
     Repeat
-        If (Not jfirst_N88818) Then
+        If (Not jfirst_N88931) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N88818 = 0
+        jfirst_N88931 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -282,7 +282,7 @@ Function OpenGLUtil__m_processRunnables_0%(this%)
     Return 0
 End Function
 Function OpenGLUtil__m_set_1__pO%(this%, p_gl%)
-    Local l_gl%, l_size%, l_image%, l_index2%, jfirst_N89117%
+    Local l_gl%, l_size%, l_image%, l_index2%, jfirst_N89230%
     l_gl = p_gl
     l_size = jm_size_0(OpenGLUtil__uget_list(this))
     If (jexc <> 0) Then
@@ -290,12 +290,12 @@ Function OpenGLUtil__m_set_1__pO%(this%, p_gl%)
     EndIf
     l_image = 0
     l_index2 = 0
-    jfirst_N89117 = 1
+    jfirst_N89230 = 1
     Repeat
-        If (Not jfirst_N89117) Then
+        If (Not jfirst_N89230) Then
             l_index2 = (l_index2 + 1)
         EndIf
-        jfirst_N89117 = 0
+        jfirst_N89230 = 0
         If (Not (l_index2 < l_size)) Then
             Exit
         EndIf

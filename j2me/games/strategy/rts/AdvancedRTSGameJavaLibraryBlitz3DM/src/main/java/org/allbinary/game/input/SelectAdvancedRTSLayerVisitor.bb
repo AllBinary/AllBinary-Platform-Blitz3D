@@ -40,7 +40,7 @@ Function SelectAdvancedRTSLayerVisitor__new_1%(p_selectedRTSLayersPlayerGameInpu
 End Function
 Function SelectAdvancedRTSLayerVisitor__m_visit_1__pO%(this%, p_anyType%)
     Local l_anyType%, l_selectedLayer%, jt_0%, l_rtsGameLayer%, l_assignWaypointsUtil%, l_list%
-    Local l_currentRTSLayer%, l_unitLayer%, l_index%, jfirst_N78922%
+    Local l_currentRTSLayer%, l_unitLayer%, l_index%, jfirst_N78937%
     l_anyType = p_anyType
     l_selectedLayer = l_anyType
     jt_0 = (l_selectedLayer <> CollidableDestroyableDamageableLayer__s_getNullInstance_0())
@@ -60,12 +60,12 @@ Function SelectAdvancedRTSLayerVisitor__m_visit_1__pO%(this%, p_anyType%)
         l_currentRTSLayer = 0
         l_unitLayer = 0
         l_index = (jm_size_0(l_list) - 1)
-        jfirst_N78922 = 1
+        jfirst_N78937 = 1
         Repeat
-            If (Not jfirst_N78922) Then
+            If (Not jfirst_N78937) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N78922 = 0
+            jfirst_N78937 = 0
             If (Not (l_index >= 0)) Then
                 Exit
             EndIf

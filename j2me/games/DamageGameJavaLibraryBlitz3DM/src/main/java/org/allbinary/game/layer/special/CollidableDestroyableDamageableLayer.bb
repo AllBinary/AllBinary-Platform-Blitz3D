@@ -370,7 +370,7 @@ Function CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0%(this%)
 End Function
 Function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO%(this%, p_stringBuffer%)
     Local l_stringBuffer%, l_commonSeps%, l_positionStrings%, l_groupInterfaceArray%, l_size%
-    Local l_index%, jfirst_N81261%, l_pickupBehavior%
+    Local l_index%, jfirst_N82082%, l_pickupBehavior%
     l_stringBuffer = p_stringBuffer
     l_commonSeps = CommonSeps__s_getInstance_0()
     If (jexc <> 0) Then
@@ -394,12 +394,12 @@ Function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO%(this%, p_
     EndIf
     l_size = jr_alen(l_groupInterfaceArray)
     l_index = 0
-    jfirst_N81261 = 1
+    jfirst_N82082 = 1
     Repeat
-        If (Not jfirst_N81261) Then
+        If (Not jfirst_N82082) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N81261 = 0
+        jfirst_N82082 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

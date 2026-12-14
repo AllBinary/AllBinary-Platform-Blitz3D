@@ -59,15 +59,15 @@ Function SpriteIndexedAnimation__m_getAnimationSize_0%(this%)
     Return 0
 End Function
 Function SpriteIndexedAnimation__m_setBasicColorP_1__pO%(this%, p_basicColor%)
-    Local l_basicColor%, l_index%, jfirst_N73762%
+    Local l_basicColor%, l_index%, jfirst_N73789%
     l_basicColor = p_basicColor
     l_index = 0
-    jfirst_N73762 = 1
+    jfirst_N73789 = 1
     Repeat
-        If (Not jfirst_N73762) Then
+        If (Not jfirst_N73789) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N73762 = 0
+        jfirst_N73789 = 0
         If (Not (l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) Then
             Exit
         EndIf

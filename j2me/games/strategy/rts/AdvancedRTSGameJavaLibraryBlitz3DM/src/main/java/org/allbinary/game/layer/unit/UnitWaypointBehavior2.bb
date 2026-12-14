@@ -631,18 +631,18 @@ Function UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO%(this%, p_geographicMa
     Return 0
 End Function
 Function UnitWaypointBehavior2__m_processTargetList_0%(this%)
-    Local l_index%, jfirst_N88514%, l_layerInterface%
+    Local l_index%, jfirst_N88529%, l_layerInterface%
     UnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface(this, CollidableDestroyableDamageableLayer__s_getNullInstance_0())
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = (jm_size_0(jm_getPossibleTargetList_0(this)) - 1)
-    jfirst_N88514 = 1
+    jfirst_N88529 = 1
     Repeat
-        If (Not jfirst_N88514) Then
+        If (Not jfirst_N88529) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N88514 = 0
+        jfirst_N88529 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -920,18 +920,18 @@ Function UnitWaypointBehavior2__m_clearTarget_0%(this%)
     Return 0
 End Function
 Function UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0%(this%)
-    Local l_list%, l_index%, jfirst_N91934%, l_layerInterface%
+    Local l_list%, l_index%, jfirst_N91949%, l_layerInterface%
     l_list = UnitWaypointBehavior2__uget_targetList(this)
     If (jm_size_0(l_list) = 0) Then
         Return 1
     EndIf
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N91934 = 1
+    jfirst_N91949 = 1
     Repeat
-        If (Not jfirst_N91934) Then
+        If (Not jfirst_N91949) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N91934 = 0
+        jfirst_N91949 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -1065,7 +1065,7 @@ Function UnitWaypointBehavior2__m_buildingChase_2__pOO%(this%, p_allbinaryLayer%
     Return 0
     Return 0
 End Function
-; jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+; jclass BuildingSteeringVisitor extends SteeringVisitor
 ; jfield BuildingSteeringVisitor jouter positionList
 ; jouter BuildingSteeringVisitor UnitWaypointBehavior2
 Global BuildingSteeringVisitor__sinit% = 0
@@ -1074,7 +1074,7 @@ Function BuildingSteeringVisitor__clinit%()
         Return 0
     EndIf
     BuildingSteeringVisitor__sinit = 1
-    UnitWaypointBehavior__clinit()
+    SteeringVisitor__clinit()
     Return 0
     Return 0
 End Function
@@ -1088,7 +1088,7 @@ Function BuildingSteeringVisitor__initFields%(this%)
 End Function
 Function BuildingSteeringVisitor__init_1%(this%, p_jouter%)
     BuildingSteeringVisitor__uset_jouter(this, p_jouter)
-    UnitWaypointBehavior__init_0(this)
+    SteeringVisitor__init_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -1106,7 +1106,7 @@ Function BuildingSteeringVisitor__new_1%(p_jouter%)
     Return this
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_visit_1__pO%(this%, p_anyType%)
+Function BuildingSteeringVisitor__m_visit_1__pO%(this%, p_anyType%)
     Local l_anyType%, l_logUtil%, l_allbinaryLayer%, l_cellPosition%, l_clear%, jt_0%, l_e%
     Local l_commonStrings%
     l_anyType = p_anyType
@@ -1124,7 +1124,7 @@ Function UnitWaypointBehavior2__m_visit_1__pO%(this%, p_anyType%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_clear = jm_buildingChase_2__hOO(this, l_allbinaryLayer, l_cellPosition)
+            l_clear = jm_buildingChase_2__hOO(BuildingSteeringVisitor__uget_jouter(this), l_allbinaryLayer, l_cellPosition)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -1133,7 +1133,7 @@ Function UnitWaypointBehavior2__m_visit_1__pO%(this%, p_anyType%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_clear_0(UnitWaypointBehavior2__uget_positionList(this))
+                jm_clear_0(BuildingSteeringVisitor__uget_positionList(this))
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -1167,8 +1167,8 @@ Function UnitWaypointBehavior2__m_visit_1__pO%(this%, p_anyType%)
     Return 0
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_getPositionList_0%(this%)
-    Return UnitWaypointBehavior2__uget_positionList(this)
+Function BuildingSteeringVisitor__m_getPositionList_0%(this%)
+    Return BuildingSteeringVisitor__uget_positionList(this)
     Return 0
     Return 0
 End Function

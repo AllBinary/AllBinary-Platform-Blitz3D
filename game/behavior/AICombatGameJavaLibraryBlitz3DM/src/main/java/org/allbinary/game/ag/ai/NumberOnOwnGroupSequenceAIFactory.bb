@@ -40,8 +40,8 @@ Function NumberOnOwnGroupSequenceAIFactory__new_0%()
 End Function
 Function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO%(this%, p_hashtable%, p_artificialIntelligenceInterface%, p_ownerLayerInterface%, p_gameInput%)
     Local l_hashtable%, l_artificialIntelligenceInterface%, l_ownerLayerInterface%, l_gameInput%
-    Local l_integerArray%, l_list%, l_index%, jfirst_N71220%, l_integerCanBeNull%, l_stringBuffer%
-    Local l_commonStrings%, l_numberOnSameTeam%, jfirst_N71984%
+    Local l_integerArray%, l_list%, l_index%, jfirst_N71278%, l_integerCanBeNull%, l_stringBuffer%
+    Local l_commonStrings%, l_numberOnSameTeam%, jfirst_N72042%
     l_hashtable = p_hashtable
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
@@ -55,12 +55,12 @@ Function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO%(this%, p_has
         Return 0
     EndIf
     l_index = 0
-    jfirst_N71220 = 1
+    jfirst_N71278 = 1
     Repeat
-        If (Not jfirst_N71220) Then
+        If (Not jfirst_N71278) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71220 = 0
+        jfirst_N71278 = 0
         If (Not (l_index < jr_alen(l_integerArray))) Then
             Exit
         EndIf
@@ -128,12 +128,12 @@ Function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO%(this%, p_has
         Return 0
     EndIf
     l_index = 0
-    jfirst_N71984 = 1
+    jfirst_N72042 = 1
     Repeat
-        If (Not jfirst_N71984) Then
+        If (Not jfirst_N72042) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71984 = 0
+        jfirst_N72042 = 0
         If (Not (l_index < jr_alen(l_numberOnSameTeam))) Then
             Exit
         EndIf

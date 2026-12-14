@@ -70,7 +70,7 @@ Function LayerProcessor__m_getLayerManager_0%(this%)
     Return 0
 End Function
 Function LayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerManager%)
-    Local l_allBinaryLayerManager%, l_layerManager%, l_size%, l_index%, jfirst_N69925%
+    Local l_allBinaryLayerManager%, l_layerManager%, l_size%, l_index%, jfirst_N69940%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerManager = jm_getLayerManager_0(this)
     If (jexc <> 0) Then
@@ -81,12 +81,12 @@ Function LayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerManager%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N69925 = 1
+    jfirst_N69940 = 1
     Repeat
-        If (Not jfirst_N69925) Then
+        If (Not jfirst_N69940) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69925 = 0
+        jfirst_N69940 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

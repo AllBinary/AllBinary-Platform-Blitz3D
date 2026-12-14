@@ -392,8 +392,8 @@ Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO%(this%, p_gl%, p_filename%
     Return 0
 End Function
 Function TrueTypeFontUtil__m_saveFontAtlasAsFile_0%(this%)
-    Local l_image%, l_imageLoader%, l_width%, l_height%, l_pixels%, l_imageData%, l_index%, jfirst_N81788%
-    Local l_row%, jfirst_N81903%, jt_0%, jt_1%
+    Local l_image%, l_imageLoader%, l_width%, l_height%, l_pixels%, l_imageData%, l_index%, jfirst_N81920%
+    Local l_row%, jfirst_N82035%, jt_0%, jt_1%
     l_image = jm_getFontBitmap_3__hNUU(this, 0, TrueTypeFontUtil__uget_cellSize(this), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
@@ -423,12 +423,12 @@ Function TrueTypeFontUtil__m_saveFontAtlasAsFile_0%(this%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N81788 = 1
+    jfirst_N81920 = 1
     Repeat
-        If (Not jfirst_N81788) Then
+        If (Not jfirst_N81920) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N81788 = 0
+        jfirst_N81920 = 0
         If (Not (l_index < jr_alen(l_pixels))) Then
             Exit
         EndIf
@@ -441,12 +441,12 @@ Function TrueTypeFontUtil__m_saveFontAtlasAsFile_0%(this%)
         Return 0
     EndIf
     l_row = 0
-    jfirst_N81903 = 1
+    jfirst_N82035 = 1
     Repeat
-        If (Not jfirst_N81903) Then
+        If (Not jfirst_N82035) Then
             l_row = (l_row + 1)
         EndIf
-        jfirst_N81903 = 0
+        jfirst_N82035 = 0
         If (Not (l_row < l_height)) Then
             Exit
         EndIf
@@ -479,7 +479,7 @@ End Function
 Function TrueTypeFontUtil__m_getFontBitmap_3__pSIO%(this%, p_filename%, p_cellSize%, p_basicColor%)
     Local l_filename%, l_cellSize%, l_basicColor%, l_cellsPerRow2%, l_cellsPerRow3%, l_cellsPerRow4%
     Local l_cellsPerRow5%, l_cellsPerRow6%, l_cellsPerRow7%, l_image%, l_graphics%, l_biggestHeight%
-    Local l_bounds%, l_x%, l_y%, l_index%, jfirst_N82923%
+    Local l_bounds%, l_x%, l_y%, l_index%, jfirst_N83055%
     l_filename = p_filename
     l_cellSize = p_cellSize
     l_basicColor = p_basicColor
@@ -509,12 +509,12 @@ Function TrueTypeFontUtil__m_getFontBitmap_3__pSIO%(this%, p_filename%, p_cellSi
     l_x = 0
     l_y = 0
     l_index = 0
-    jfirst_N82923 = 1
+    jfirst_N83055 = 1
     Repeat
-        If (Not jfirst_N82923) Then
+        If (Not jfirst_N83055) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N82923 = 0
+        jfirst_N83055 = 0
         If (Not (l_index < TrueTypeFontUtil__uget_size(this))) Then
             Exit
         EndIf
@@ -575,7 +575,7 @@ Function TrueTypeFontUtil__m_getFontBitmap_3__pSIO%(this%, p_filename%, p_cellSi
     Return 0
 End Function
 Function TrueTypeFontUtil__m_getFontWidths_2__pSI%(this%, p_filename%, p_fontSize%)
-    Local l_filename%, l_fontSize%, l_commonStrings%, l_index%, jfirst_N84071%, l_shortPatternIndex%
+    Local l_filename%, l_fontSize%, l_commonStrings%, l_index%, jfirst_N84203%, l_shortPatternIndex%
     Local l_w%, jt_0%, jt_1%, jt_2%, jt_3%, jt_4%
     l_filename = p_filename
     l_fontSize = p_fontSize
@@ -584,12 +584,12 @@ Function TrueTypeFontUtil__m_getFontWidths_2__pSI%(this%, p_filename%, p_fontSiz
         Return 0
     EndIf
     l_index = 0
-    jfirst_N84071 = 1
+    jfirst_N84203 = 1
     Repeat
-        If (Not jfirst_N84071) Then
+        If (Not jfirst_N84203) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N84071 = 0
+        jfirst_N84203 = 0
         If (Not (l_index < TrueTypeFontUtil__uget_size(this))) Then
             Exit
         EndIf

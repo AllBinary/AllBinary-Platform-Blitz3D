@@ -182,7 +182,7 @@ Function PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0%(this%)
     Return 0
     Return 0
 End Function
-; jclass PreGameSelectionRunnable extends Processor
+; jclass PreGameSelectionRunnable extends ABRunnable
 ; jfield PreGameSelectionRunnable jouter inputProcessor
 ; jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 Global PreGameSelectionRunnable__sinit% = 0
@@ -191,7 +191,7 @@ Function PreGameSelectionRunnable__clinit%()
         Return 0
     EndIf
     PreGameSelectionRunnable__sinit = 1
-    Processor__clinit()
+    ABRunnable__clinit()
     Return 0
     Return 0
 End Function
@@ -199,30 +199,31 @@ Function PreGameSelectionRunnable__initFields%(this%)
     Return 0
     Return 0
 End Function
-Function PreGameSelectionGameInputProcessor__init_1%(this%, p_inputProcessor%)
+Function PreGameSelectionRunnable__init_2%(this%, p_jouter%, p_inputProcessor%)
     Local l_inputProcessor%
+    PreGameSelectionRunnable__uset_jouter(this, p_jouter)
     l_inputProcessor = p_inputProcessor
-    Processor__init_0(this)
+    ABRunnable__init_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    PreGameSelectionGameInputProcessor__initFields(this)
-    PreGameSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor)
+    PreGameSelectionRunnable__initFields(this)
+    PreGameSelectionRunnable__uset_inputProcessor(this, l_inputProcessor)
     Return 0
     Return 0
 End Function
-Function PreGameSelectionGameInputProcessor__new_1%(p_inputProcessor%)
+Function PreGameSelectionRunnable__new_2%(p_jouter%, p_inputProcessor%)
     Local this%
-    PreGameSelectionGameInputProcessor__clinit()
-    this = jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor)
-    PreGameSelectionGameInputProcessor__init_1(this, p_inputProcessor)
+    PreGameSelectionRunnable__clinit()
+    this = jnew(jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable)
+    PreGameSelectionRunnable__init_2(this, p_jouter, p_inputProcessor)
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return this
     Return 0
 End Function
-Function PreGameSelectionGameInputProcessor__m_run_0%(this%)
+Function PreGameSelectionRunnable__m_run_0%(this%)
     Local jt_0%, l_e%, l_logUtil%, l_commonStrings%
     Repeat
         jm_setRunning_1__hZ(this, 1)
@@ -233,11 +234,11 @@ Function PreGameSelectionGameInputProcessor__m_run_0%(this%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)))
+        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(this)))
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)))
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(this)))
         If (jexc <> 0) Then
             Exit
         EndIf

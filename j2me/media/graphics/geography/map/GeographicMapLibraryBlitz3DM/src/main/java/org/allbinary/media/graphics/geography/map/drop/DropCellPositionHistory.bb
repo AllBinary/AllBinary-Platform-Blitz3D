@@ -81,16 +81,16 @@ Function DropCellPositionHistory__m_add_2__pOO%(this%, p_cellPosition%, p_layerI
     Return 0
 End Function
 Function DropCellPositionHistory__m_addAll_2__pOO%(this%, p_list%, p_layerInterface%)
-    Local l_list%, l_layerInterface%, l_index%, jfirst_N69148%
+    Local l_list%, l_layerInterface%, l_index%, jfirst_N69163%
     l_list = p_list
     l_layerInterface = p_layerInterface
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N69148 = 1
+    jfirst_N69163 = 1
     Repeat
-        If (Not jfirst_N69148) Then
+        If (Not jfirst_N69163) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N69148 = 0
+        jfirst_N69163 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -171,15 +171,15 @@ Function DropCellPositionHistory__m_isCellPositionWithDrop_1__pO%(this%, p_cellP
     Return 0
 End Function
 Function DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO%(this%, p_list%)
-    Local l_list%, l_index%, jfirst_N69994%
+    Local l_list%, l_index%, jfirst_N70009%
     l_list = p_list
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N69994 = 1
+    jfirst_N70009 = 1
     Repeat
-        If (Not jfirst_N69994) Then
+        If (Not jfirst_N70009) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N69994 = 0
+        jfirst_N70009 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -195,16 +195,16 @@ Function DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO%(this%, p_list
     Return 0
 End Function
 Function DropCellPositionHistory__m_getCellPositionWithDrop_1__pO%(this%, p_list%)
-    Local l_list%, l_cellPosition%, l_index%, jfirst_N70245%
+    Local l_list%, l_cellPosition%, l_index%, jfirst_N70260%
     l_list = p_list
     l_cellPosition = 0
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N70245 = 1
+    jfirst_N70260 = 1
     Repeat
-        If (Not jfirst_N70245) Then
+        If (Not jfirst_N70260) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N70245 = 0
+        jfirst_N70260 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

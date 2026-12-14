@@ -111,7 +111,7 @@ Function ImageUtil__m_create_2__pII%(this%, p_width%, p_height%)
 End Function
 Function ImageUtil__m_createBufferedImage_3__pAIZ%(this%, p_bufferedImageArray%, p_percent%, p_scale%)
     Local l_bufferedImageArray%, l_percent%, l_scale%, l_size%, l_scaledBufferedImageArray%
-    Local l_bufferedImage%, l_imageData%, l_index%, jfirst_N91094%, l_newWidth%, l_newHeight%
+    Local l_bufferedImage%, l_imageData%, l_index%, jfirst_N91247%, l_newWidth%, l_newHeight%
     l_bufferedImageArray = p_bufferedImageArray
     l_percent = p_percent
     l_scale = p_scale
@@ -123,12 +123,12 @@ Function ImageUtil__m_createBufferedImage_3__pAIZ%(this%, p_bufferedImageArray%,
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N91094 = 1
+    jfirst_N91247 = 1
     Repeat
-        If (Not jfirst_N91094) Then
+        If (Not jfirst_N91247) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N91094 = 0
+        jfirst_N91247 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -156,7 +156,7 @@ Function ImageUtil__m_createBufferedImage_3__pAIZ%(this%, p_bufferedImageArray%,
 End Function
 Function ImageUtil__m_createBufferedImage2_3__pADZ%(this%, p_bufferedImageArray%, p_percent%, p_scale%)
     Local l_bufferedImageArray%, l_percent%, l_scale%, l_size%, l_scaledBufferedImageArray%
-    Local l_bufferedImage%, l_imageData%, l_index%, jfirst_N91769%, l_newWidth%, l_newHeight%
+    Local l_bufferedImage%, l_imageData%, l_index%, jfirst_N91922%, l_newWidth%, l_newHeight%
     l_bufferedImageArray = p_bufferedImageArray
     l_percent = p_percent
     l_scale = p_scale
@@ -168,12 +168,12 @@ Function ImageUtil__m_createBufferedImage2_3__pADZ%(this%, p_bufferedImageArray%
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N91769 = 1
+    jfirst_N91922 = 1
     Repeat
-        If (Not jfirst_N91769) Then
+        If (Not jfirst_N91922) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N91769 = 0
+        jfirst_N91922 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -201,7 +201,7 @@ Function ImageUtil__m_createBufferedImage2_3__pADZ%(this%, p_bufferedImageArray%
 End Function
 Function ImageUtil__m_createBufferedImage3_4__pAIIZ%(this%, p_bufferedImageArray%, p_width%, p_height%, p_scale%)
     Local l_bufferedImageArray%, l_width%, l_height%, l_scale%, l_size%, l_scaledBufferedImageArray%
-    Local l_index%, jfirst_N92372%
+    Local l_index%, jfirst_N92525%
     l_bufferedImageArray = p_bufferedImageArray
     l_width = p_width
     l_height = p_height
@@ -212,12 +212,12 @@ Function ImageUtil__m_createBufferedImage3_4__pAIIZ%(this%, p_bufferedImageArray
         Return 0
     EndIf
     l_index = 0
-    jfirst_N92372 = 1
+    jfirst_N92525 = 1
     Repeat
-        If (Not jfirst_N92372) Then
+        If (Not jfirst_N92525) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N92372 = 0
+        jfirst_N92525 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

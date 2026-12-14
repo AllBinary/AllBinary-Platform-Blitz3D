@@ -74,7 +74,7 @@ Function LayerManager__m_contains_1__pO%(this%, p_layerInterface%)
     Return 0
 End Function
 Function LayerManager__m_update_1__pO%(this%, p_layerInterface%)
-    Local l_layerInterface%, l_had%, l_nextLayerInterface%, l_size%, l_index%, jfirst_N71513%
+    Local l_layerInterface%, l_had%, l_nextLayerInterface%, l_size%, l_index%, jfirst_N71528%
     l_layerInterface = p_layerInterface
     l_had = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
     If (jexc <> 0) Then
@@ -87,12 +87,12 @@ Function LayerManager__m_update_1__pO%(this%, p_layerInterface%)
             Return 0
         EndIf
         l_index = 0
-        jfirst_N71513 = 1
+        jfirst_N71528 = 1
         Repeat
-            If (Not jfirst_N71513) Then
+            If (Not jfirst_N71528) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N71513 = 0
+            jfirst_N71528 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -120,7 +120,7 @@ Function LayerManager__m_update_1__pO%(this%, p_layerInterface%)
     Return 0
 End Function
 Function LayerManager__m_insert_1__pO%(this%, p_layerInterface%)
-    Local l_layerInterface%, l_nextLayerInterface%, l_size%, l_index%, jfirst_N71915%
+    Local l_layerInterface%, l_nextLayerInterface%, l_size%, l_index%, jfirst_N71930%
     l_layerInterface = p_layerInterface
     l_nextLayerInterface = 0
     l_size = jm_size_0(LayerManager__uget_list(this))
@@ -128,12 +128,12 @@ Function LayerManager__m_insert_1__pO%(this%, p_layerInterface%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N71915 = 1
+    jfirst_N71930 = 1
     Repeat
-        If (Not jfirst_N71915) Then
+        If (Not jfirst_N71930) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71915 = 0
+        jfirst_N71930 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -239,15 +239,15 @@ Function LayerManager__m_cleanup_0%(this%)
     Return 0
 End Function
 Function LayerManager__m_paint_3__pOII%(this%, p_g%, p_x%, p_y%)
-    Local l_g%, l_x%, l_y%, l_comp%, l_index%, jfirst_N73086%, jt_0%
+    Local l_g%, l_x%, l_y%, l_comp%, l_index%, jfirst_N73101%, jt_0%
     l_g = p_g
     l_x = p_x
     l_y = p_y
     l_comp = 0
     l_index = jm_size_0(LayerManager__uget_list(this))
-    jfirst_N73086 = 1
+    jfirst_N73101 = 1
     Repeat
-        jfirst_N73086 = 0
+        jfirst_N73101 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

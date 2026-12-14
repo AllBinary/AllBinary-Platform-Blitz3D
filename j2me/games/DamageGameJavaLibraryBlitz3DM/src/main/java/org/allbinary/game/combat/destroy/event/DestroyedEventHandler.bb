@@ -97,13 +97,13 @@ Function DestroyedEventHandler__m_removeListener_1__pO%(this%, p_eventListenerIn
     Return 0
 End Function
 Function DestroyedEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
-    Local l_eventObject%, l_index%, jfirst_N74330%, l_collidableDestroyableDamageableLayer%
+    Local l_eventObject%, l_index%, jfirst_N74345%, l_collidableDestroyableDamageableLayer%
     Local jt_0%, l_e%
     l_eventObject = p_eventObject
     l_index = jm_size_0(DestroyedEventHandler__uget_list(this))
-    jfirst_N74330 = 1
+    jfirst_N74345 = 1
     Repeat
-        jfirst_N74330 = 0
+        jfirst_N74345 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

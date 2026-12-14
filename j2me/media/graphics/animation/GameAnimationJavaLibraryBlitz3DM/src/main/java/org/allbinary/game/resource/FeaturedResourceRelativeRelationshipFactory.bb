@@ -59,7 +59,7 @@ Function FeaturedResourceRelativeRelationshipFactory__s_getInstance_0%()
     Return 0
 End Function
 Function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO%(this%, p_resource%, p_layer%)
-    Local l_resource%, l_layer%, l_featureReleaseList%, l_size%, l_index%, jfirst_N69844%, l_featureInterface%
+    Local l_resource%, l_layer%, l_featureReleaseList%, l_size%, l_index%, jfirst_N69859%, l_featureInterface%
     Local l_list%
     l_resource = p_resource
     l_layer = p_layer
@@ -72,12 +72,12 @@ Function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
         Return 0
     EndIf
     l_index = 0
-    jfirst_N69844 = 1
+    jfirst_N69859 = 1
     Repeat
-        If (Not jfirst_N69844) Then
+        If (Not jfirst_N69859) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69844 = 0
+        jfirst_N69859 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -106,7 +106,7 @@ Function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
     Return 0
 End Function
 Function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO%(this%, p_list%, p_layer%)
-    Local l_list%, l_layer%, l_pointFactory%, l_newList%, l_size%, l_index%, jfirst_N70436%
+    Local l_list%, l_layer%, l_pointFactory%, l_newList%, l_size%, l_index%, jfirst_N70451%
     Local l_relativeRelationship%
     l_list = p_list
     l_layer = p_layer
@@ -123,12 +123,12 @@ Function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO%(this%,
         Return 0
     EndIf
     l_index = 0
-    jfirst_N70436 = 1
+    jfirst_N70451 = 1
     Repeat
-        If (Not jfirst_N70436) Then
+        If (Not jfirst_N70451) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70436 = 0
+        jfirst_N70451 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

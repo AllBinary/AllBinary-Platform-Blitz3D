@@ -40,7 +40,7 @@ Function ComboSequenceAI__new_3%(p_artificialIntelligenceInterface%, p_ownerLaye
 End Function
 Function ComboSequenceAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
     Local l_allBinaryLayerManager%, l_artificialIntelligenceInterfaceArray%, l_size%, l_index%
-    Local jfirst_N70244%
+    Local jfirst_N70259%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_artificialIntelligenceInterfaceArray = jm_getArtificialIntelligenceInterface_0(this)
     If (jexc <> 0) Then
@@ -48,12 +48,12 @@ Function ComboSequenceAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
     EndIf
     l_size = jr_alen(l_artificialIntelligenceInterfaceArray)
     l_index = 0
-    jfirst_N70244 = 1
+    jfirst_N70259 = 1
     Repeat
-        If (Not jfirst_N70244) Then
+        If (Not jfirst_N70259) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70244 = 0
+        jfirst_N70259 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

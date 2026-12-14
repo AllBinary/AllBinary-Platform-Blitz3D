@@ -49,7 +49,7 @@ Function FlockingAI__new_3%(p_hashtable%, p_ownerLayerInterface%, p_gameInput%)
 End Function
 Function FlockingAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
     Local l_allBinaryLayerManager%, l_maxDistance%, l_farAllbinaryLayer%, l_groupLayerManagerListener%
-    Local l_list%, l_size%, l_allBinaryLayer%, l_ownerLayerInterface%, l_index%, jfirst_N80771%
+    Local l_list%, l_size%, l_allBinaryLayer%, l_ownerLayerInterface%, l_index%, jfirst_N80907%
     Local l_distance%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_maxDistance = 0
@@ -69,12 +69,12 @@ Function FlockingAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
     l_allBinaryLayer = 0
     l_ownerLayerInterface = 0
     l_index = 0
-    jfirst_N80771 = 1
+    jfirst_N80907 = 1
     Repeat
-        If (Not jfirst_N80771) Then
+        If (Not jfirst_N80907) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N80771 = 0
+        jfirst_N80907 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

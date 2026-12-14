@@ -63,7 +63,7 @@ Function AssignWaypointsUtil__s_getInstance_0%()
 End Function
 Function AssignWaypointsUtil__m_set_2__pOO%(this%, p_unitLayer%, p_ownerAdvancedRTSGameLayer%)
     Local l_unitLayer%, l_ownerAdvancedRTSGameLayer%, l_list%, l_unitWaypointBehavior%, l_index%
-    Local jfirst_N79143%, l_ownedWaypointLayer%, l_waypointLayer%, jt_0%, l_e%, l_commonStrings%
+    Local jfirst_N79158%, l_ownedWaypointLayer%, l_waypointLayer%, jt_0%, l_e%, l_commonStrings%
     l_unitLayer = p_unitLayer
     l_ownerAdvancedRTSGameLayer = p_ownerAdvancedRTSGameLayer
     Repeat
@@ -76,12 +76,12 @@ Function AssignWaypointsUtil__m_set_2__pOO%(this%, p_unitLayer%, p_ownerAdvanced
             Exit
         EndIf
         l_index = (jm_size_0(l_list) - 1)
-        jfirst_N79143 = 1
+        jfirst_N79158 = 1
         Repeat
-            If (Not jfirst_N79143) Then
+            If (Not jfirst_N79158) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N79143 = 0
+            jfirst_N79158 = 0
             If (Not (l_index >= 0)) Then
                 Exit
             EndIf

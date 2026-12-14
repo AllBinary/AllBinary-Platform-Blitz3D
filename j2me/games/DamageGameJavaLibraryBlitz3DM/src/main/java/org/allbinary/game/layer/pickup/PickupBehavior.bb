@@ -215,7 +215,7 @@ End Function
 Function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA%(this%, p_pickedUpLayerTypeArray%)
     Local l_pickedUpLayerTypeArray%, l_collidableDestroyableDamageableLayer%, l_partInterfaceArray%
     Local l_size%, l_nextCountedLayerInterfaceFactory%, l_countedPickedUpLayerInterfaceFactory%
-    Local l_index%, jfirst_N74677%, l_index2%, jfirst_N74775%
+    Local l_index%, jfirst_N74692%, l_index2%, jfirst_N74790%
     l_pickedUpLayerTypeArray = p_pickedUpLayerTypeArray
     l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
     l_partInterfaceArray = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer)
@@ -226,12 +226,12 @@ Function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA%(
     l_nextCountedLayerInterfaceFactory = 0
     l_countedPickedUpLayerInterfaceFactory = 0
     l_index = PickupBehavior__uget_countedIndex(this)
-    jfirst_N74677 = 1
+    jfirst_N74692 = 1
     Repeat
-        If (Not jfirst_N74677) Then
+        If (Not jfirst_N74692) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N74677 = 0
+        jfirst_N74692 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -244,9 +244,9 @@ Function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA%(
             Exit
         EndIf
         l_index2 = jr_alen(l_pickedUpLayerTypeArray)
-        jfirst_N74775 = 1
+        jfirst_N74790 = 1
         Repeat
-            jfirst_N74775 = 0
+            jfirst_N74790 = 0
             l_index2 = l_index2 - 1
             If (Not (l_index2 >= 0)) Then
                 Exit
@@ -270,7 +270,7 @@ Function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA%(
 End Function
 Function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI%(this%, p_slotIndex%)
     Local l_slotIndex%, l_currentSlot%, l_collidableDestroyableDamageableLayer%, l_partInterfaceArray%
-    Local l_size%, l_nextCountedLayerInterfaceFactory%, l_index%, jfirst_N75310%
+    Local l_size%, l_nextCountedLayerInterfaceFactory%, l_index%, jfirst_N75325%
     l_slotIndex = p_slotIndex
     l_currentSlot = 0
     l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
@@ -281,12 +281,12 @@ Function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI%(this%, 
     l_size = jr_alen(l_partInterfaceArray)
     l_nextCountedLayerInterfaceFactory = 0
     l_index = PickupBehavior__uget_countedIndex(this)
-    jfirst_N75310 = 1
+    jfirst_N75325 = 1
     Repeat
-        If (Not jfirst_N75310) Then
+        If (Not jfirst_N75325) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75310 = 0
+        jfirst_N75325 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

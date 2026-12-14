@@ -131,18 +131,18 @@ Function GeographicMapTopViewLayerBehavior__m_right_4__pAAOO%(this%, p_geographi
 End Function
 Function GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA%(this%, p_geographicMapInterfaceArray%, p_geographicMapCellTypeArray%)
     Local l_geographicMapInterfaceArray%, l_geographicMapCellTypeArray%, l_size%, l_basicTopViewGeographicMapCellTypeFactory%
-    Local l_index%, jfirst_N72557%
+    Local l_index%, jfirst_N72572%
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
     l_size = jr_alen(l_geographicMapInterfaceArray)
     l_basicTopViewGeographicMapCellTypeFactory = 0
     l_index = 0
-    jfirst_N72557 = 1
+    jfirst_N72572 = 1
     Repeat
-        If (Not jfirst_N72557) Then
+        If (Not jfirst_N72572) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N72557 = 0
+        jfirst_N72572 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -163,18 +163,18 @@ Function GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA%(this%, p_geo
 End Function
 Function GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA%(this%, p_geographicMapInterfaceArray%, p_geographicMapCellTypeArray%)
     Local l_geographicMapInterfaceArray%, l_geographicMapCellTypeArray%, l_size%, l_basicTopViewGeographicMapCellTypeFactory%
-    Local l_index%, jfirst_N72922%
+    Local l_index%, jfirst_N72937%
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
     l_size = jr_alen(l_geographicMapInterfaceArray)
     l_basicTopViewGeographicMapCellTypeFactory = 0
     l_index = 0
-    jfirst_N72922 = 1
+    jfirst_N72937 = 1
     Repeat
-        If (Not jfirst_N72922) Then
+        If (Not jfirst_N72937) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N72922 = 0
+        jfirst_N72937 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

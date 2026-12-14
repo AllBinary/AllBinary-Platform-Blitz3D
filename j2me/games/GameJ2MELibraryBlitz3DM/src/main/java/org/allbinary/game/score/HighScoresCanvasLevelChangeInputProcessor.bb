@@ -92,7 +92,7 @@ Function HighScoresCanvasLevelChangeInputProcessor__m_close_0%(this%)
     Return 0
 End Function
 Function HighScoresCanvasLevelChangeInputProcessor__m_update_0%(this%)
-    Local l_list%, l_size%, l_index%, jfirst_N79925%, l_anyType%, l_key%
+    Local l_list%, l_size%, l_index%, jfirst_N80030%, l_anyType%, l_key%
     l_list = jm_getGameKeyEventList_0(this)
     If (jexc <> 0) Then
         Return 0
@@ -102,12 +102,12 @@ Function HighScoresCanvasLevelChangeInputProcessor__m_update_0%(this%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N79925 = 1
+    jfirst_N80030 = 1
     Repeat
-        If (Not jfirst_N79925) Then
+        If (Not jfirst_N80030) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N79925 = 0
+        jfirst_N80030 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

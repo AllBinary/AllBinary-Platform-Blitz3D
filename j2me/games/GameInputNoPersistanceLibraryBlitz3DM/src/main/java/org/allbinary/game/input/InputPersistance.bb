@@ -101,7 +101,7 @@ Function InputPersistance__m_loadAll_1__pO%(this%, p_abeClientInformation%)
 End Function
 Function InputPersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hashtable%)
     Local l_abeClientInformation%, l_hashtable%, l_recordStore%, l_gameActionInput%, l_list%
-    Local l_input%, l_inputObjectArray%, l_size%, l_index%, jfirst_N71295%, l_index2%, jfirst_N71420%
+    Local l_input%, l_inputObjectArray%, l_size%, l_index%, jfirst_N71338%, l_index2%, jfirst_N71463%
     l_abeClientInformation = p_abeClientInformation
     l_hashtable = p_hashtable
     PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
@@ -121,12 +121,12 @@ Function InputPersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hash
     EndIf
     l_size = jr_alen(l_inputObjectArray)
     l_index = 0
-    jfirst_N71295 = 1
+    jfirst_N71338 = 1
     Repeat
-        If (Not jfirst_N71295) Then
+        If (Not jfirst_N71338) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71295 = 0
+        jfirst_N71338 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -139,12 +139,12 @@ Function InputPersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hash
             Exit
         EndIf
         l_index2 = 0
-        jfirst_N71420 = 1
+        jfirst_N71463 = 1
         Repeat
-            If (Not jfirst_N71420) Then
+            If (Not jfirst_N71463) Then
                 l_index2 = (l_index2 + 1)
             EndIf
-            jfirst_N71420 = 0
+            jfirst_N71463 = 0
             If (Not (l_index2 < jm_size_0(l_list))) Then
                 Exit
             EndIf

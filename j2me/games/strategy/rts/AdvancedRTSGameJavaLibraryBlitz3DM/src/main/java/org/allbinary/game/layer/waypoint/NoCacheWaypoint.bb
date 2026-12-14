@@ -69,7 +69,7 @@ Function NoCacheWaypoint__m_getPathsListRunnable_1__pO%(this%, p_geographicMapCe
 End Function
 Function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO%(this%, p_startGeographicMapCellPosition%)
     Local l_startGeographicMapCellPosition%, l_endList%, l_endGeographicMapCellPosition%, l_index%
-    Local jfirst_N79718%
+    Local jfirst_N79733%
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition
     l_endList = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this))
     If (jexc <> 0) Then
@@ -81,12 +81,12 @@ Function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO%(this%, p_star
     EndIf
     If (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) Then
         l_index = (jm_size_0(l_endList) - 1)
-        jfirst_N79718 = 1
+        jfirst_N79733 = 1
         Repeat
-            If (Not jfirst_N79718) Then
+            If (Not jfirst_N79733) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N79718 = 0
+            jfirst_N79733 = 0
             If (Not (l_index >= 0)) Then
                 Exit
             EndIf

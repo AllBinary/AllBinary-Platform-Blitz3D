@@ -210,7 +210,7 @@ Function MultipleScrollSelectionHorizontalForm__m_getStartIndex_0%(this%)
     Return 0
 End Function
 Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO%(this%, p_graphics%)
-    Local l_graphics%, l_start%, l_size%, l_dx%, l_dy%, l_item%, l_index%, jfirst_N77537%, jt_0%
+    Local l_graphics%, l_start%, l_size%, l_dx%, l_dy%, l_item%, l_index%, jfirst_N77557%, jt_0%
     Local l_e%
     l_graphics = p_graphics
     Repeat
@@ -238,12 +238,12 @@ Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO%(this%, p_graphics
         EndIf
         l_item = 0
         l_index = l_start
-        jfirst_N77537 = 1
+        jfirst_N77557 = 1
         Repeat
-            If (Not jfirst_N77537) Then
+            If (Not jfirst_N77557) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N77537 = 0
+            jfirst_N77557 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

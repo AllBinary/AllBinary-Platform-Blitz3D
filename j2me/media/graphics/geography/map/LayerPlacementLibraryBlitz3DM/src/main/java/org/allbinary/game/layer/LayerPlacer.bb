@@ -45,7 +45,7 @@ Function LayerPlacer__new_2%(p_layerInterfaceVisitor%, p_dimension%)
     Return 0
 End Function
 Function LayerPlacer__m_processList_1__pO%(this%, p_list%)
-    Local l_list%, l_size%, l_layerPlacementInterface%, l_index%, jfirst_N70008%
+    Local l_list%, l_size%, l_layerPlacementInterface%, l_index%, jfirst_N70066%
     l_list = p_list
     l_size = jm_size_0(l_list)
     If (jexc <> 0) Then
@@ -53,12 +53,12 @@ Function LayerPlacer__m_processList_1__pO%(this%, p_list%)
     EndIf
     l_layerPlacementInterface = 0
     l_index = 0
-    jfirst_N70008 = 1
+    jfirst_N70066 = 1
     Repeat
-        If (Not jfirst_N70008) Then
+        If (Not jfirst_N70066) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70008 = 0
+        jfirst_N70066 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

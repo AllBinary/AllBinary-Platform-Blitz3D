@@ -59,7 +59,7 @@ Function CamelCaseUtil__s_getInstance_0%()
 End Function
 Function CamelCaseUtil__m_getAsCamelCase_2__pSO%(this%, p_string%, p_stringBuilder%)
     Local l_string%, l_stringBuilder%, l_stringValidationUtil%, l_list%, l_tokenizer%, l_size%
-    Local l_word%, l_i%, jfirst_N68086%, jt_0%
+    Local l_word%, l_i%, jfirst_N69269%, jt_0%
     l_string = p_string
     l_stringBuilder = p_stringBuilder
     l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
@@ -88,12 +88,12 @@ Function CamelCaseUtil__m_getAsCamelCase_2__pSO%(this%, p_string%, p_stringBuild
     EndIf
     l_word = 0
     l_i = 0
-    jfirst_N68086 = 1
+    jfirst_N69269 = 1
     Repeat
-        If (Not jfirst_N68086) Then
+        If (Not jfirst_N69269) Then
             l_i = (l_i + 1)
         EndIf
-        jfirst_N68086 = 0
+        jfirst_N69269 = 0
         If (Not (l_i < l_size)) Then
             Exit
         EndIf

@@ -207,7 +207,7 @@ Function GameConfigurationUtil__m_setDefault_1__pO%(this%, p_gauge%)
 End Function
 Function GameConfigurationUtil__m_updateChallange_2__pOO%(this%, p_gameOptionsForm%, p_gameConfiguration%)
     Local l_gameOptionsForm%, l_gameConfiguration%, l_gameConfigurationSingleton%, l_gameConfigurationCentral%
-    Local l_size%, l_index%, jfirst_N79827%, l_item%, l_gauge%, l_name%, l_nextGameConfiguration%
+    Local l_size%, l_index%, jfirst_N80665%, l_item%, l_gauge%, l_name%, l_nextGameConfiguration%
     l_gameOptionsForm = p_gameOptionsForm
     l_gameConfiguration = p_gameConfiguration
     l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0()
@@ -244,12 +244,12 @@ Function GameConfigurationUtil__m_updateChallange_2__pOO%(this%, p_gameOptionsFo
             Return 0
         EndIf
         l_index = 0
-        jfirst_N79827 = 1
+        jfirst_N80665 = 1
         Repeat
-            If (Not jfirst_N79827) Then
+            If (Not jfirst_N80665) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N79827 = 0
+            jfirst_N80665 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

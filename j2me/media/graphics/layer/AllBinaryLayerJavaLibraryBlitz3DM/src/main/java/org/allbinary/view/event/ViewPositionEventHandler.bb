@@ -97,12 +97,12 @@ Function ViewPositionEventHandler__m_removeListener_1__pO%(this%, p_eventListene
     Return 0
 End Function
 Function ViewPositionEventHandler__m_fireEvent_1__pO%(this%, p_eventObject%)
-    Local l_eventObject%, l_index%, jfirst_N69686%, l_layerInterface%, jt_0%, l_e%
+    Local l_eventObject%, l_index%, jfirst_N69701%, l_layerInterface%, jt_0%, l_e%
     l_eventObject = p_eventObject
     l_index = jm_size_0(ViewPositionEventHandler__uget_list(this))
-    jfirst_N69686 = 1
+    jfirst_N69701 = 1
     Repeat
-        jfirst_N69686 = 0
+        jfirst_N69701 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

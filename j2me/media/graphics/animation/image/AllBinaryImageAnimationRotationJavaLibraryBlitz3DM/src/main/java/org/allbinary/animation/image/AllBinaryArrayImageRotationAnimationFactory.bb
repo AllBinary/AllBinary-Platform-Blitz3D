@@ -107,7 +107,7 @@ Function AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII%(this%, p
     Return 0
 End Function
 Function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI%(this%, p_instanceId%)
-    Local l_instanceId%, l_scaledImageArray%, l_size%, l_image%, l_index%, jfirst_N74391%, jt_0%
+    Local l_instanceId%, l_scaledImageArray%, l_size%, l_image%, l_index%, jfirst_N74418%, jt_0%
     l_instanceId = p_instanceId
     l_scaledImageArray = jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this)))
     If (jexc <> 0) Then
@@ -119,12 +119,12 @@ Function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI%(this%
         Return 0
     EndIf
     l_index = 0
-    jfirst_N74391 = 1
+    jfirst_N74418 = 1
     Repeat
-        If (Not jfirst_N74391) Then
+        If (Not jfirst_N74418) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N74391 = 0
+        jfirst_N74418 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

@@ -67,16 +67,16 @@ Function OpenGLImageCache__m_addListener_1__pO%(this%, p_renderer%)
     Return 0
 End Function
 Function OpenGLImageCache__m_update_1__pO%(this%, p_gl%)
-    Local l_gl%, l_index%, jfirst_N77471%, l_openGLESImage%
+    Local l_gl%, l_index%, jfirst_N77576%, l_openGLESImage%
     l_gl = p_gl
     OpenGLImageCache__uset_gl(this, l_gl)
     l_index = (jm_size_0(OpenGLImageCache__uget_list(this)) - 1)
-    jfirst_N77471 = 1
+    jfirst_N77576 = 1
     Repeat
-        If (Not jfirst_N77471) Then
+        If (Not jfirst_N77576) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N77471 = 0
+        jfirst_N77576 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

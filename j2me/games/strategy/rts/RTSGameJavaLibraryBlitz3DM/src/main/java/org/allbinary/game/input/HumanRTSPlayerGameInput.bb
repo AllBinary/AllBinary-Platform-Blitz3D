@@ -215,7 +215,7 @@ Function HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO%(this%, p_l
 End Function
 Function HumanRTSPlayerGameInput__m_makeSelection_0%(this%)
     Local l_rtsLayerList%, l_rectX1%, l_rectY1%, l_rectX2%, l_rectY2%, l_stringBuffer%, l_rtsLayer%
-    Local l_index%, jfirst_N100889%, l_viewPosition%, l_gameLayer%, l_lastRTSLayer%
+    Local l_index%, jfirst_N101017%, l_viewPosition%, l_gameLayer%, l_lastRTSLayer%
     l_rtsLayerList = jgetf_rtsLayerList(jm_getPlayerOwnedRTSLayers_0(jm_getRtsPlayerLayerInterface_0(this)))
     If (jexc <> 0) Then
         Return 0
@@ -292,12 +292,12 @@ Function HumanRTSPlayerGameInput__m_makeSelection_0%(this%)
     EndIf
     l_rtsLayer = 0
     l_index = (jm_size_0(l_rtsLayerList) - 1)
-    jfirst_N100889 = 1
+    jfirst_N101017 = 1
     Repeat
-        If (Not jfirst_N100889) Then
+        If (Not jfirst_N101017) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N100889 = 0
+        jfirst_N101017 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -388,16 +388,16 @@ Function HumanRTSPlayerGameInput__m_makeSelection_0%(this%)
     Return 0
 End Function
 Function HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO%(this%, p_layerManager%)
-    Local l_layerManager%, l_index%, jfirst_N102105%, l_motionGestureEvent%, l_motionGestureInput%
+    Local l_layerManager%, l_index%, jfirst_N102233%, l_motionGestureEvent%, l_motionGestureInput%
     Local l_point%
     l_layerManager = p_layerManager
     l_index = (jm_size_0(jm_getMotionGestureInputList_0(this)) - 1)
-    jfirst_N102105 = 1
+    jfirst_N102233 = 1
     Repeat
-        If (Not jfirst_N102105) Then
+        If (Not jfirst_N102233) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N102105 = 0
+        jfirst_N102233 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

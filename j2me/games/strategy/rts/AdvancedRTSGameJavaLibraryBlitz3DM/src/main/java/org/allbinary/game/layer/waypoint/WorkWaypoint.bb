@@ -51,7 +51,7 @@ Function WorkWaypoint__new_1%(p_ownerLayer%)
 End Function
 Function WorkWaypoint__m_visit_1__pO%(this%, p_unitLayer%)
     Local l_unitLayer%, l_size%, l_occupyList%, l_outOfResources%, l_geologicalGeographicMapCellPosition%
-    Local l_geologicalResource%, l_index%, jfirst_N79331%, l_maxResourceLoad%, l_waypointInfoHudPaintable%
+    Local l_geologicalResource%, l_index%, jfirst_N79346%, l_maxResourceLoad%, l_waypointInfoHudPaintable%
     Local l_unitWaypointBehavior%, l_rtsLayer%
     l_unitLayer = p_unitLayer
     If (jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) <> jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0)) Then
@@ -70,9 +70,9 @@ Function WorkWaypoint__m_visit_1__pO%(this%, p_unitLayer%)
         l_geologicalGeographicMapCellPosition = 0
         l_geologicalResource = 0
         l_index = jm_size_0(l_occupyList)
-        jfirst_N79331 = 1
+        jfirst_N79346 = 1
         Repeat
-            jfirst_N79331 = 0
+            jfirst_N79346 = 0
             l_index = l_index - 1
             If (Not (l_index >= 0)) Then
                 Exit

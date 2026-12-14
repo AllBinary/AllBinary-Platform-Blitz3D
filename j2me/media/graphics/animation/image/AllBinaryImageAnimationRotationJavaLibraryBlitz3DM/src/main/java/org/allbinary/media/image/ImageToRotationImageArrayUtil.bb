@@ -55,7 +55,7 @@ Function ImageToRotationImageArrayUtil__new_0%()
 End Function
 Function ImageToRotationImageArrayUtil__m_generate_3__pOII%(this%, p_image%, p_angleIncrement%, p_totalAngle%)
     Local l_image%, l_angleIncrement%, l_totalAngle%, l_imageRotationUtil%, l_totalFrames%, l_imageArray%
-    Local l_index%, jfirst_N70815%
+    Local l_index%, jfirst_N70842%
     l_image = p_image
     l_angleIncrement = p_angleIncrement
     l_totalAngle = p_totalAngle
@@ -73,12 +73,12 @@ Function ImageToRotationImageArrayUtil__m_generate_3__pOII%(this%, p_image%, p_a
         Return 0
     EndIf
     l_index = 1
-    jfirst_N70815 = 1
+    jfirst_N70842 = 1
     Repeat
-        If (Not jfirst_N70815) Then
+        If (Not jfirst_N70842) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70815 = 0
+        jfirst_N70842 = 0
         If (Not (l_index < l_totalFrames)) Then
             Exit
         EndIf

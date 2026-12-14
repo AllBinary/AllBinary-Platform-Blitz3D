@@ -192,8 +192,8 @@ Function ClientInformation__m_isSameId_1__pS%(this%, p_alicenseId%)
     Return 0
 End Function
 Function ClientInformation__m_isLargerOrDifferentServerList_1__pO%(this%, p_list%)
-    Local l_list%, l_size%, l_currentSize%, l_index%, jfirst_N89900%, l_newServerName%, l_index2%
-    Local jfirst_N89982%, l_nextOldServerName%
+    Local l_list%, l_size%, l_currentSize%, l_index%, jfirst_N89949%, l_newServerName%, l_index2%
+    Local jfirst_N90031%, l_nextOldServerName%
     l_list = p_list
     l_size = (jm_size_0(l_list) - 1)
     If (jexc <> 0) Then
@@ -207,12 +207,12 @@ Function ClientInformation__m_isLargerOrDifferentServerList_1__pO%(this%, p_list
         Return 1
     EndIf
     l_index = l_size
-    jfirst_N89900 = 1
+    jfirst_N89949 = 1
     Repeat
-        If (Not jfirst_N89900) Then
+        If (Not jfirst_N89949) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N89900 = 0
+        jfirst_N89949 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -221,12 +221,12 @@ Function ClientInformation__m_isLargerOrDifferentServerList_1__pO%(this%, p_list
             Exit
         EndIf
         l_index2 = l_currentSize
-        jfirst_N89982 = 1
+        jfirst_N90031 = 1
         Repeat
-            If (Not jfirst_N89982) Then
+            If (Not jfirst_N90031) Then
                 l_index2 = (l_index2 - 1)
             EndIf
-            jfirst_N89982 = 0
+            jfirst_N90031 = 0
             If (Not (l_index2 >= 0)) Then
                 Exit
             EndIf

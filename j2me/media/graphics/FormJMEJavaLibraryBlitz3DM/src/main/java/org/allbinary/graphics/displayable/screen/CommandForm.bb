@@ -154,18 +154,18 @@ Function CommandForm__m_addCommand_1__pO%(this%, p_command%)
     Return 0
 End Function
 Function CommandForm__m_removeAllCommands_0%(this%)
-    Local l_size%, l_index%, jfirst_N77903%
+    Local l_size%, l_index%, jfirst_N78666%
     l_size = jm_size_0(CommandForm__uget_commandStack(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = 0
-    jfirst_N77903 = 1
+    jfirst_N78666 = 1
     Repeat
-        If (Not jfirst_N77903) Then
+        If (Not jfirst_N78666) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N77903 = 0
+        jfirst_N78666 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

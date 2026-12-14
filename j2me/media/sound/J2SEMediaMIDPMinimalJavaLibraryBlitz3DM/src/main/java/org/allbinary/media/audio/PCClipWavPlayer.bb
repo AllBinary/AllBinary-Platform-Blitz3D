@@ -242,7 +242,7 @@ Function PCClipWavPlayer__m_getDuration_0%(this%)
     Return 0
 End Function
 Function PCClipWavPlayer__m_update_1__pO%(this%, p_event%)
-    Local l_event%, l_size%, l_index%, jfirst_N85687%, l_listener%
+    Local l_event%, l_size%, l_index%, jfirst_N85747%, l_listener%
     l_event = p_event
     If (jm_equals_1__hU(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type())) <> 0) Then
         l_size = jm_size_0(PCClipWavPlayer__uget_listenersList(this))
@@ -250,12 +250,12 @@ Function PCClipWavPlayer__m_update_1__pO%(this%, p_event%)
             Return 0
         EndIf
         l_index = 0
-        jfirst_N85687 = 1
+        jfirst_N85747 = 1
         Repeat
-            If (Not jfirst_N85687) Then
+            If (Not jfirst_N85747) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N85687 = 0
+            jfirst_N85747 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

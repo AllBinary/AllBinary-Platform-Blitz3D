@@ -60,7 +60,7 @@ Function CheatGameInputProcessor__new_1%(p_gameCanvas%)
     Return 0
 End Function
 Function CheatGameInputProcessor__m_update_0%(this%)
-    Local l_gameLayerManager%, l_list%, l_size%, l_index%, jfirst_N83136%, l_anyType%, l_key%
+    Local l_gameLayerManager%, l_list%, l_size%, l_index%, jfirst_N83214%, l_anyType%, l_key%
     Local jt_0%, l_e%
     Repeat
         l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this))
@@ -76,12 +76,12 @@ Function CheatGameInputProcessor__m_update_0%(this%)
             Exit
         EndIf
         l_index = 0
-        jfirst_N83136 = 1
+        jfirst_N83214 = 1
         Repeat
-            If (Not jfirst_N83136) Then
+            If (Not jfirst_N83214) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N83136 = 0
+            jfirst_N83214 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

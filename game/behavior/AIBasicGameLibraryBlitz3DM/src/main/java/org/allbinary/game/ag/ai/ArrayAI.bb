@@ -41,16 +41,16 @@ Function ArrayAI__new_3%(p_artificialIntelligenceInterface%, p_ownerLayerInterfa
     Return 0
 End Function
 Function ArrayAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
-    Local l_allBinaryLayerManager%, l_size%, l_index%, jfirst_N70194%
+    Local l_allBinaryLayerManager%, l_size%, l_index%, jfirst_N70209%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this))
     l_index = 0
-    jfirst_N70194 = 1
+    jfirst_N70209 = 1
     Repeat
-        If (Not jfirst_N70194) Then
+        If (Not jfirst_N70209) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70194 = 0
+        jfirst_N70209 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

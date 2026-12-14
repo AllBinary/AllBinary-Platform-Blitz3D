@@ -124,7 +124,7 @@ Function RecordStoreHighScores__m_getRecordId_1__pO%(this%, p_abeClientInformati
 End Function
 Function RecordStoreHighScores__m_addHighScore_1__pO%(this%, p_newHighScore%)
     Local l_newHighScore%, l_recordStore%, l_highScoreBytes%, l_recordId%, jt_0%, l_e%, jt_1%
-    Local jt_2%, jsave_N74206%, jt_3%
+    Local jt_2%, jsave_N74249%, jt_3%
     l_newHighScore = p_newHighScore
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
     Repeat
@@ -198,7 +198,7 @@ Function RecordStoreHighScores__m_addHighScore_1__pO%(this%, p_newHighScore%)
             EndIf
         EndIf
     EndIf
-    jsave_N74206 = jexc
+    jsave_N74249 = jexc
     jexc = 0
     Repeat
         If (l_recordStore <> 0) Then
@@ -229,7 +229,7 @@ Function RecordStoreHighScores__m_addHighScore_1__pO%(this%, p_newHighScore%)
         Return 0
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N74206
+        jexc = jsave_N74249
     EndIf
     If (jexc <> 0) Then
         Return 0
@@ -240,7 +240,7 @@ End Function
 Function RecordStoreHighScores__m_removeLowestHighScore_0%(this%)
     Local l_recordStore%, l_recordEnum%, l_scoreComparator%, l_bestHighScore%, l_recordAsBytes%
     Local l_byteArrayInputStream%, l_inputStream%, l_id%, l_name%, l_nextScore%, l_nextCurrentHighScore%
-    Local jt_0%, l_e%, jt_1%, jsave_N75288%, jt_2%
+    Local jt_0%, l_e%, jt_1%, jsave_N75331%, jt_2%
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
     Repeat
         l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
@@ -334,7 +334,7 @@ Function RecordStoreHighScores__m_removeLowestHighScore_0%(this%)
             EndIf
         EndIf
     EndIf
-    jsave_N75288 = jexc
+    jsave_N75331 = jexc
     jexc = 0
     Repeat
         If (l_recordStore <> 0) Then
@@ -365,7 +365,7 @@ Function RecordStoreHighScores__m_removeLowestHighScore_0%(this%)
         Return 0
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N75288
+        jexc = jsave_N75331
     EndIf
     If (jexc <> 0) Then
         Return 0
@@ -376,7 +376,7 @@ End Function
 Function RecordStoreHighScores__m_load_0%(this%)
     Local l_recordStore%, l_recordEnum%, l_recordAsBytes%, l_byteArrayInputStream%, l_inputStream%
     Local l_id%, l_name%, l_score%, l_newHighScore%, l_list%, l_size%, l_lastIndex%, l_index%
-    Local jfirst_N77882%, l_highScore%, jt_0%, l_e%, jt_1%, jt_2%, jt_3%, jt_4%, jsave_N76851%
+    Local jfirst_N77925%, l_highScore%, jt_0%, l_e%, jt_1%, jt_2%, jt_3%, jt_4%, jsave_N76894%
     Local jt_5%
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
     Repeat
@@ -436,12 +436,12 @@ Function RecordStoreHighScores__m_load_0%(this%)
                     EndIf
                     l_lastIndex = l_size
                     l_index = 0
-                    jfirst_N77882 = 1
+                    jfirst_N77925 = 1
                     Repeat
-                        If (Not jfirst_N77882) Then
+                        If (Not jfirst_N77925) Then
                             l_index = (l_index + 1)
                         EndIf
-                        jfirst_N77882 = 0
+                        jfirst_N77925 = 0
                         If (Not (l_index < l_size)) Then
                             Exit
                         EndIf
@@ -540,7 +540,7 @@ Function RecordStoreHighScores__m_load_0%(this%)
             EndIf
         EndIf
     EndIf
-    jsave_N76851 = jexc
+    jsave_N76894 = jexc
     jexc = 0
     Repeat
         If (l_recordStore <> 0) Then
@@ -571,7 +571,7 @@ Function RecordStoreHighScores__m_load_0%(this%)
         Return 0
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N76851
+        jexc = jsave_N76894
     EndIf
     If (jexc <> 0) Then
         Return 0
@@ -598,7 +598,7 @@ Function RecordStoreHighScores__m_isTooManyHighScores_0%(this%)
     Return 0
 End Function
 Function RecordStoreHighScores__m_isBestScore_1__pO%(this%, p_newHighScore%)
-    Local l_newHighScore%, l_list%, l_size%, l_index%, jfirst_N79105%, l_highScore%, jt_0%, l_e%
+    Local l_newHighScore%, l_list%, l_size%, l_index%, jfirst_N79148%, l_highScore%, jt_0%, l_e%
     l_newHighScore = p_newHighScore
     Repeat
         If (jm_isTooManyHighScores_0(this) = 0) Then
@@ -617,12 +617,12 @@ Function RecordStoreHighScores__m_isBestScore_1__pO%(this%, p_newHighScore%)
                 Exit
             EndIf
             l_index = 0
-            jfirst_N79105 = 1
+            jfirst_N79148 = 1
             Repeat
-                If (Not jfirst_N79105) Then
+                If (Not jfirst_N79148) Then
                     l_index = (l_index + 1)
                 EndIf
-                jfirst_N79105 = 0
+                jfirst_N79148 = 0
                 If (Not (l_index < l_size)) Then
                     Exit
                 EndIf
@@ -672,7 +672,7 @@ Function RecordStoreHighScores__m_isBestScore_1__pO%(this%, p_newHighScore%)
     Return 0
 End Function
 Function RecordStoreHighScores__m_toString_0%(this%)
-    Local l_stringBuffer%, l_list%, l_size%, l_index%, jfirst_N79856%, l_highScore%
+    Local l_stringBuffer%, l_list%, l_size%, l_index%, jfirst_N79899%, l_highScore%
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
         Return 0
@@ -690,12 +690,12 @@ Function RecordStoreHighScores__m_toString_0%(this%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N79856 = 1
+    jfirst_N79899 = 1
     Repeat
-        If (Not jfirst_N79856) Then
+        If (Not jfirst_N79899) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N79856 = 0
+        jfirst_N79899 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

@@ -105,7 +105,7 @@ Function RTSLayerHudPaintable__m_updateSelectionInfo_0%(this%)
     Return 0
 End Function
 Function RTSLayerHudPaintable__m_paint_1__pO%(this%, p_graphics%)
-    Local l_graphics%, l_size%, l_index%, jfirst_N77858%
+    Local l_graphics%, l_size%, l_index%, jfirst_N77873%
     l_graphics = p_graphics
     SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
     If (jexc <> 0) Then
@@ -113,12 +113,12 @@ Function RTSLayerHudPaintable__m_paint_1__pO%(this%, p_graphics%)
     EndIf
     l_size = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this))
     l_index = 0
-    jfirst_N77858 = 1
+    jfirst_N77873 = 1
     Repeat
-        If (Not jfirst_N77858) Then
+        If (Not jfirst_N77873) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N77858 = 0
+        jfirst_N77873 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

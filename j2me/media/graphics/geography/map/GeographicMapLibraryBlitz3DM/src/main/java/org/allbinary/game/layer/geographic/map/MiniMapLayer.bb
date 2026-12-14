@@ -118,7 +118,7 @@ Function MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO%(this%, p_
 End Function
 Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO%(this%, p_geographicMapCellPositionEvent%)
     Local l_geographicMapCellPositionEvent%, l_colorCompositeInterface%, l_layerIndex%, l_size%
-    Local l_nextColorCompositeInterface%, l_index%, jfirst_N73839%, l_geographicMapCellPosition%
+    Local l_nextColorCompositeInterface%, l_index%, jfirst_N73866%, l_geographicMapCellPosition%
     Local l_point%, l_basicColor%
     l_geographicMapCellPositionEvent = p_geographicMapCellPositionEvent
     l_colorCompositeInterface = jm_getSource_0(l_geographicMapCellPositionEvent)
@@ -132,12 +132,12 @@ Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO%(this%, p_geogra
     EndIf
     l_nextColorCompositeInterface = 0
     l_index = 0
-    jfirst_N73839 = 1
+    jfirst_N73866 = 1
     Repeat
-        If (Not jfirst_N73839) Then
+        If (Not jfirst_N73866) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N73839 = 0
+        jfirst_N73866 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -193,7 +193,7 @@ Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO%(this%, p_geogra
 End Function
 Function MiniMapLayer__m_paintDots_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_localPositionList%, l_localBasicColorList%, l_length%, l_point%, l_basicColor%
-    Local l_index%, jfirst_N74695%
+    Local l_index%, jfirst_N74722%
     l_graphics = p_graphics
     l_localPositionList = MiniMapLayer__uget_positionList(this)
     l_localBasicColorList = MiniMapLayer__uget_basicColorList(this)
@@ -204,9 +204,9 @@ Function MiniMapLayer__m_paintDots_1__pO%(this%, p_graphics%)
     l_point = 0
     l_basicColor = 0
     l_index = l_length
-    jfirst_N74695 = 1
+    jfirst_N74722 = 1
     Repeat
-        jfirst_N74695 = 0
+        jfirst_N74722 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

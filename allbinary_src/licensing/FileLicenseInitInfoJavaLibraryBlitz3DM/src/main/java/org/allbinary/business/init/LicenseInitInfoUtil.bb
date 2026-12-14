@@ -86,7 +86,7 @@ Function LicenseInitInfoUtil__m_setFilePath_1__pS%(this%, p_filePath%)
 End Function
 Function LicenseInitInfoUtil__m_write_1__pO%(this%, p_initData%)
     Local l_initData%, l_tsUtil%, l_dataOutputStream%, l_licenseIdCrypted%, l_numberOfLicenseServers%
-    Local l_licenseServerCrypted%, l_index%, jfirst_N71528%, jt_0%, l_e%
+    Local l_licenseServerCrypted%, l_index%, jfirst_N71648%, jt_0%, l_e%
     l_initData = p_initData
     If (LicenseInitInfoUtil__uget_filePath(this) = jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this))) Then
         LicenseInitInfoUtil__uset_filePath(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
@@ -121,12 +121,12 @@ Function LicenseInitInfoUtil__m_write_1__pO%(this%, p_initData%)
         EndIf
         l_licenseServerCrypted = 0
         l_index = 0
-        jfirst_N71528 = 1
+        jfirst_N71648 = 1
         Repeat
-            If (Not jfirst_N71528) Then
+            If (Not jfirst_N71648) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N71528 = 0
+            jfirst_N71648 = 0
             If (Not (l_index < l_numberOfLicenseServers)) Then
                 Exit
             EndIf
@@ -178,7 +178,7 @@ End Function
 Function LicenseInitInfoUtil__m_readAgain_1__pI%(this%, p_initializeCounter%)
     Local l_initializeCounter%, l_METHOD_NAME%, l_fileStreamFactory%, l_iFile%, l_iData%, l_initInfo%
     Local l_decodedByteArray%, l_licenseIdDecoded%, l_numberOfLicenseServers%, l_NEXT_FILE%
-    Local l_licenseServerDecoded%, l_index%, jfirst_N72911%, jt_0%, l_e%, jt_1%, l_e2%
+    Local l_licenseServerDecoded%, l_index%, jfirst_N73031%, jt_0%, l_e%, jt_1%, l_e2%
     l_initializeCounter = p_initializeCounter
     l_METHOD_NAME = jr_str(jls_133fd712f4ec75a6)
     If (LicenseInitInfoUtil__uget_filePath(this) = jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this))) Then
@@ -231,12 +231,12 @@ Function LicenseInitInfoUtil__m_readAgain_1__pI%(this%, p_initializeCounter%)
             EndIf
             l_licenseServerDecoded = 0
             l_index = 0
-            jfirst_N72911 = 1
+            jfirst_N73031 = 1
             Repeat
-                If (Not jfirst_N72911) Then
+                If (Not jfirst_N73031) Then
                     l_index = (l_index + 1)
                 EndIf
-                jfirst_N72911 = 0
+                jfirst_N73031 = 0
                 If (Not (l_index < l_numberOfLicenseServers)) Then
                     Exit
                 EndIf

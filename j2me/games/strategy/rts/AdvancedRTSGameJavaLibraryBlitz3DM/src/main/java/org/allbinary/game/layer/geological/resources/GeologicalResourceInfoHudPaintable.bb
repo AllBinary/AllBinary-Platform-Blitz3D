@@ -75,7 +75,7 @@ Function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO%(this%, p
     Return 0
 End Function
 Function GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0%(this%)
-    Local l_rtsLayer%, l_list%, l_total%, l_index%, jfirst_N77123%, l_geographicMapCellPosition%
+    Local l_rtsLayer%, l_list%, l_total%, l_index%, jfirst_N77138%, l_geographicMapCellPosition%
     WaypointInfoHudPaintable__m_updateSelectionInfo_0(this)
     If (jexc <> 0) Then
         Return 0
@@ -87,9 +87,9 @@ Function GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0%(this%)
     EndIf
     l_total = 0
     l_index = jm_size_0(l_list)
-    jfirst_N77123 = 1
+    jfirst_N77138 = 1
     Repeat
-        jfirst_N77123 = 0
+        jfirst_N77138 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

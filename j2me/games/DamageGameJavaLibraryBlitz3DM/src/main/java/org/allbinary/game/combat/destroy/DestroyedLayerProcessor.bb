@@ -64,7 +64,7 @@ Function DestroyedLayerProcessor__s_getInstance_0%()
 End Function
 Function DestroyedLayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerManager%)
     Local l_allBinaryLayerManager%, l_list%, l_size%, l_destroyedEventHandler%, l_destroyEventCircularStaticPool%
-    Local l_destroyedEvent%, l_layerInterface%, l_index%, jfirst_N74046%, l_layerInterfaceCanBeNull%
+    Local l_destroyedEvent%, l_layerInterface%, l_index%, jfirst_N74061%, l_layerInterfaceCanBeNull%
     Local l_commonStrings%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_list = jm_getList_0(this)
@@ -86,12 +86,12 @@ Function DestroyedLayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerManage
     l_destroyedEvent = 0
     l_layerInterface = 0
     l_index = 0
-    jfirst_N74046 = 1
+    jfirst_N74061 = 1
     Repeat
-        If (Not jfirst_N74046) Then
+        If (Not jfirst_N74061) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N74046 = 0
+        jfirst_N74061 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

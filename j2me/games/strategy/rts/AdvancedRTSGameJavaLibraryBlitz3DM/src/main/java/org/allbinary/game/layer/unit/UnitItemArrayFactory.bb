@@ -118,15 +118,15 @@ Function UnitItemArrayFactory__m_getResources_0%(this%)
     Return 0
 End Function
 Function UnitItemArrayFactory__m_indexOf_1__pO%(this%, p_basicGameResources%)
-    Local l_basicGameResources%, l_index%, jfirst_N78789%
+    Local l_basicGameResources%, l_index%, jfirst_N78902%
     l_basicGameResources = p_basicGameResources
     l_index = (jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)
-    jfirst_N78789 = 1
+    jfirst_N78902 = 1
     Repeat
-        If (Not jfirst_N78789) Then
+        If (Not jfirst_N78902) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N78789 = 0
+        jfirst_N78902 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

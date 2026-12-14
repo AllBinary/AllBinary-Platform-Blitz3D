@@ -189,19 +189,19 @@ Function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII%(this%, p_graphics%,
     Return 0
 End Function
 Function ImageArrayBaseRotationAnimation__m_close_0%(this%)
-    Local l_disposalUtil%, l_size2%, l_index%, jfirst_N75155%, l_size%, jfirst_N75324%
+    Local l_disposalUtil%, l_size2%, l_index%, jfirst_N75182%, l_size%, jfirst_N75351%
     l_disposalUtil = DisposalUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
     l_index = 0
-    jfirst_N75155 = 1
+    jfirst_N75182 = 1
     Repeat
-        If (Not jfirst_N75155) Then
+        If (Not jfirst_N75182) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75155 = 0
+        jfirst_N75182 = 0
         If (Not (l_index < l_size2)) Then
             Exit
         EndIf
@@ -215,12 +215,12 @@ Function ImageArrayBaseRotationAnimation__m_close_0%(this%)
     EndIf
     l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
     l_index = 0
-    jfirst_N75324 = 1
+    jfirst_N75351 = 1
     Repeat
-        If (Not jfirst_N75324) Then
+        If (Not jfirst_N75351) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75324 = 0
+        jfirst_N75351 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -240,19 +240,19 @@ Function ImageArrayBaseRotationAnimation__m_close_0%(this%)
     Return 0
 End Function
 Function ImageArrayBaseRotationAnimation__m_finalize_0%(this%)
-    Local l_disposalUtil%, l_size2%, l_index%, jfirst_N75613%, l_size%, jfirst_N75782%
+    Local l_disposalUtil%, l_size2%, l_index%, jfirst_N75640%, l_size%, jfirst_N75809%
     l_disposalUtil = DisposalUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
     l_index = 0
-    jfirst_N75613 = 1
+    jfirst_N75640 = 1
     Repeat
-        If (Not jfirst_N75613) Then
+        If (Not jfirst_N75640) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75613 = 0
+        jfirst_N75640 = 0
         If (Not (l_index < l_size2)) Then
             Exit
         EndIf
@@ -266,12 +266,12 @@ Function ImageArrayBaseRotationAnimation__m_finalize_0%(this%)
     EndIf
     l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
     l_index = 0
-    jfirst_N75782 = 1
+    jfirst_N75809 = 1
     Repeat
-        If (Not jfirst_N75782) Then
+        If (Not jfirst_N75809) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75782 = 0
+        jfirst_N75809 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

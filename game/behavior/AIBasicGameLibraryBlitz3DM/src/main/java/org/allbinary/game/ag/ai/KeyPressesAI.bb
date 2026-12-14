@@ -21,7 +21,7 @@ Function KeyPressesAI__initFields%(this%)
 End Function
 Function KeyPressesAI__init_3%(this%, p_hashtable%, p_ownerLayerInterface%, p_gameInput%)
     Local l_hashtable%, l_ownerLayerInterface%, l_gameInput%, l_objectArray%, l_size%, l_index%
-    Local jfirst_N71134%
+    Local jfirst_N71192%
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
@@ -40,12 +40,12 @@ Function KeyPressesAI__init_3%(this%, p_hashtable%, p_ownerLayerInterface%, p_ga
     EndIf
     l_size = jr_alen(l_objectArray)
     l_index = 0
-    jfirst_N71134 = 1
+    jfirst_N71192 = 1
     Repeat
-        If (Not jfirst_N71134) Then
+        If (Not jfirst_N71192) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71134 = 0
+        jfirst_N71192 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -72,16 +72,16 @@ Function KeyPressesAI__new_3%(p_hashtable%, p_ownerLayerInterface%, p_gameInput%
     Return 0
 End Function
 Function KeyPressesAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
-    Local l_allBinaryLayerManager%, l_index%, jfirst_N71417%
+    Local l_allBinaryLayerManager%, l_index%, jfirst_N71475%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     If (KeyPressesAI__uget_on(this) <> 0) Then
         l_index = 0
-        jfirst_N71417 = 1
+        jfirst_N71475 = 1
         Repeat
-            If (Not jfirst_N71417) Then
+            If (Not jfirst_N71475) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N71417 = 0
+            jfirst_N71475 = 0
             If (Not (l_index < jr_alen(KeyPressesAI__uget_keys(this)))) Then
                 Exit
             EndIf

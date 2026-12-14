@@ -307,7 +307,7 @@ Function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI%(this%, p_rtsPlay
 End Function
 Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI%(this%, p_rtsPlayerLayerInterface%, p_layerManager%, p_layerInterface%, p_itemIndex%)
     Local l_rtsPlayerLayerInterface%, l_layerManager%, l_layerInterface%, l_itemIndex%, l_geographicMapCellPositionArea%
-    Local l_occupyList%, l_geographicMapCellType%, l_index%, jfirst_N92558%, l_geographicMapCompositeInterface%
+    Local l_occupyList%, l_geographicMapCellType%, l_index%, jfirst_N93322%, l_geographicMapCompositeInterface%
     Local l_geographicMapInterface%, l_raceTrackGeographicMapCellTypeFactory%, l_cost%, l_capital%
     Local l_stringBuffer%
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
@@ -328,12 +328,12 @@ Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI%(this%, p_rtsPlayerLayerI
     EndIf
     l_geographicMapCellType = 0
     l_index = (jm_size_0(l_occupyList) - 1)
-    jfirst_N92558 = 1
+    jfirst_N93322 = 1
     Repeat
-        If (Not jfirst_N92558) Then
+        If (Not jfirst_N93322) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N92558 = 0
+        jfirst_N93322 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

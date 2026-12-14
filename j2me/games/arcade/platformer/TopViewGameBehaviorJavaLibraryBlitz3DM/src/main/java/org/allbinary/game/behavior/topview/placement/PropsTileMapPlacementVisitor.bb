@@ -44,7 +44,7 @@ Function PropsTileMapPlacementVisitor__new_0%()
 End Function
 Function PropsTileMapPlacementVisitor__m_visit_2__pOA%(this%, p_lastMap%, p_mapData%)
     Local l_lastMap%, l_mapData%, l_layerIndex%, l_tileLayer%, l_mapArray%, l_size%, l_size2%
-    Local l_index%, jfirst_N70340%, l_index2%, jfirst_N70348%, l_randomInt%
+    Local l_index%, jfirst_N70367%, l_index2%, jfirst_N70375%, l_randomInt%
     l_lastMap = p_lastMap
     l_mapData = p_mapData
     l_layerIndex = 0
@@ -62,22 +62,22 @@ Function PropsTileMapPlacementVisitor__m_visit_2__pOA%(this%, p_lastMap%, p_mapD
         Return 0
     EndIf
     l_index = 0
-    jfirst_N70340 = 1
+    jfirst_N70367 = 1
     Repeat
-        If (Not jfirst_N70340) Then
+        If (Not jfirst_N70367) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70340 = 0
+        jfirst_N70367 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
         l_index2 = 0
-        jfirst_N70348 = 1
+        jfirst_N70375 = 1
         Repeat
-            If (Not jfirst_N70348) Then
+            If (Not jfirst_N70375) Then
                 l_index2 = (l_index2 + 1)
             EndIf
-            jfirst_N70348 = 0
+            jfirst_N70375 = 0
             If (Not (l_index2 < l_size2)) Then
                 Exit
             EndIf
@@ -175,8 +175,8 @@ Function PropsTileMapPlacementVisitor__m_visit_2__pOA%(this%, p_lastMap%, p_mapD
 End Function
 Function PropsTileMapPlacementVisitor__m_visit2_4__pAAII%(this%, p_mapArray%, p_mapData%, p_index%, p_index2%)
     Local l_mapArray%, l_mapData%, l_index%, l_index2%, l_commonStrings%, l_countX%, l_countY%
-    Local l_index3%, l_index4%, jfirst_N71962%, jt_0%, l_index5%, jfirst_N72182%, l_index6%
-    Local jfirst_N72190%, jt_1%, l_x%, l_y%, jt_2%, jt_3%
+    Local l_index3%, l_index4%, jfirst_N71989%, jt_0%, l_index5%, jfirst_N72209%, l_index6%
+    Local jfirst_N72217%, jt_1%, l_x%, l_y%, jt_2%, jt_3%
     l_mapArray = p_mapArray
     l_mapData = p_mapData
     l_index = p_index
@@ -189,12 +189,12 @@ Function PropsTileMapPlacementVisitor__m_visit2_4__pAAII%(this%, p_mapArray%, p_
     l_countY = 0
     l_index3 = (l_index - 1)
     l_index4 = (l_index2 - 1)
-    jfirst_N71962 = 1
+    jfirst_N71989 = 1
     Repeat
-        If (Not jfirst_N71962) Then
+        If (Not jfirst_N71989) Then
             l_index4 = (l_index4 - 1)
         EndIf
-        jfirst_N71962 = 0
+        jfirst_N71989 = 0
         If (Not (l_index4 > 0)) Then
             Exit
         EndIf
@@ -209,22 +209,22 @@ Function PropsTileMapPlacementVisitor__m_visit2_4__pAAII%(this%, p_mapArray%, p_
         If jt_0 Then
             If ((l_countX > 10) And (l_countY > 10)) Then
                 l_index5 = (l_index3 + 1)
-                jfirst_N72182 = 1
+                jfirst_N72209 = 1
                 Repeat
-                    If (Not jfirst_N72182) Then
+                    If (Not jfirst_N72209) Then
                         l_index5 = (l_index5 + 1)
                     EndIf
-                    jfirst_N72182 = 0
+                    jfirst_N72209 = 0
                     If (Not (l_index5 < (l_index - 1))) Then
                         Exit
                     EndIf
                     l_index6 = (l_index4 + 1)
-                    jfirst_N72190 = 1
+                    jfirst_N72217 = 1
                     Repeat
-                        If (Not jfirst_N72190) Then
+                        If (Not jfirst_N72217) Then
                             l_index6 = (l_index6 + 1)
                         EndIf
-                        jfirst_N72190 = 0
+                        jfirst_N72217 = 0
                         If (Not (l_index6 < (l_index2 - 1))) Then
                             Exit
                         EndIf

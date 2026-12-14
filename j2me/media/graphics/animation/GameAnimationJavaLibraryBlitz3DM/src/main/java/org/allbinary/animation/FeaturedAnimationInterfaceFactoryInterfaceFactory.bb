@@ -61,7 +61,7 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS
     Return 0
 End Function
 Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII%(this%, p_resource%, p_x%, p_y%)
-    Local l_resource%, l_x%, l_y%, l_pointFactory%, l_list%, l_scale%, l_size%, l_index%, jfirst_N69182%
+    Local l_resource%, l_x%, l_y%, l_pointFactory%, l_list%, l_scale%, l_size%, l_index%, jfirst_N69194%
     Local l_featureInterface%, l_rectangle%
     l_resource = p_resource
     l_x = p_x
@@ -83,12 +83,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__
         Return 0
     EndIf
     l_index = 0
-    jfirst_N69182 = 1
+    jfirst_N69194 = 1
     Repeat
-        If (Not jfirst_N69182) Then
+        If (Not jfirst_N69194) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69182 = 0
+        jfirst_N69194 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -132,9 +132,9 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS%(this%, 
 End Function
 Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS%(this%, p_resource%)
     Local l_resource%, l_list%, l_resourceTypeAvailableList%, l_size%, l_featureInterface%, l_animationInterfaceFactoryInterface%
-    Local l_index%, jfirst_N70174%, l_NO_ANIMATION_AVAILABLE_FROM%, l_FOR_FACTORIES%, l_FOR_RESOURCE%
-    Local l_HAS_KEY%, l_RESOURCES_LABEL%, l_stringBuffer%, l_size2%, jfirst_N71419%, jfirst_N71660%
-    Local jfirst_N70538%, l_result%
+    Local l_index%, jfirst_N70186%, l_NO_ANIMATION_AVAILABLE_FROM%, l_FOR_FACTORIES%, l_FOR_RESOURCE%
+    Local l_HAS_KEY%, l_RESOURCES_LABEL%, l_stringBuffer%, l_size2%, jfirst_N71431%, jfirst_N71672%
+    Local jfirst_N70550%, l_result%
     l_resource = p_resource
     l_list = jm_getList_0(this)
     If (jexc <> 0) Then
@@ -151,12 +151,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
     l_featureInterface = 0
     l_animationInterfaceFactoryInterface = 0
     l_index = 0
-    jfirst_N70174 = 1
+    jfirst_N70186 = 1
     Repeat
-        If (Not jfirst_N70174) Then
+        If (Not jfirst_N70186) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70174 = 0
+        jfirst_N70186 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -216,12 +216,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
             Return 0
         EndIf
         l_index = 0
-        jfirst_N71419 = 1
+        jfirst_N71431 = 1
         Repeat
-            If (Not jfirst_N71419) Then
+            If (Not jfirst_N71431) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N71419 = 0
+            jfirst_N71431 = 0
             If (Not (l_index < l_size2)) Then
                 Exit
             EndIf
@@ -246,12 +246,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
             Return 0
         EndIf
         l_index = 0
-        jfirst_N71660 = 1
+        jfirst_N71672 = 1
         Repeat
-            If (Not jfirst_N71660) Then
+            If (Not jfirst_N71672) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N71660 = 0
+            jfirst_N71672 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -295,12 +295,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
             Return 0
         EndIf
         l_index = 0
-        jfirst_N70538 = 1
+        jfirst_N70550 = 1
         Repeat
-            If (Not jfirst_N70538) Then
+            If (Not jfirst_N70550) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N70538 = 0
+            jfirst_N70550 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

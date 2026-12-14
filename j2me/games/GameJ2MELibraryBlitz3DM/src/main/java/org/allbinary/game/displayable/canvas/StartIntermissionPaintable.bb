@@ -118,7 +118,7 @@ Function StartIntermissionPaintable__m_updateMeasurement_1__pO%(this%, p_graphic
     Return 0
 End Function
 Function StartIntermissionPaintable__m_paint_1__pO%(this%, p_graphics%)
-    Local l_graphics%, l_existingFont%, l_displayInfo%, l_beginWidth%, l_index%, jfirst_N83722%
+    Local l_graphics%, l_existingFont%, l_displayInfo%, l_beginWidth%, l_index%, jfirst_N83800%
     l_graphics = p_graphics
     jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
     If (jexc <> 0) Then
@@ -142,12 +142,12 @@ Function StartIntermissionPaintable__m_paint_1__pO%(this%, p_graphics%)
     EndIf
     l_beginWidth = 0
     l_index = (jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1)
-    jfirst_N83722 = 1
+    jfirst_N83800 = 1
     Repeat
-        If (Not jfirst_N83722) Then
+        If (Not jfirst_N83800) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N83722 = 0
+        jfirst_N83800 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -178,7 +178,7 @@ Function StartIntermissionPaintable__m_paint_1__pO%(this%, p_graphics%)
     Return 0
 End Function
 Function StartIntermissionPaintable__m_update_0%(this%)
-    Local l_level%, l_index%, jfirst_N84468%
+    Local l_level%, l_index%, jfirst_N84546%
     l_level = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this))))
     If (jexc <> 0) Then
         Return 0
@@ -188,12 +188,12 @@ Function StartIntermissionPaintable__m_update_0%(this%)
         Return 0
     EndIf
     l_index = (jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1)
-    jfirst_N84468 = 1
+    jfirst_N84546 = 1
     Repeat
-        If (Not jfirst_N84468) Then
+        If (Not jfirst_N84546) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N84468 = 0
+        jfirst_N84546 = 0
         If (Not (l_index >= 1)) Then
             Exit
         EndIf

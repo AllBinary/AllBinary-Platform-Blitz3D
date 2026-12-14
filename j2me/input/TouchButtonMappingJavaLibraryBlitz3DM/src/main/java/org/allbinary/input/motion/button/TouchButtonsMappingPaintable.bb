@@ -90,7 +90,7 @@ Function TouchButtonsMappingPaintable__m_init_0%(this%)
 End Function
 Function TouchButtonsMappingPaintable__m_createPaintableTable_0%(this%)
     Local l_totalColumns%, l_totalRows%, l_paintableTable%, l_cellPositionFactory%, l_commonButtons%
-    Local l_index%, jfirst_N70377%, l_rowIndex%, jfirst_N70385%
+    Local l_index%, jfirst_N70404%, l_rowIndex%, jfirst_N70412%
     l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
     If (jexc <> 0) Then
         Return 0
@@ -112,22 +112,22 @@ Function TouchButtonsMappingPaintable__m_createPaintableTable_0%(this%)
         Return 0
     EndIf
     l_index = (l_totalColumns - 1)
-    jfirst_N70377 = 1
+    jfirst_N70404 = 1
     Repeat
-        If (Not jfirst_N70377) Then
+        If (Not jfirst_N70404) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N70377 = 0
+        jfirst_N70404 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
         l_rowIndex = (l_totalRows - 1)
-        jfirst_N70385 = 1
+        jfirst_N70412 = 1
         Repeat
-            If (Not jfirst_N70385) Then
+            If (Not jfirst_N70412) Then
                 l_rowIndex = (l_rowIndex - 1)
             EndIf
-            jfirst_N70385 = 0
+            jfirst_N70412 = 0
             If (Not (l_rowIndex >= 0)) Then
                 Exit
             EndIf
@@ -148,8 +148,8 @@ Function TouchButtonsMappingPaintable__m_createPaintableTable_0%(this%)
     Return 0
 End Function
 Function TouchButtonsMappingPaintable__m_paint_1__pO%(this%, p_graphics%)
-    Local l_graphics%, l_totalColumns%, l_totalRows%, l_index%, jfirst_N70882%, l_rowIndex%
-    Local jfirst_N70890%
+    Local l_graphics%, l_totalColumns%, l_totalRows%, l_index%, jfirst_N70909%, l_rowIndex%
+    Local jfirst_N70917%
     l_graphics = p_graphics
     l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
     If (jexc <> 0) Then
@@ -160,22 +160,22 @@ Function TouchButtonsMappingPaintable__m_paint_1__pO%(this%, p_graphics%)
         Return 0
     EndIf
     l_index = (l_totalColumns - 1)
-    jfirst_N70882 = 1
+    jfirst_N70909 = 1
     Repeat
-        If (Not jfirst_N70882) Then
+        If (Not jfirst_N70909) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N70882 = 0
+        jfirst_N70909 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
         l_rowIndex = (l_totalRows - 1)
-        jfirst_N70890 = 1
+        jfirst_N70917 = 1
         Repeat
-            If (Not jfirst_N70890) Then
+            If (Not jfirst_N70917) Then
                 l_rowIndex = (l_rowIndex - 1)
             EndIf
-            jfirst_N70890 = 0
+            jfirst_N70917 = 0
             If (Not (l_rowIndex >= 0)) Then
                 Exit
             EndIf

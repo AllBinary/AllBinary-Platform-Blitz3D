@@ -183,7 +183,7 @@ Function MultipassNoCacheWaypoint__m_getPathsList_3__pOOO%(this%, p_geographicMa
 End Function
 Function MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO%(this%, p_startGeographicMapCellPosition%)
     Local l_startGeographicMapCellPosition%, l_endList%, l_endGeographicMapCellPosition%, l_index%
-    Local jfirst_N82012%
+    Local jfirst_N82027%
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition
     l_endList = jm_getEndGeographicMapCellPositionList_0(MultipassNoCacheWaypoint__uget_ownerLayer(this))
     If (jexc <> 0) Then
@@ -195,12 +195,12 @@ Function MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO%(this
     EndIf
     If (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) Then
         l_index = (jm_size_0(l_endList) - 1)
-        jfirst_N82012 = 1
+        jfirst_N82027 = 1
         Repeat
-            If (Not jfirst_N82012) Then
+            If (Not jfirst_N82027) Then
                 l_index = (l_index - 1)
             EndIf
-            jfirst_N82012 = 0
+            jfirst_N82027 = 0
             If (Not (l_index >= 0)) Then
                 Exit
             EndIf

@@ -64,15 +64,15 @@ Function AllBinaryLayerManager__m_setLayerProcessorArray_1__pA%(this%, p_layerPr
     Return 0
 End Function
 Function AllBinaryLayerManager__m_log_0%(this%)
-    Local l_size%, l_index%, jfirst_N70008%, l_layerProcessorInterface%
+    Local l_size%, l_index%, jfirst_N70023%, l_layerProcessorInterface%
     l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
     l_index = 0
-    jfirst_N70008 = 1
+    jfirst_N70023 = 1
     Repeat
-        If (Not jfirst_N70008) Then
+        If (Not jfirst_N70023) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70008 = 0
+        jfirst_N70023 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -121,7 +121,7 @@ Function AllBinaryLayerManager__m_appendAt_2__pOI%(this%, p_layerInterface%, p_i
     Return 0
 End Function
 Function AllBinaryLayerManager__m_appendProcessors_1__pO%(this%, p_layerInterface%)
-    Local l_layerInterface%, l_layerProcessorInterface%, l_index%, jfirst_N70619%
+    Local l_layerInterface%, l_layerProcessorInterface%, l_index%, jfirst_N70634%
     l_layerInterface = p_layerInterface
     jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
     If (jexc <> 0) Then
@@ -133,9 +133,9 @@ Function AllBinaryLayerManager__m_appendProcessors_1__pO%(this%, p_layerInterfac
     EndIf
     l_layerProcessorInterface = 0
     l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
-    jfirst_N70619 = 1
+    jfirst_N70634 = 1
     Repeat
-        jfirst_N70619 = 0
+        jfirst_N70634 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -158,7 +158,7 @@ Function AllBinaryLayerManager__m_appendProcessors_1__pO%(this%, p_layerInterfac
     Return 0
 End Function
 Function AllBinaryLayerManager__m_remove_1__pO%(this%, p_layerInterface%)
-    Local l_layerInterface%, l_layerProcessorInterface%, l_index%, jfirst_N70987%
+    Local l_layerInterface%, l_layerProcessorInterface%, l_index%, jfirst_N71002%
     l_layerInterface = p_layerInterface
     jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
     If (jexc <> 0) Then
@@ -170,9 +170,9 @@ Function AllBinaryLayerManager__m_remove_1__pO%(this%, p_layerInterface%)
     EndIf
     l_layerProcessorInterface = 0
     l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
-    jfirst_N70987 = 1
+    jfirst_N71002 = 1
     Repeat
-        jfirst_N70987 = 0
+        jfirst_N71002 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -197,16 +197,16 @@ Function AllBinaryLayerManager__m_remove_1__pO%(this%, p_layerInterface%)
     Return 0
 End Function
 Function AllBinaryLayerManager__m_process_0%(this%)
-    Local l_layerProcessorInterface%, l_size%, l_index%, jfirst_N71317%
+    Local l_layerProcessorInterface%, l_size%, l_index%, jfirst_N71332%
     l_layerProcessorInterface = 0
     l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
     l_index = 0
-    jfirst_N71317 = 1
+    jfirst_N71332 = 1
     Repeat
-        If (Not jfirst_N71317) Then
+        If (Not jfirst_N71332) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71317 = 0
+        jfirst_N71332 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -226,16 +226,16 @@ Function AllBinaryLayerManager__m_process_0%(this%)
     Return 0
 End Function
 Function AllBinaryLayerManager__m_cleanup_0%(this%)
-    Local l_layerProcessorInterface%, l_size%, l_index%, jfirst_N71574%
+    Local l_layerProcessorInterface%, l_size%, l_index%, jfirst_N71589%
     l_layerProcessorInterface = 0
     l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
     l_index = 0
-    jfirst_N71574 = 1
+    jfirst_N71589 = 1
     Repeat
-        If (Not jfirst_N71574) Then
+        If (Not jfirst_N71589) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71574 = 0
+        jfirst_N71589 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

@@ -77,7 +77,7 @@ End Function
 Function RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosition_2__pII%(this%, p_column%, p_row%)
     Local l_column%, l_row%, l_nonRoadGeographicMapCellPosition%, l_geographicMapCellPositionFactory%
     Local l_baseRaceTrackGeographicMap%, l_raceTrackGeographicMapCellTypeFactory%, l_geographicMapCellPosition%
-    Local l_raceTrackGeographicMapCellType%, l_index%, jfirst_N75470%
+    Local l_raceTrackGeographicMapCellType%, l_index%, jfirst_N75528%
     l_column = p_column
     l_row = p_row
     l_nonRoadGeographicMapCellPosition = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
@@ -109,9 +109,9 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCe
     l_geographicMapCellPosition = 0
     l_raceTrackGeographicMapCellType = 0
     l_index = jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this))
-    jfirst_N75470 = 1
+    jfirst_N75528 = 1
     Repeat
-        jfirst_N75470 = 0
+        jfirst_N75528 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -155,7 +155,7 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI%(this%, p_all
     Local l_allBinaryLayerManager%, l_index%, l_geographicMapCellPosition%, l_randomGeographicMapCellPosition%
     Local l_dropCellPositionHistory%, l_direction%, l_objectCanBeNull%, l_point%, l_x%, l_y%
     Local l_z%, l_layerInterface%, l_baseRaceTrackGeographicMap%, l_list%, l_geographicMapCellType%
-    Local l_index2%, jfirst_N77226%
+    Local l_index2%, jfirst_N77284%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_index = p_index
     l_geographicMapCellPosition = jm_get_1__hI(RaceTrackAdjacentDropCellPositionGenerator__uget_list(this), l_index)
@@ -223,9 +223,9 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI%(this%, p_all
         EndIf
         l_geographicMapCellType = 0
         l_index2 = jm_size_0(l_list)
-        jfirst_N77226 = 1
+        jfirst_N77284 = 1
         Repeat
-            jfirst_N77226 = 0
+            jfirst_N77284 = 0
             l_index2 = l_index2 - 1
             If (Not (l_index2 >= 0)) Then
                 Exit

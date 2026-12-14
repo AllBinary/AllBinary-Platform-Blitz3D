@@ -92,14 +92,14 @@ Function InputToGameKeyMapping__new_0%()
     Return 0
 End Function
 Function InputToGameKeyMapping__m_clear_0%(this%)
-    Local l_index%, jfirst_N75509%
+    Local l_index%, jfirst_N75587%
     l_index = (jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1)
-    jfirst_N75509 = 1
+    jfirst_N75587 = 1
     Repeat
-        If (Not jfirst_N75509) Then
+        If (Not jfirst_N75587) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N75509 = 0
+        jfirst_N75587 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -127,15 +127,15 @@ Function InputToGameKeyMapping__m_removeAll_0%(this%)
     Return 0
 End Function
 Function InputToGameKeyMapping__m_addMapping_1__pO%(this%, p_inputToGameKeyMapping%)
-    Local l_inputToGameKeyMapping%, l_index%, jfirst_N75745%, l_input%
+    Local l_inputToGameKeyMapping%, l_index%, jfirst_N75823%, l_input%
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
     l_index = (jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1)
-    jfirst_N75745 = 1
+    jfirst_N75823 = 1
     Repeat
-        If (Not jfirst_N75745) Then
+        If (Not jfirst_N75823) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N75745 = 0
+        jfirst_N75823 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -157,16 +157,16 @@ Function InputToGameKeyMapping__m_addMapping_1__pO%(this%, p_inputToGameKeyMappi
     Return 0
 End Function
 Function InputToGameKeyMapping__m_addAll_2__pOO%(this%, p_input%, p_list%)
-    Local l_input%, l_list%, l_index%, jfirst_N76064%, l_mappedToInput%
+    Local l_input%, l_list%, l_index%, jfirst_N76142%, l_mappedToInput%
     l_input = p_input
     l_list = p_list
     l_index = (jm_size_0(l_list) - 1)
-    jfirst_N76064 = 1
+    jfirst_N76142 = 1
     Repeat
-        If (Not jfirst_N76064) Then
+        If (Not jfirst_N76142) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N76064 = 0
+        jfirst_N76142 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -246,7 +246,7 @@ Function InputToGameKeyMapping__m_getMaxMappable_0%(this%)
     Return 0
 End Function
 Function InputToGameKeyMapping__m_getReverseInstance_1__pI%(this%, p_id%)
-    Local l_id%, l_list%, l_inputFactory%, l_index%, jfirst_N77178%, l_input%
+    Local l_id%, l_list%, l_inputFactory%, l_index%, jfirst_N77256%, l_input%
     l_id = p_id
     l_list = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -257,12 +257,12 @@ Function InputToGameKeyMapping__m_getReverseInstance_1__pI%(this%, p_id%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N77178 = 1
+    jfirst_N77256 = 1
     Repeat
-        If (Not jfirst_N77178) Then
+        If (Not jfirst_N77256) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N77178 = 0
+        jfirst_N77256 = 0
         If (Not (l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)))) Then
             Exit
         EndIf
@@ -320,14 +320,14 @@ Function InputToGameKeyMapping__m_initGameKey_2__pOO%(this%, p_canvas%, p_gameKe
     Return 0
 End Function
 Function InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO%(this%, p_canvas%)
-    Local l_canvas%, l_nextKey%, l_smallestKey%, l_index%, jfirst_N78087%
+    Local l_canvas%, l_nextKey%, l_smallestKey%, l_index%, jfirst_N78165%
     l_canvas = p_canvas
     l_nextKey = 0
     l_smallestKey = 0
     l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
-    jfirst_N78087 = 1
+    jfirst_N78165 = 1
     Repeat
-        jfirst_N78087 = 0
+        jfirst_N78165 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -348,8 +348,8 @@ Function InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO%(this%, p_c
     Return 0
 End Function
 Function InputToGameKeyMapping__m_init_1__pO%(this%, p_canvas%)
-    Local l_canvas%, l_negativePlatformToGameKeyMapping%, l_smallestKey%, l_index%, jfirst_N78612%
-    Local jfirst_N78762%, jt_0%, l_t%
+    Local l_canvas%, l_negativePlatformToGameKeyMapping%, l_smallestKey%, l_index%, jfirst_N78690%
+    Local jfirst_N78840%, jt_0%, l_t%
     l_canvas = p_canvas
     Repeat
         l_negativePlatformToGameKeyMapping = jr_newArray(0)
@@ -370,9 +370,9 @@ Function InputToGameKeyMapping__m_init_1__pO%(this%, p_canvas%)
                 Exit
             EndIf
             l_index = jr_alen(l_negativePlatformToGameKeyMapping)
-            jfirst_N78612 = 1
+            jfirst_N78690 = 1
             Repeat
-                jfirst_N78612 = 0
+                jfirst_N78690 = 0
                 l_index = l_index - 1
                 If (Not (l_index >= 0)) Then
                     Exit
@@ -388,9 +388,9 @@ Function InputToGameKeyMapping__m_init_1__pO%(this%, p_canvas%)
             InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this, l_negativePlatformToGameKeyMapping)
         EndIf
         l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
-        jfirst_N78762 = 1
+        jfirst_N78840 = 1
         Repeat
-            jfirst_N78762 = 0
+            jfirst_N78840 = 0
             l_index = l_index - 1
             If (Not (l_index >= 0)) Then
                 Exit

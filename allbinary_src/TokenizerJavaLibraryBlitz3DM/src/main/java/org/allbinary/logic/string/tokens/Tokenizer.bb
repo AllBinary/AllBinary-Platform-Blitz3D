@@ -142,7 +142,7 @@ Function Tokenizer__m_getTokensFromString_2__pSO%(this%, p_string%, p_tokenVecto
     Return 0
 End Function
 Function Tokenizer__m_getTokens_1__pO%(this%, p_stringVector%)
-    Local l_stringVector%, l_tokenHashtable%, l_string%, l_end%, l_size%, l_index%, jfirst_N69647%
+    Local l_stringVector%, l_tokenHashtable%, l_string%, l_end%, l_size%, l_index%, jfirst_N70873%
     l_stringVector = p_stringVector
     l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -158,12 +158,12 @@ Function Tokenizer__m_getTokens_1__pO%(this%, p_stringVector%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N69647 = 1
+    jfirst_N70873 = 1
     Repeat
-        If (Not jfirst_N69647) Then
+        If (Not jfirst_N70873) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69647 = 0
+        jfirst_N70873 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

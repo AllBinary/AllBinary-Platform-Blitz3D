@@ -40,7 +40,7 @@ Function RTSFormInput__initFields%(this%)
     Return 0
 End Function
 Function RTSFormInput__init_1%(this%, p_groupInterfaceArray%)
-    Local l_groupInterfaceArray%, l_size%, l_index%, jfirst_N83598%
+    Local l_groupInterfaceArray%, l_size%, l_index%, jfirst_N84405%
     l_groupInterfaceArray = p_groupInterfaceArray
     Object__init_0(this)
     If (jexc <> 0) Then
@@ -49,12 +49,12 @@ Function RTSFormInput__init_1%(this%, p_groupInterfaceArray%)
     RTSFormInput__initFields(this)
     l_size = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this))
     l_index = 0
-    jfirst_N83598 = 1
+    jfirst_N84405 = 1
     Repeat
-        If (Not jfirst_N83598) Then
+        If (Not jfirst_N84405) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N83598 = 0
+        jfirst_N84405 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

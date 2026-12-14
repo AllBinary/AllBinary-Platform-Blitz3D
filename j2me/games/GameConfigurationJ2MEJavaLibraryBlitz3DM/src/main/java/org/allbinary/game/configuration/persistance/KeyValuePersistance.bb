@@ -54,7 +54,7 @@ End Function
 Function KeyValuePersistance__m_loadAllSize_2__pOI%(this%, p_abeClientInformation%, p_size%)
     Local l_abeClientInformation%, l_size%, l_recordStore%, l_recordEnum%, l_hashtable%, l_name%
     Local l_value%, l_smallIntegerSingletonFactory%, l_stringBuffer%, l_recordAsBytes%, l_byteArrayInputStream%
-    Local l_inputStream%, l_id%, l_index%, jfirst_N72829%, jt_0%, l_e%, jsave_N71857%
+    Local l_inputStream%, l_id%, l_index%, jfirst_N72872%, jt_0%, l_e%, jsave_N71900%
     l_abeClientInformation = p_abeClientInformation
     l_size = p_size
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -112,12 +112,12 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI%(this%, p_abeClientInformatio
                     Exit
                 EndIf
                 l_index = 0
-                jfirst_N72829 = 1
+                jfirst_N72872 = 1
                 Repeat
-                    If (Not jfirst_N72829) Then
+                    If (Not jfirst_N72872) Then
                         l_index = (l_index + 1)
                     EndIf
-                    jfirst_N72829 = 0
+                    jfirst_N72872 = 0
                     If (Not (l_index < l_size)) Then
                         Exit
                     EndIf
@@ -168,7 +168,7 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI%(this%, p_abeClientInformatio
             Return 0
         EndIf
     EndIf
-    jsave_N71857 = jexc
+    jsave_N71900 = jexc
     jexc = 0
     If (l_recordStore <> 0) Then
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)))
@@ -181,7 +181,7 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI%(this%, p_abeClientInformatio
         EndIf
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N71857
+        jexc = jsave_N71900
     EndIf
     If (jexc <> 0) Then
         Return 0
@@ -191,8 +191,8 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI%(this%, p_abeClientInformatio
 End Function
 Function KeyValuePersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_hashtable%)
     Local l_abeClientInformation%, l_hashtable%, l_recordStore%, l_byteArrayOutputStream%, l_outputStream%
-    Local l_value%, l_commonSeps%, l_objectArray%, l_anyType%, l_size%, l_index%, jfirst_N73961%
-    Local l_tsUtil%, l_savedGameBytes%, jt_0%, l_e%, jsave_N73302%
+    Local l_value%, l_commonSeps%, l_objectArray%, l_anyType%, l_size%, l_index%, jfirst_N74004%
+    Local l_tsUtil%, l_savedGameBytes%, jt_0%, l_e%, jsave_N73345%
     l_abeClientInformation = p_abeClientInformation
     l_hashtable = p_hashtable
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -225,12 +225,12 @@ Function KeyValuePersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_h
         l_anyType = 0
         l_size = jr_alen(l_objectArray)
         l_index = 0
-        jfirst_N73961 = 1
+        jfirst_N74004 = 1
         Repeat
-            If (Not jfirst_N73961) Then
+            If (Not jfirst_N74004) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N73961 = 0
+            jfirst_N74004 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -284,7 +284,7 @@ Function KeyValuePersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_h
             Return 0
         EndIf
     EndIf
-    jsave_N73302 = jexc
+    jsave_N73345 = jexc
     jexc = 0
     If (l_recordStore <> 0) Then
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
@@ -297,7 +297,7 @@ Function KeyValuePersistance__m_save_2__pOO%(this%, p_abeClientInformation%, p_h
         EndIf
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N73302
+        jexc = jsave_N73345
     EndIf
     If (jexc <> 0) Then
         Return 0

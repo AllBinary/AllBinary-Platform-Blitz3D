@@ -59,7 +59,7 @@ Function PtsDamageFloaters__initFields%(this%)
     Return 0
 End Function
 Function PtsDamageFloaters__init_1%(this%, p_layerInterface%)
-    Local l_layerInterface%, l_CHAR_ARRAY%, l_index%, jfirst_N70656%
+    Local l_layerInterface%, l_CHAR_ARRAY%, l_index%, jfirst_N70671%
     l_layerInterface = p_layerInterface
     DamageFloaters__init_0(this)
     If (jexc <> 0) Then
@@ -76,12 +76,12 @@ Function PtsDamageFloaters__init_1%(this%, p_layerInterface%)
         Return 0
     EndIf
     l_index = (jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1)
-    jfirst_N70656 = 1
+    jfirst_N70671 = 1
     Repeat
-        If (Not jfirst_N70656) Then
+        If (Not jfirst_N70671) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N70656 = 0
+        jfirst_N70671 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -134,7 +134,7 @@ Function PtsDamageFloaters__m_add_1__pI%(this%, p_damage%)
     Return 0
 End Function
 Function PtsDamageFloaters__m_paint_1__pO%(this%, p_graphics%)
-    Local l_graphics%, l_viewPosition%, l_x%, l_y%, l_index%, jfirst_N71316%, l_delta%
+    Local l_graphics%, l_viewPosition%, l_x%, l_y%, l_index%, jfirst_N71331%, l_delta%
     l_graphics = p_graphics
     l_viewPosition = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(this))
     If (jexc <> 0) Then
@@ -149,12 +149,12 @@ Function PtsDamageFloaters__m_paint_1__pO%(this%, p_graphics%)
         Return 0
     EndIf
     l_index = (jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1)
-    jfirst_N71316 = 1
+    jfirst_N71331 = 1
     Repeat
-        If (Not jfirst_N71316) Then
+        If (Not jfirst_N71331) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N71316 = 0
+        jfirst_N71331 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

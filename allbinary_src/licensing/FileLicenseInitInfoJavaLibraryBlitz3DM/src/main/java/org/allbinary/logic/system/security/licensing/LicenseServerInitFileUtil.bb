@@ -90,7 +90,7 @@ Function LicenseServerInitFileUtil__m_init_0%(this%)
 End Function
 Function LicenseServerInitFileUtil__m_write_0%(this%)
     Local l_fileOutputStream%, l_resourceUtil%, l_filePath%, l_inputStream%, l_fileStreamFactory%
-    Local l_b%, l_index%, jt_0%, l_e%, jsave_N71670%
+    Local l_b%, l_index%, jt_0%, l_e%, jsave_N72461%
     l_fileOutputStream = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this)
     Repeat
         l_resourceUtil = ResourceUtil__s_getInstance_0()
@@ -158,14 +158,14 @@ Function LicenseServerInitFileUtil__m_write_0%(this%)
             Return 0
         EndIf
     EndIf
-    jsave_N71670 = jexc
+    jsave_N72461 = jexc
     jexc = 0
     jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
     If (jexc <> 0) Then
         Return 0
     EndIf
     If (jexc = 0) Then
-        jexc = jsave_N71670
+        jexc = jsave_N72461
     EndIf
     If (jexc <> 0) Then
         Return 0

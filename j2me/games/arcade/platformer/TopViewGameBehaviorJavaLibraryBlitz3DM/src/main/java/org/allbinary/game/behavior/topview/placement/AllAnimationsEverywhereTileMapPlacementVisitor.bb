@@ -34,7 +34,7 @@ Function AllAnimationsEverywhereTileMapPlacementVisitor__new_0%()
     Return 0
 End Function
 Function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA%(this%, p_lastMap%, p_mapData%)
-    Local l_lastMap%, l_mapData%, l_size%, l_size2%, l_index%, jfirst_N67621%, l_index2%, jfirst_N67629%
+    Local l_lastMap%, l_mapData%, l_size%, l_size2%, l_index%, jfirst_N67648%, l_index2%, jfirst_N67656%
     l_lastMap = p_lastMap
     l_mapData = p_mapData
     l_size = jr_alen(l_mapData)
@@ -43,22 +43,22 @@ Function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA%(this%, 
         Return 0
     EndIf
     l_index = 0
-    jfirst_N67621 = 1
+    jfirst_N67648 = 1
     Repeat
-        If (Not jfirst_N67621) Then
+        If (Not jfirst_N67648) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N67621 = 0
+        jfirst_N67648 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
         l_index2 = 0
-        jfirst_N67629 = 1
+        jfirst_N67656 = 1
         Repeat
-            If (Not jfirst_N67629) Then
+            If (Not jfirst_N67656) Then
                 l_index2 = (l_index2 + 7)
             EndIf
-            jfirst_N67629 = 0
+            jfirst_N67656 = 0
             If (Not (l_index2 < l_size2)) Then
                 Exit
             EndIf

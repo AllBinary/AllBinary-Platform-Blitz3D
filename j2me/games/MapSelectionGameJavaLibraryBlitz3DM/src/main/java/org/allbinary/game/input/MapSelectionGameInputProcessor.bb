@@ -178,7 +178,7 @@ Function MapSelectionGameInputProcessor__m_getPlayerGameInput_0%(this%)
     Return 0
     Return 0
 End Function
-; jclass MapSelectionRunnable extends Processor
+; jclass MapSelectionRunnable extends ABRunnable
 ; jfield MapSelectionRunnable jouter inputProcessor
 ; jouter MapSelectionRunnable MapSelectionGameInputProcessor
 Global MapSelectionRunnable__sinit% = 0
@@ -187,7 +187,7 @@ Function MapSelectionRunnable__clinit%()
         Return 0
     EndIf
     MapSelectionRunnable__sinit = 1
-    Processor__clinit()
+    ABRunnable__clinit()
     Return 0
     Return 0
 End Function
@@ -195,30 +195,31 @@ Function MapSelectionRunnable__initFields%(this%)
     Return 0
     Return 0
 End Function
-Function MapSelectionGameInputProcessor__init_1%(this%, p_inputProcessor%)
+Function MapSelectionRunnable__init_2%(this%, p_jouter%, p_inputProcessor%)
     Local l_inputProcessor%
+    MapSelectionRunnable__uset_jouter(this, p_jouter)
     l_inputProcessor = p_inputProcessor
-    Processor__init_0(this)
+    ABRunnable__init_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    MapSelectionGameInputProcessor__initFields(this)
-    MapSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor)
+    MapSelectionRunnable__initFields(this)
+    MapSelectionRunnable__uset_inputProcessor(this, l_inputProcessor)
     Return 0
     Return 0
 End Function
-Function MapSelectionGameInputProcessor__new_1%(p_inputProcessor%)
+Function MapSelectionRunnable__new_2%(p_jouter%, p_inputProcessor%)
     Local this%
-    MapSelectionGameInputProcessor__clinit()
-    this = jnew(jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor)
-    MapSelectionGameInputProcessor__init_1(this, p_inputProcessor)
+    MapSelectionRunnable__clinit()
+    this = jnew(jcid_MapSelectionRunnable, jsize_MapSelectionRunnable)
+    MapSelectionRunnable__init_2(this, p_jouter, p_inputProcessor)
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return this
     Return 0
 End Function
-Function MapSelectionGameInputProcessor__m_run_0%(this%)
+Function MapSelectionRunnable__m_run_0%(this%)
     Local l_track%, l_wave%, jt_0%, l_e%, l_logUtil%, l_commonStrings%
     Repeat
         jm_setRunning_1__hZ(this, 1)
@@ -229,23 +230,23 @@ Function MapSelectionGameInputProcessor__m_run_0%(this%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_track = (jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionGameInputProcessor__uget_inputProcessor(this)))) + 1)
+        l_track = (jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionRunnable__uget_inputProcessor(this)))) + 1)
         If (jexc <> 0) Then
             Exit
         EndIf
-        l_wave = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionGameInputProcessor__uget_inputProcessor(this)), l_track)
+        l_wave = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(this)), l_track)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(this)))), l_wave)
+        jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)))), l_wave)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(this)), 0)
+        jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)), 0)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionGameInputProcessor__uget_inputProcessor(this)))
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(this)))
         If (jexc <> 0) Then
             Exit
         EndIf

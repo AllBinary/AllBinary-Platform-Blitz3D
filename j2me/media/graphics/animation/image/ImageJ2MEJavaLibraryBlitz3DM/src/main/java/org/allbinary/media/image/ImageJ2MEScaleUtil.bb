@@ -54,7 +54,7 @@ Function ImageJ2MEScaleUtil__new_0%()
     Return 0
 End Function
 Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII%(this%, p_images%, p_width%, p_height%)
-    Local l_images%, l_width%, l_height%, l_scaledImages%, l_index%, jfirst_N70315%
+    Local l_images%, l_width%, l_height%, l_scaledImages%, l_index%, jfirst_N70342%
     l_images = p_images
     l_width = p_width
     l_height = p_height
@@ -63,9 +63,9 @@ Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII%(this%, p_images%, p_width%, p
         Return 0
     EndIf
     l_index = jr_alen(l_images)
-    jfirst_N70315 = 1
+    jfirst_N70342 = 1
     Repeat
-        jfirst_N70315 = 0
+        jfirst_N70342 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -85,7 +85,7 @@ End Function
 Function ImageJ2MEScaleUtil__m_scale_3__pOII%(this%, p_image%, p_width%, p_height%)
     Local l_image%, l_width%, l_height%, l_sourceWidth%, l_sourceHeight%, l_originalData%, l_scaledData%
     Local l_heightRatioFactor%, l_widthRatioFactor%, l_scaledIndex%, l_dx%, l_dy%, l_index%
-    Local jfirst_N71158%, l_index2%, jfirst_N71217%, jt_0%, jt_1%, l_scaledImage%
+    Local jfirst_N71185%, l_index2%, jfirst_N71244%, jt_0%, jt_1%, l_scaledImage%
     l_image = p_image
     l_width = p_width
     l_height = p_height
@@ -115,18 +115,18 @@ Function ImageJ2MEScaleUtil__m_scale_3__pOII%(this%, p_image%, p_width%, p_heigh
     l_dx = 0
     l_dy = 0
     l_index = l_height
-    jfirst_N71158 = 1
+    jfirst_N71185 = 1
     Repeat
-        jfirst_N71158 = 0
+        jfirst_N71185 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
         l_dy = jishr(((l_index * l_heightRatioFactor)), 3)
         l_index2 = l_width
-        jfirst_N71217 = 1
+        jfirst_N71244 = 1
         Repeat
-            jfirst_N71217 = 0
+            jfirst_N71244 = 0
             l_index2 = l_index2 - 1
             If (Not (l_index2 >= 0)) Then
                 Exit

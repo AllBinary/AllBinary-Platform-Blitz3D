@@ -282,7 +282,7 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO%(this%, p_ownerLayer%, p_u
     Return 0
     Return 0
 End Function
-; jclass SimpleSteeringVisitor extends CollidableRTSBehavior
+; jclass SimpleSteeringVisitor extends SteeringVisitor
 ; jfield SimpleSteeringVisitor jouter
 ; jouter SimpleSteeringVisitor CollidableUnitBehavior
 Global SimpleSteeringVisitor__sinit% = 0
@@ -291,7 +291,7 @@ Function SimpleSteeringVisitor__clinit%()
         Return 0
     EndIf
     SimpleSteeringVisitor__sinit = 1
-    CollidableRTSBehavior__clinit()
+    SteeringVisitor__clinit()
     Return 0
     Return 0
 End Function
@@ -301,7 +301,7 @@ Function SimpleSteeringVisitor__initFields%(this%)
 End Function
 Function SimpleSteeringVisitor__init_1%(this%, p_jouter%)
     SimpleSteeringVisitor__uset_jouter(this, p_jouter)
-    CollidableRTSBehavior__init_0(this)
+    SteeringVisitor__init_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -319,7 +319,7 @@ Function SimpleSteeringVisitor__new_1%(p_jouter%)
     Return this
     Return 0
 End Function
-Function CollidableUnitBehavior__m_visit_1__pO%(this%, p_anyType%)
+Function SimpleSteeringVisitor__m_visit_1__pO%(this%, p_anyType%)
     Local l_anyType%, l_logUtil%, l_ownerLayer%, l_allbinaryLayer%, l_clear%, jt_0%, l_e%, l_commonStrings%
     l_anyType = p_anyType
     l_logUtil = LogUtil__s_getInstance_0()
@@ -333,7 +333,7 @@ Function CollidableUnitBehavior__m_visit_1__pO%(this%, p_anyType%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            l_clear = jm_steer_2__hOO(this, l_ownerLayer, l_allbinaryLayer)
+            l_clear = jm_steer_2__hOO(SimpleSteeringVisitor__uget_jouter(this), l_ownerLayer, l_allbinaryLayer)
             If (jexc <> 0) Then
                 Exit
             EndIf

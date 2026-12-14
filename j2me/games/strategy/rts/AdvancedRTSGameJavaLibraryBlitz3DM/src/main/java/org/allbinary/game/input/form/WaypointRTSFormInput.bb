@@ -263,7 +263,7 @@ End Function
 Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI%(this%, p_rtsPlayerLayerInterface%, p_layerManager%, p_layerInterface%, p_itemIndex%)
     Local l_rtsPlayerLayerInterface%, l_layerManager%, l_layerInterface%, l_itemIndex%, l_geographicMapCellPositionArea%
     Local l_list%, jt_0%, l_geographicMapCompositeInterface%, l_geographicMapInterface%, l_raceTrackGeographicMapCellTypeFactory%
-    Local l_geographicMapCellType%, l_index%, jfirst_N92894%, l_cost%, l_capital%, l_stringBuffer%
+    Local l_geographicMapCellType%, l_index%, jfirst_N93658%, l_cost%, l_capital%, l_stringBuffer%
     Local l_geographicMapCellPosition%, l_waypointLayer%, l_rtsPlayerGameInput%, l_advancedRTSPlayerLayerInterface%
     Local l_waypointAvancedRTSGameLayer%
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
@@ -314,9 +314,9 @@ Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI%(this%, p_rtsPlayerLayerI
     EndIf
     l_geographicMapCellType = 0
     l_index = jm_size_0(l_list)
-    jfirst_N92894 = 1
+    jfirst_N93658 = 1
     Repeat
-        jfirst_N92894 = 0
+        jfirst_N93658 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

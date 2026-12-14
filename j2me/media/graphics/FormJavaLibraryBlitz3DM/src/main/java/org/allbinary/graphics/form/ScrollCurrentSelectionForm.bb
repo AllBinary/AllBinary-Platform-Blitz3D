@@ -136,7 +136,7 @@ Function ScrollCurrentSelectionForm__m_processTempHorizontalForm_0%(this%)
     Return 0
 End Function
 Function ScrollCurrentSelectionForm__m_processHorizontalForm_0%(this%)
-    Local l_size%, l_totalWidth%, l_item%, l_index%, jfirst_N75084%, l_maxTitleHeight%
+    Local l_size%, l_totalWidth%, l_item%, l_index%, jfirst_N75104%, l_maxTitleHeight%
     l_size = jm_size_0(this)
     If (jexc <> 0) Then
         Return 0
@@ -144,12 +144,12 @@ Function ScrollCurrentSelectionForm__m_processHorizontalForm_0%(this%)
     l_totalWidth = 0
     l_item = 0
     l_index = 0
-    jfirst_N75084 = 1
+    jfirst_N75104 = 1
     Repeat
-        If (Not jfirst_N75084) Then
+        If (Not jfirst_N75104) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75084 = 0
+        jfirst_N75104 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -183,7 +183,7 @@ Function ScrollCurrentSelectionForm__m_processHorizontalForm_0%(this%)
     Return 0
 End Function
 Function ScrollCurrentSelectionForm__m_processVerticalForm_0%(this%)
-    Local l_totalHeight%, l_size%, l_item2%, l_index%, jfirst_N75641%, l_maxTitleHeight%
+    Local l_totalHeight%, l_size%, l_item2%, l_index%, jfirst_N75661%, l_maxTitleHeight%
     l_totalHeight = 0
     l_size = jm_size_0(this)
     If (jexc <> 0) Then
@@ -191,12 +191,12 @@ Function ScrollCurrentSelectionForm__m_processVerticalForm_0%(this%)
     EndIf
     l_item2 = 0
     l_index = 0
-    jfirst_N75641 = 1
+    jfirst_N75661 = 1
     Repeat
-        If (Not jfirst_N75641) Then
+        If (Not jfirst_N75661) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N75641 = 0
+        jfirst_N75661 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -288,7 +288,7 @@ Function ScrollCurrentSelectionForm__m_getDy_0%(this%)
 End Function
 Function ScrollCurrentSelectionForm__m_paint_1__pO%(this%, p_graphics%)
     Local l_graphics%, l_delta%, l_deltaX%, l_deltaY%, l_size%, l_formTypeFactory%, l_item%
-    Local l_index%, jfirst_N77097%, l_diffX%, jt_0%, l_e%
+    Local l_index%, jfirst_N77117%, l_diffX%, jt_0%, l_e%
     l_graphics = p_graphics
     Repeat
         jm_process_0(ScrollCurrentSelectionForm__uget_processor(this))
@@ -314,12 +314,12 @@ Function ScrollCurrentSelectionForm__m_paint_1__pO%(this%, p_graphics%)
         EndIf
         l_item = 0
         l_index = 0
-        jfirst_N77097 = 1
+        jfirst_N77117 = 1
         Repeat
-            If (Not jfirst_N77097) Then
+            If (Not jfirst_N77117) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N77097 = 0
+            jfirst_N77117 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf

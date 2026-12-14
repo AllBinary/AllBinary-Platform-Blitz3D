@@ -74,7 +74,7 @@ End Function
 Function PathAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
     Local l_graphics%, l_x%, l_y%, l_waypointBehaviorBase%, l_geographicMapCellHistory%, l_list%
     Local l_size%, l_geographicMapCompositeInterface%, l_geographicMapInterface%, l_tiledLayer%
-    Local l_geographicMapCellPosition%, l_nextPoint%, l_point%, l_start%, l_index%, jfirst_N76923%
+    Local l_geographicMapCellPosition%, l_nextPoint%, l_point%, l_start%, l_index%, jfirst_N76938%
     Local jt_0%, l_e%
     l_graphics = p_graphics
     l_x = p_x
@@ -112,12 +112,12 @@ Function PathAnimation__m_paintXY_3__pOII%(this%, p_graphics%, p_x%, p_y%)
                 l_point = 0
                 l_start = (l_size - 2)
                 l_index = 0
-                jfirst_N76923 = 1
+                jfirst_N76938 = 1
                 Repeat
-                    If (Not jfirst_N76923) Then
+                    If (Not jfirst_N76938) Then
                         l_index = (l_index + 1)
                     EndIf
-                    jfirst_N76923 = 0
+                    jfirst_N76938 = 0
                     If (Not (l_index < (l_size - 1))) Then
                         Exit
                     EndIf

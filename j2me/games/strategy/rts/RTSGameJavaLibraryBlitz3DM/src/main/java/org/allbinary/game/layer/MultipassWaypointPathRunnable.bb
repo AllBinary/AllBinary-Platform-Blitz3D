@@ -335,7 +335,7 @@ Function MultipassWaypointPathRunnable__m_processEndRunnable_0%(this%)
     Return 0
     Return 0
 End Function
-; jclass FirstRunnable extends WaypointPathRunnableBase
+; jclass FirstRunnable extends ARunnable
 ; jfield FirstRunnable jouter multipassWaypointPathRunnable
 ; jouter FirstRunnable MultipassWaypointPathRunnable
 Global FirstRunnable__sinit% = 0
@@ -344,7 +344,7 @@ Function FirstRunnable__clinit%()
         Return 0
     EndIf
     FirstRunnable__sinit = 1
-    WaypointPathRunnableBase__clinit()
+    ARunnable__clinit()
     Return 0
     Return 0
 End Function
@@ -352,38 +352,39 @@ Function FirstRunnable__initFields%(this%)
     Return 0
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__init_1%(this%, p_multipassWaypointPathRunnable%)
+Function FirstRunnable__init_2%(this%, p_jouter%, p_multipassWaypointPathRunnable%)
     Local l_multipassWaypointPathRunnable%
+    FirstRunnable__uset_jouter(this, p_jouter)
     l_multipassWaypointPathRunnable = p_multipassWaypointPathRunnable
-    WaypointPathRunnableBase__init_0(this)
+    ARunnable__init_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    MultipassWaypointPathRunnable__initFields(this)
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
+    FirstRunnable__initFields(this)
+    FirstRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
     Return 0
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__new_1%(p_multipassWaypointPathRunnable%)
+Function FirstRunnable__new_2%(p_jouter%, p_multipassWaypointPathRunnable%)
     Local this%
-    MultipassWaypointPathRunnable__clinit()
-    this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable)
+    FirstRunnable__clinit()
+    this = jnew(jcid_FirstRunnable, jsize_FirstRunnable)
+    FirstRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable)
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return this
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__m_run_0%(this%)
-    jm_processFirstRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this))
+Function FirstRunnable__m_run_0%(this%)
+    jm_processFirstRunnable_0(FirstRunnable__uget_multipassWaypointPathRunnable(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return 0
     Return 0
 End Function
-; jclass SecondRunnable extends WaypointPathRunnableBase
+; jclass SecondRunnable extends ARunnable
 ; jfield SecondRunnable jouter multipassWaypointPathRunnable
 ; jouter SecondRunnable MultipassWaypointPathRunnable
 Global SecondRunnable__sinit% = 0
@@ -392,7 +393,7 @@ Function SecondRunnable__clinit%()
         Return 0
     EndIf
     SecondRunnable__sinit = 1
-    WaypointPathRunnableBase__clinit()
+    ARunnable__clinit()
     Return 0
     Return 0
 End Function
@@ -400,38 +401,39 @@ Function SecondRunnable__initFields%(this%)
     Return 0
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__init_1%(this%, p_multipassWaypointPathRunnable%)
+Function SecondRunnable__init_2%(this%, p_jouter%, p_multipassWaypointPathRunnable%)
     Local l_multipassWaypointPathRunnable%
+    SecondRunnable__uset_jouter(this, p_jouter)
     l_multipassWaypointPathRunnable = p_multipassWaypointPathRunnable
-    WaypointPathRunnableBase__init_0(this)
+    ARunnable__init_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    MultipassWaypointPathRunnable__initFields(this)
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
+    SecondRunnable__initFields(this)
+    SecondRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
     Return 0
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__new_1%(p_multipassWaypointPathRunnable%)
+Function SecondRunnable__new_2%(p_jouter%, p_multipassWaypointPathRunnable%)
     Local this%
-    MultipassWaypointPathRunnable__clinit()
-    this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable)
+    SecondRunnable__clinit()
+    this = jnew(jcid_SecondRunnable, jsize_SecondRunnable)
+    SecondRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable)
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return this
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__m_run_0%(this%)
-    jm_processSecondRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this))
+Function SecondRunnable__m_run_0%(this%)
+    jm_processSecondRunnable_0(SecondRunnable__uget_multipassWaypointPathRunnable(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return 0
     Return 0
 End Function
-; jclass EndRunnable extends WaypointPathRunnableBase
+; jclass EndRunnable extends ARunnable
 ; jfield EndRunnable jouter multipassWaypointPathRunnable
 ; jouter EndRunnable MultipassWaypointPathRunnable
 Global EndRunnable__sinit% = 0
@@ -440,7 +442,7 @@ Function EndRunnable__clinit%()
         Return 0
     EndIf
     EndRunnable__sinit = 1
-    WaypointPathRunnableBase__clinit()
+    ARunnable__clinit()
     Return 0
     Return 0
 End Function
@@ -448,31 +450,32 @@ Function EndRunnable__initFields%(this%)
     Return 0
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__init_1%(this%, p_multipassWaypointPathRunnable%)
+Function EndRunnable__init_2%(this%, p_jouter%, p_multipassWaypointPathRunnable%)
     Local l_multipassWaypointPathRunnable%
+    EndRunnable__uset_jouter(this, p_jouter)
     l_multipassWaypointPathRunnable = p_multipassWaypointPathRunnable
-    WaypointPathRunnableBase__init_0(this)
+    ARunnable__init_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    MultipassWaypointPathRunnable__initFields(this)
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
+    EndRunnable__initFields(this)
+    EndRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
     Return 0
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__new_1%(p_multipassWaypointPathRunnable%)
+Function EndRunnable__new_2%(p_jouter%, p_multipassWaypointPathRunnable%)
     Local this%
-    MultipassWaypointPathRunnable__clinit()
-    this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable)
+    EndRunnable__clinit()
+    this = jnew(jcid_EndRunnable, jsize_EndRunnable)
+    EndRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable)
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return this
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__m_run_0%(this%)
-    jm_processEndRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this))
+Function EndRunnable__m_run_0%(this%)
+    jm_processEndRunnable_0(EndRunnable__uget_multipassWaypointPathRunnable(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -159,7 +159,7 @@ Function PersistentInputMapping__m_save_1__pO%(this%, p_abeClientInformation%)
 End Function
 Function PersistentInputMapping__m_init_1__pO%(this%, p_abeClientInformation%)
     Local l_abeClientInformation%, jt_0%, l_e%, l_list%, l_totalMappedTo%, l_size%, l_hashtable%
-    Local l_enumeration%, l_mappedToInput%, l_gameActionInput%, l_index%, jfirst_N72047%, l_stringBuffer%
+    Local l_enumeration%, l_mappedToInput%, l_gameActionInput%, l_index%, jfirst_N72090%, l_stringBuffer%
     l_abeClientInformation = p_abeClientInformation
     jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
     If (jexc <> 0) Then
@@ -213,12 +213,12 @@ Function PersistentInputMapping__m_init_1__pO%(this%, p_abeClientInformation%)
     l_mappedToInput = 0
     l_gameActionInput = 0
     l_index = 0
-    jfirst_N72047 = 1
+    jfirst_N72090 = 1
     Repeat
-        If (Not jfirst_N72047) Then
+        If (Not jfirst_N72090) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N72047 = 0
+        jfirst_N72090 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

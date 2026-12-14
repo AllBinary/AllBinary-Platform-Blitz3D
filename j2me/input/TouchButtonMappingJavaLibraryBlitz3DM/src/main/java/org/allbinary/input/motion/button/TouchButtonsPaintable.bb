@@ -51,7 +51,7 @@ Function TouchButtonsPaintable__new_1%(p_basicColor%)
     Return 0
 End Function
 Function TouchButtonsPaintable__m_paint_1__pO%(this%, p_graphics%)
-    Local l_graphics%, l_list%, l_touchButton%, l_index%, jfirst_N68955%, jfirst_N69114%
+    Local l_graphics%, l_list%, l_touchButton%, l_index%, jfirst_N68982%, jfirst_N69141%
     l_graphics = p_graphics
     l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this))
     If (jexc <> 0) Then
@@ -63,9 +63,9 @@ Function TouchButtonsPaintable__m_paint_1__pO%(this%, p_graphics%)
     EndIf
     l_touchButton = 0
     l_index = jm_size_0(l_list)
-    jfirst_N68955 = 1
+    jfirst_N68982 = 1
     Repeat
-        jfirst_N68955 = 0
+        jfirst_N68982 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -83,9 +83,9 @@ Function TouchButtonsPaintable__m_paint_1__pO%(this%, p_graphics%)
         Return 0
     EndIf
     l_index = jm_size_0(l_list)
-    jfirst_N69114 = 1
+    jfirst_N69141 = 1
     Repeat
-        jfirst_N69114 = 0
+        jfirst_N69141 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit

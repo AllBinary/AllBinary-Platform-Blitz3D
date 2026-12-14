@@ -67,19 +67,19 @@ Function GroupLayerManagerListener__new_0%()
     Return 0
 End Function
 Function GroupLayerManagerListener__m_clear_0%(this%)
-    Local l_groupList%, l_size%, l_index%, jfirst_N71357%
+    Local l_groupList%, l_size%, l_index%, jfirst_N72567%
     l_groupList = 0
     l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = (l_size - 1)
-    jfirst_N71357 = 1
+    jfirst_N72567 = 1
     Repeat
-        If (Not jfirst_N71357) Then
+        If (Not jfirst_N72567) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N71357 = 0
+        jfirst_N72567 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -158,7 +158,7 @@ Function GroupLayerManagerListener__m_getGroupSizeById_1__pI%(this%, p_groupId%)
     Return 0
 End Function
 Function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO%(this%, p_groupInterface%)
-    Local l_groupInterface%, l_id%, l_size%, l_index%, jfirst_N72390%, l_groupSize%
+    Local l_groupInterface%, l_id%, l_size%, l_index%, jfirst_N73600%, l_groupSize%
     l_groupInterface = p_groupInterface
     l_id = jm_getGroupId_0(l_groupInterface)
     If (jexc <> 0) Then
@@ -169,12 +169,12 @@ Function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO%(this%, p_gro
         Return 0
     EndIf
     l_index = (l_size - 1)
-    jfirst_N72390 = 1
+    jfirst_N73600 = 1
     Repeat
-        If (Not jfirst_N72390) Then
+        If (Not jfirst_N73600) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N72390 = 0
+        jfirst_N73600 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -201,7 +201,7 @@ Function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO%(this%, p_gro
 End Function
 Function GroupLayerManagerListener__m_isIdInList_2__pIO%(this%, p_id%, p_excludeGroupList%)
     Local l_id%, l_excludeGroupList%, l_size%, l_groupInterfaceArray%, l_groupInterface%, l_groupId%
-    Local l_index%, jfirst_N72862%, l_size2%, l_index2%, jfirst_N72978%
+    Local l_index%, jfirst_N74072%, l_size2%, l_index2%, jfirst_N74188%
     l_id = p_id
     l_excludeGroupList = p_excludeGroupList
     l_size = jm_size_0(l_excludeGroupList)
@@ -212,12 +212,12 @@ Function GroupLayerManagerListener__m_isIdInList_2__pIO%(this%, p_id%, p_exclude
     l_groupInterface = 0
     l_groupId = 0
     l_index = (l_size - 1)
-    jfirst_N72862 = 1
+    jfirst_N74072 = 1
     Repeat
-        If (Not jfirst_N72862) Then
+        If (Not jfirst_N74072) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N72862 = 0
+        jfirst_N74072 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -227,12 +227,12 @@ Function GroupLayerManagerListener__m_isIdInList_2__pIO%(this%, p_id%, p_exclude
         EndIf
         l_size2 = jr_alen(l_groupInterfaceArray)
         l_index2 = 0
-        jfirst_N72978 = 1
+        jfirst_N74188 = 1
         Repeat
-            If (Not jfirst_N72978) Then
+            If (Not jfirst_N74188) Then
                 l_index2 = (l_index2 + 1)
             EndIf
-            jfirst_N72978 = 0
+            jfirst_N74188 = 0
             If (Not (l_index2 < l_size2)) Then
                 Exit
             EndIf
@@ -260,7 +260,7 @@ Function GroupLayerManagerListener__m_isIdInList_2__pIO%(this%, p_id%, p_exclude
     Return 0
 End Function
 Function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI%(this%, p_excludeGroupList%, p_maxSize%)
-    Local l_excludeGroupList%, l_maxSize%, l_size%, l_index%, jfirst_N73379%, l_groupSize%
+    Local l_excludeGroupList%, l_maxSize%, l_size%, l_index%, jfirst_N74589%, l_groupSize%
     l_excludeGroupList = p_excludeGroupList
     l_maxSize = p_maxSize
     l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
@@ -268,12 +268,12 @@ Function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI%(this%, p
         Return 0
     EndIf
     l_index = (l_size - 1)
-    jfirst_N73379 = 1
+    jfirst_N74589 = 1
     Repeat
-        If (Not jfirst_N73379) Then
+        If (Not jfirst_N74589) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N73379 = 0
+        jfirst_N74589 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf
@@ -321,7 +321,7 @@ Function GroupLayerManagerListener__m_onEvent_1__pO%(this%, p_eventObject%)
 End Function
 Function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO%(this%, p_layerManagerEvent%)
     Local l_layerManagerEvent%, l_layerInterface%, l_groupInterfaceArray%, l_size%, l_id%, l_groupList%
-    Local l_index%, jfirst_N74131%
+    Local l_index%, jfirst_N75341%
     l_layerManagerEvent = p_layerManagerEvent
     l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent)
     If (jexc <> 0) Then
@@ -335,12 +335,12 @@ Function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO%(this%, p_
     l_id = 0
     l_groupList = 0
     l_index = 0
-    jfirst_N74131 = 1
+    jfirst_N75341 = 1
     Repeat
-        If (Not jfirst_N74131) Then
+        If (Not jfirst_N75341) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N74131 = 0
+        jfirst_N75341 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -374,7 +374,7 @@ Function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO%(this%, p_
 End Function
 Function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO%(this%, p_layerManagerEvent%)
     Local l_layerManagerEvent%, l_layerInterface%, l_groupInterfaceArray%, l_size%, l_id%, l_groupList%
-    Local l_index%, jfirst_N74796%
+    Local l_index%, jfirst_N76006%
     l_layerManagerEvent = p_layerManagerEvent
     l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent)
     If (jexc <> 0) Then
@@ -388,12 +388,12 @@ Function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO%(this%, p_
     l_id = 0
     l_groupList = 0
     l_index = 0
-    jfirst_N74796 = 1
+    jfirst_N76006 = 1
     Repeat
-        If (Not jfirst_N74796) Then
+        If (Not jfirst_N76006) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N74796 = 0
+        jfirst_N76006 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -417,7 +417,7 @@ Function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO%(this%, p_
     Return 0
 End Function
 Function GroupLayerManagerListener__m_log_0%(this%)
-    Local l_stringBuffer%, l_GROUP%, l_SPACE%, l_TOTAL_LABEL%, l_size%, l_index%, jfirst_N75334%
+    Local l_stringBuffer%, l_GROUP%, l_SPACE%, l_TOTAL_LABEL%, l_size%, l_index%, jfirst_N76544%
     Local l_groupList%
     l_stringBuffer = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -437,12 +437,12 @@ Function GroupLayerManagerListener__m_log_0%(this%)
         Return 0
     EndIf
     l_index = (l_size - 1)
-    jfirst_N75334 = 1
+    jfirst_N76544 = 1
     Repeat
-        If (Not jfirst_N75334) Then
+        If (Not jfirst_N76544) Then
             l_index = (l_index - 1)
         EndIf
-        jfirst_N75334 = 0
+        jfirst_N76544 = 0
         If (Not (l_index >= 0)) Then
             Exit
         EndIf

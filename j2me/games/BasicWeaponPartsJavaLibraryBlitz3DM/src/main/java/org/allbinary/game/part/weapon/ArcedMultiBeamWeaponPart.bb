@@ -52,7 +52,7 @@ Function ArcedMultiBeamWeaponPart__new_7%(p_animationInterface%, p_sourceLayerIn
 End Function
 Function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO%(this%, p_allbinaryLayerManager%, p_angle%, p_otherAngle%, p_weaponProperties%, p_scoreableInterface%)
     Local l_allbinaryLayerManager%, l_angle%, l_otherAngle%, l_weaponProperties%, l_scoreableInterface%
-    Local l_increment%, l_minAngle%, l_next%, l_weaponLayer%, l_index%, jfirst_N73847%
+    Local l_increment%, l_minAngle%, l_next%, l_weaponLayer%, l_index%, jfirst_N73862%
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -63,12 +63,12 @@ Function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO%(this%, p_allbinaryL
     l_next = 0
     l_weaponLayer = 0
     l_index = 0
-    jfirst_N73847 = 1
+    jfirst_N73862 = 1
     Repeat
-        If (Not jfirst_N73847) Then
+        If (Not jfirst_N73862) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N73847 = 0
+        jfirst_N73862 = 0
         If (Not (l_index < ArcedMultiBeamWeaponPart__uget_total(this))) Then
             Exit
         EndIf

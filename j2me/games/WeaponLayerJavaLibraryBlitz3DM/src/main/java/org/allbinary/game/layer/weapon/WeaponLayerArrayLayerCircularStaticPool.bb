@@ -74,14 +74,14 @@ Function WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0%()
     Return 0
 End Function
 Function WeaponLayerArrayLayerCircularStaticPool__m_init_0%(this%)
-    Local l_index%, jfirst_N72117%
+    Local l_index%, jfirst_N72132%
     l_index = 0
-    jfirst_N72117 = 1
+    jfirst_N72132 = 1
     Repeat
-        If (Not jfirst_N72117) Then
+        If (Not jfirst_N72132) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N72117 = 0
+        jfirst_N72132 = 0
         If (Not (l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) Then
             Exit
         EndIf

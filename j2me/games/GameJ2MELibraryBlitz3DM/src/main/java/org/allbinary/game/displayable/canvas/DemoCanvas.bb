@@ -425,7 +425,7 @@ Function DemoCanvas__m_getCustomCommands_0%(this%)
     Return 0
 End Function
 Function DemoCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
-    Local l_cmdListener%, l_commandArray%, l_size%, l_index%, jfirst_N106225%
+    Local l_cmdListener%, l_commandArray%, l_size%, l_index%, jfirst_N106395%
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     If (jexc <> 0) Then
@@ -437,12 +437,12 @@ Function DemoCanvas__m_initCommands_1__pO%(this%, p_cmdListener%)
     EndIf
     l_size = jr_alen(l_commandArray)
     l_index = 0
-    jfirst_N106225 = 1
+    jfirst_N106395 = 1
     Repeat
-        If (Not jfirst_N106225) Then
+        If (Not jfirst_N106395) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N106225 = 0
+        jfirst_N106395 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -1420,16 +1420,7 @@ Function DemoCanvas__m_run_0%(this%)
                 Exit
             EndIf
         Else
-            While (jm_isRunning_0(this) <> 0)
-                jm_run3_0(this)
-                If (jexc <> 0) Then
-                    Exit
-                EndIf
-            Wend
-            If (jexc <> 0) Then
-                Exit
-            EndIf
-            jm_end_0(this)
+            jm_runCanvasLoop_0(this)
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -1452,6 +1443,23 @@ Function DemoCanvas__m_run_0%(this%)
         Return 0
     EndIf
     jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(this)), this, jgetf_RUN(DemoCanvas__uget_commonStrings(this)))
+    If (jexc <> 0) Then
+        Return 0
+    EndIf
+    Return 0
+    Return 0
+End Function
+Function DemoCanvas__m_runCanvasLoop_0%(this%)
+    While (jm_isRunning_0(this) <> 0)
+        jm_run3_0(this)
+        If (jexc <> 0) Then
+            Exit
+        EndIf
+    Wend
+    If (jexc <> 0) Then
+        Return 0
+    EndIf
+    jm_end_0(this)
     If (jexc <> 0) Then
         Return 0
     EndIf

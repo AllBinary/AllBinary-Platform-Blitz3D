@@ -203,7 +203,7 @@ Function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI%(this%, p_inputStre
     Return 0
 End Function
 Function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA%(this%, p_stringArray%)
-    Local l_stringArray%, l_stringMaker%, l_size%, l_index%, jfirst_N71858%
+    Local l_stringArray%, l_stringMaker%, l_size%, l_index%, jfirst_N73413%
     l_stringArray = p_stringArray
     l_stringMaker = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -211,12 +211,12 @@ Function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA%(this%, p_string
     EndIf
     l_size = jr_alen(l_stringArray)
     l_index = 0
-    jfirst_N71858 = 1
+    jfirst_N73413 = 1
     Repeat
-        If (Not jfirst_N71858) Then
+        If (Not jfirst_N73413) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N71858 = 0
+        jfirst_N73413 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

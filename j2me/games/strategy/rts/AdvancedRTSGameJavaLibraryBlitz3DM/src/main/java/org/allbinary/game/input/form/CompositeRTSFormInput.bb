@@ -55,7 +55,7 @@ Function CompositeRTSFormInput__new_3%(p_groupInterface%, p_isPrimaryWaypointCre
 End Function
 Function CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO%(this%, p_allBinaryGameLayerManager%)
     Local l_allBinaryGameLayerManager%, l_geographicMapCompositeInterface%, l_geographicMapInterface%
-    Local l_size%, l_index%, jfirst_N80912%
+    Local l_size%, l_index%, jfirst_N81676%
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
@@ -68,12 +68,12 @@ Function CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO%(this%, p_a
     EndIf
     l_size = jr_alen(CompositeRTSFormInput__uget_rtsFormInputArray(this))
     l_index = 0
-    jfirst_N80912 = 1
+    jfirst_N81676 = 1
     Repeat
-        If (Not jfirst_N80912) Then
+        If (Not jfirst_N81676) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N80912 = 0
+        jfirst_N81676 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

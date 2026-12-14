@@ -54,7 +54,7 @@ Function ImageJ2MEScaleUtil__new_0%()
     Return 0
 End Function
 Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII%(this%, p_images%, p_width%, p_height%)
-    Local l_images%, l_width%, l_height%, l_scaledImages%, l_index%, jfirst_N71406%
+    Local l_images%, l_width%, l_height%, l_scaledImages%, l_index%, jfirst_N71433%
     l_images = p_images
     l_width = p_width
     l_height = p_height
@@ -63,9 +63,9 @@ Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII%(this%, p_images%, p_width%, p
         Return 0
     EndIf
     l_index = jr_alen(l_images)
-    jfirst_N71406 = 1
+    jfirst_N71433 = 1
     Repeat
-        jfirst_N71406 = 0
+        jfirst_N71433 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
