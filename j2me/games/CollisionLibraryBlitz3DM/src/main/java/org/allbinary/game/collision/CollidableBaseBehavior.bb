@@ -59,7 +59,7 @@ Function CollidableBaseBehavior__m_update_0%(this%)
     Return 0
 End Function
 Function CollidableBaseBehavior__m_getName_0%(this%)
-    Return jr_classNameOf(this)
+    Return jm_getName_0(jr_classOfObject(this))
     Return 0
     Return 0
 End Function
@@ -70,25 +70,25 @@ Function CollidableBaseBehavior__m_setCollidable_1__pZ%(this%, p_collidable%)
     Return 0
     Return 0
 End Function
-Function CollidableBaseBehavior__m_isCollidable_1__pO%(this%, p_ownerLayer%)
+Function CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer%(this%, p_ownerLayer%)
     Local l_ownerLayer%
     l_ownerLayer = p_ownerLayer
     Return CollidableBaseBehavior__uget_collidable(this)
     Return 0
     Return 0
 End Function
-Function CollidableBaseBehavior__m_collide_2__pOO%(this%, p_ownerLayer%, p_allbinaryCollidableLayer%)
+Function CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer%(this%, p_ownerLayer%, p_allbinaryCollidableLayer%)
     Local l_ownerLayer%, l_allbinaryCollidableLayer%
     l_ownerLayer = p_ownerLayer
     l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
-    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))))
+    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(jr_classOfObject(this))))))
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return 0
     Return 0
 End Function
-Function CollidableBaseBehavior__m_isCollision_2__pOO%(this%, p_ownerLayer%, p_collisionLayer%)
+Function CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer%(this%, p_ownerLayer%, p_collisionLayer%)
     Local l_ownerLayer%, l_collisionLayer%
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
@@ -96,7 +96,7 @@ Function CollidableBaseBehavior__m_isCollision_2__pOO%(this%, p_ownerLayer%, p_c
     Return 0
     Return 0
 End Function
-Function CollidableBaseBehavior__m_isCollisionInterface_2__pOO%(this%, p_ownerLayer%, p_collidableInterfaceCompositeInterface%)
+Function CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface%(this%, p_ownerLayer%, p_collidableInterfaceCompositeInterface%)
     Local l_ownerLayer%, l_collidableInterfaceCompositeInterface%
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -104,7 +104,7 @@ Function CollidableBaseBehavior__m_isCollisionInterface_2__pOO%(this%, p_ownerLa
     Return 0
     Return 0
 End Function
-Function CollidableBaseBehavior__m_collideInterface_2__pOO%(this%, p_ownerLayer%, p_collidableInterfaceCompositeInterface%)
+Function CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface%(this%, p_ownerLayer%, p_collidableInterfaceCompositeInterface%)
     Local l_ownerLayer%, l_collidableInterfaceCompositeInterface%
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -115,14 +115,14 @@ Function CollidableBaseBehavior__m_collideInterface_2__pOO%(this%, p_ownerLayer%
     Return 0
     Return 0
 End Function
-Function CollidableBaseBehavior__m_paint_2__pOO%(this%, p_ownerLayer%, p_graphics%)
+Function CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics%(this%, p_ownerLayer%, p_graphics%)
     Local l_ownerLayer%, l_graphics%
     l_ownerLayer = p_ownerLayer
     l_graphics = p_graphics
     Return 0
     Return 0
 End Function
-Function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO%(this%, p_layerInterface%)
+Function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer%(this%, p_layerInterface%)
     Local l_layerInterface%
     l_layerInterface = p_layerInterface
     Return jgetf_NONE(CollisionTypeFactory__s_getInstance_0())

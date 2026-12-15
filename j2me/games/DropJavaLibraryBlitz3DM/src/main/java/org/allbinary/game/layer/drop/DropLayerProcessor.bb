@@ -53,9 +53,9 @@ Function DropLayerProcessor__s_getInstance_0%()
     Return 0
     Return 0
 End Function
-Function DropLayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerManager%)
+Function DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager%(this%, p_allBinaryLayerManager%)
     Local l_allBinaryLayerManager%, l_list%, l_size%, l_layerInterface%, l_dropLayerInterface%
-    Local l_index%, jfirst_N70146%
+    Local l_index%, jfirst_N67918%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_list = jm_getList_0(this)
     If (jexc <> 0) Then
@@ -68,12 +68,12 @@ Function DropLayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerManager%)
     l_layerInterface = 0
     l_dropLayerInterface = 0
     l_index = 0
-    jfirst_N70146 = 1
+    jfirst_N67918 = 1
     Repeat
-        If (Not jfirst_N70146) Then
+        If (Not jfirst_N67918) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70146 = 0
+        jfirst_N67918 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -86,7 +86,7 @@ Function DropLayerProcessor__m_process_1__pO%(this%, p_allBinaryLayerManager%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface))
+        jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
         If (jexc <> 0) Then
             Exit
         EndIf

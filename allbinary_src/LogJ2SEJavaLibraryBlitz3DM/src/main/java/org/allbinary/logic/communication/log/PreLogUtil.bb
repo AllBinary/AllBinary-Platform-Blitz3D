@@ -71,8 +71,8 @@ Function PreLogUtil__s_putOE_4__pSOSO%(p_specialMessage%, p_anyType%, p_function
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jr_classNameOf(l_anyType) <> 0) Then
-        l_className = jr_newString1(jr_classNameOf(l_anyType))
+    If (jm_getName_0(jr_classOfObject(l_anyType)) <> 0) Then
+        l_className = jr_newString1(jm_getName_0(jr_classOfObject(l_anyType)))
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -52,7 +52,7 @@ Function Sounds__new_1%(p_soundsFactoryInterface%)
 End Function
 Function Sounds__m_init_0%(this%)
     Local l_commonLabels%, l_progressCanvas%, l_soundInterfaceArray%, l_smallIntegerSingletonFactory%
-    Local l_indexInteger%, l_indexString%, l_stringBuffer%, l_i%, jfirst_N82586%, l_soundInterface%
+    Local l_indexInteger%, l_indexString%, l_stringBuffer%, l_i%, jfirst_N67383%, l_soundInterface%
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_INIT(Sounds__uget_commonStrings(this)))
     If (jexc <> 0) Then
         Return 0
@@ -84,12 +84,12 @@ Function Sounds__m_init_0%(this%)
         Return 0
     EndIf
     l_i = 0
-    jfirst_N82586 = 1
+    jfirst_N67383 = 1
     Repeat
-        If (Not jfirst_N82586) Then
+        If (Not jfirst_N67383) Then
             l_i = (l_i + 1)
         EndIf
-        jfirst_N82586 = 0
+        jfirst_N67383 = 0
         If (Not (l_i < jr_alen(l_soundInterfaceArray))) Then
             Exit
         EndIf
@@ -118,11 +118,11 @@ Function Sounds__m_init_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_append_1__hS(l_stringBuffer, jgetf_SOUND(Sounds__uget_soundStrings(this)))
+            jm_append_1__hU(l_stringBuffer, jgetf_SOUND(Sounds__uget_soundStrings(this)))
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterface))
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classOfObject(l_soundInterface)))
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -134,7 +134,7 @@ Function Sounds__m_init_0%(this%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jm_addNormalPortion_2__hIS(l_progressCanvas, 100, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_INIT_SOUND(Sounds__uget_soundStrings(this))), l_indexString)))
+            jm_addNormalPortion_2__hIS(l_progressCanvas, 100, jm_toString_0(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jgetf_INIT_SOUND(Sounds__uget_soundStrings(this))), l_indexString)))
             If (jexc <> 0) Then
                 Exit
             EndIf
@@ -155,8 +155,8 @@ Function Sounds__m_init_0%(this%)
     Return 0
 End Function
 Function Sounds__m_stopAll_0%(this%)
-    Local l_soundInterfaceArray%, l_progressCanvas%, l_player%, l_index%, jfirst_N83543%
-    jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this)))
+    Local l_soundInterfaceArray%, l_progressCanvas%, l_player%, l_index%, jfirst_N68340%
+    jm_putF_3__hSOU(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -170,12 +170,12 @@ Function Sounds__m_stopAll_0%(this%)
     EndIf
     l_player = 0
     l_index = 0
-    jfirst_N83543 = 1
+    jfirst_N68340 = 1
     Repeat
-        If (Not jfirst_N83543) Then
+        If (Not jfirst_N68340) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N83543 = 0
+        jfirst_N68340 = 0
         If (Not (l_index < jr_alen(l_soundInterfaceArray))) Then
             Exit
         EndIf
@@ -189,7 +189,7 @@ Function Sounds__m_stopAll_0%(this%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_addPortion_3__hISI(l_progressCanvas, 100, jgetf_STOPPING_SOUND(Sounds__uget_soundStrings(this)), l_index)
+                jm_addPortion_3__hIUI(l_progressCanvas, 100, jgetf_STOPPING_SOUND(Sounds__uget_soundStrings(this)), l_index)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
@@ -203,8 +203,8 @@ Function Sounds__m_stopAll_0%(this%)
     Return 0
 End Function
 Function Sounds__m_closeAll_0%(this%)
-    Local l_soundInterfaceArray%, l_progressCanvas%, l_player%, l_index%, jfirst_N84048%
-    jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this)))
+    Local l_soundInterfaceArray%, l_progressCanvas%, l_player%, l_index%, jfirst_N68845%
+    jm_putF_3__hSOU(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -218,12 +218,12 @@ Function Sounds__m_closeAll_0%(this%)
     EndIf
     l_player = 0
     l_index = 0
-    jfirst_N84048 = 1
+    jfirst_N68845 = 1
     Repeat
-        If (Not jfirst_N84048) Then
+        If (Not jfirst_N68845) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N84048 = 0
+        jfirst_N68845 = 0
         If (Not (l_index < jr_alen(l_soundInterfaceArray))) Then
             Exit
         EndIf
@@ -237,7 +237,7 @@ Function Sounds__m_closeAll_0%(this%)
                 If (jexc <> 0) Then
                     Exit
                 EndIf
-                jm_addPortion_3__hISI(l_progressCanvas, 100, jgetf_CLOSING_SOUND(Sounds__uget_soundStrings(this)), l_index)
+                jm_addPortion_3__hIUI(l_progressCanvas, 100, jgetf_CLOSING_SOUND(Sounds__uget_soundStrings(this)), l_index)
                 If (jexc <> 0) Then
                     Exit
                 EndIf

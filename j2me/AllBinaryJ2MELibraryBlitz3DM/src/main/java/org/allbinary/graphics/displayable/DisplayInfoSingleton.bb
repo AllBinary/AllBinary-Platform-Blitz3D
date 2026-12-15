@@ -163,7 +163,7 @@ Function DisplayInfoSingleton__s_getInstance_0%()
     Return 0
 End Function
 Function DisplayInfoSingleton__init_0%(this%)
-    Local l_size%, l_index%, jfirst_N78942%
+    Local l_size%, l_index%, jfirst_N69628%
     Object__init_0(this)
     If (jexc <> 0) Then
         Return 0
@@ -171,12 +171,12 @@ Function DisplayInfoSingleton__init_0%(this%)
     DisplayInfoSingleton__initFields(this)
     l_size = jr_alen(DisplayInfoSingleton__uget_last(this))
     l_index = 0
-    jfirst_N78942 = 1
+    jfirst_N69628 = 1
     Repeat
-        If (Not jfirst_N78942) Then
+        If (Not jfirst_N69628) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N78942 = 0
+        jfirst_N69628 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -523,7 +523,7 @@ Function DisplayInfoSingleton__m_processForced_0%(this%)
     Return 0
     Return 0
 End Function
-Function DisplayInfoSingleton__m_update_2__pOS%(this%, p_displayable%, p_reason%)
+Function DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String%(this%, p_displayable%, p_reason%)
     Local l_displayable%, l_reason%, l_aLastWidth%, l_aLastHeight%, l_aFullWidth%, l_aFullHeight%
     Local l_stringMaker%, l_features%, l_openGLFeatureFactory%, jt_0%, jt_1%, l_operatingSystemInterface%
     l_displayable = p_displayable
@@ -704,7 +704,7 @@ Function DisplayInfoSingleton__m_toString_0%(this%)
     Return 0
     Return 0
 End Function
-Function DisplayInfoSingleton__m_toStringAppend_1__pO%(this%, p_stringBuffer%)
+Function DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker%(this%, p_stringBuffer%)
     Local l_stringBuffer%, jt_0%, jt_1%
     l_stringBuffer = p_stringBuffer
     jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this))
@@ -813,7 +813,7 @@ Function DisplayInfoSingleton__m_toStringAppend_1__pO%(this%, p_stringBuffer%)
     Else
         jt_0 = DisplayInfoSingleton__uget_LANDSCAPE(this)
     EndIf
-    jm_append_1(jt_1, jr_strOf(jt_0))
+    jm_append_1__hO(jt_1, jt_0)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -894,7 +894,7 @@ Function DisplayInfoSingleton__m_setCustom_2__pII%(this%, p_width%, p_height%)
     Return 0
     Return 0
 End Function
-Function DisplayInfoSingleton__m_setScalableListener_1__pO%(this%, p_scalableListener%)
+Function DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable%(this%, p_scalableListener%)
     Local l_scalableListener%
     l_scalableListener = p_scalableListener
     DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener)

@@ -106,7 +106,7 @@ Function LogFormatUtil__new_0%()
     Return this
     Return 0
 End Function
-Function LogFormatUtil__m_get_4__pSSSO%(this%, p_className%, p_functionName%, p_specialMessage%, p_exception%)
+Function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any%(this%, p_className%, p_functionName%, p_specialMessage%, p_exception%)
     Local l_className%, l_functionName%, l_specialMessage%, l_exception%, l_stringBuffer%
     l_className = p_className
     l_functionName = p_functionName
@@ -116,7 +116,7 @@ Function LogFormatUtil__m_get_4__pSSSO%(this%, p_className%, p_functionName%, p_
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
+    jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -197,7 +197,7 @@ Function LogFormatUtil__m_getF_2__pSS%(this%, p_className%, p_functionName%)
     Return 0
     Return 0
 End Function
-Function LogFormatUtil__m_getO_1__pO%(this%, p_exception%)
+Function LogFormatUtil__m_getO_1__pO__xAny%(this%, p_exception%)
     Local l_exception%, l_stringBuffer%, l_exceptionAsString%
     l_exception = p_exception
     If (l_exception <> jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))) Then
@@ -222,7 +222,7 @@ Function LogFormatUtil__m_getO_1__pO%(this%, p_exception%)
             Return 0
         EndIf
         If (l_exception <> jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))) Then
-            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
+            jm_append_1__hU(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
             If (jexc <> 0) Then
                 Return 0
             EndIf

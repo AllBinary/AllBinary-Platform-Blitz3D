@@ -74,7 +74,7 @@ Function Log__m_toString_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_clazz = jr_classNameOf(Log__uget_anyType(this))
+    l_clazz = jr_classOfObject(Log__uget_anyType(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

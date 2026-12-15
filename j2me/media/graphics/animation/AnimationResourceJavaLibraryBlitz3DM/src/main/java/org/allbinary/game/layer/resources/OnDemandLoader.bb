@@ -43,7 +43,7 @@ Function OnDemandLoader__new_3%(p_onDemandResourcesFactory%, p_gameLayerPlacemen
     Return this
     Return 0
 End Function
-Function OnDemandLoader__m_init_3__pOIS%(this%, p_imageCache%, p_level%, p_loadingString%)
+Function OnDemandLoader__m_init_3__pOIS__xImageCache_int_String%(this%, p_imageCache%, p_level%, p_loadingString%)
     Local l_imageCache%, l_level%, l_loadingString%, l_resourceLoadingLevelFactory%, l_layerPlacementInterfaceBasicArrayListFactoryInterface%
     l_imageCache = p_imageCache
     l_level = p_level
@@ -73,23 +73,23 @@ Function OnDemandLoader__m_init_3__pOIS%(this%, p_imageCache%, p_level%, p_loadi
     Return 0
     Return 0
 End Function
-Function OnDemandLoader__m_initAll_2__pOS%(this%, p_imageCache%, p_loadingString%)
+Function OnDemandLoader__m_initAll_2__pOS__xImageCache_String%(this%, p_imageCache%, p_loadingString%)
     Local l_imageCache%, l_loadingString%, l_index%, l_portion%, l_onDemandResources%, l_onDemandIndex%
-    Local jfirst_N70819%
+    Local jfirst_N67639%
     l_imageCache = p_imageCache
     l_loadingString = p_loadingString
     l_index = 0
     l_portion = 120
     l_onDemandResources = 0
     l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
-    jfirst_N70819 = 1
+    jfirst_N67639 = 1
     Repeat
-        jfirst_N70819 = 0
+        jfirst_N67639 = 0
         l_onDemandIndex = l_onDemandIndex - 1
         If (Not (l_onDemandIndex >= 0)) Then
             Exit
         EndIf
-        l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
+        l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -106,10 +106,10 @@ Function OnDemandLoader__m_initAll_2__pOS%(this%, p_imageCache%, p_loadingString
     Return 0
     Return 0
 End Function
-Function OnDemandLoader__m_initLevel_4__pOOIS%(this%, p_layerPlacementInterfaceBasicArrayListFactoryInterface%, p_imageCache%, p_level%, p_loadingString%)
+Function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String%(this%, p_layerPlacementInterfaceBasicArrayListFactoryInterface%, p_imageCache%, p_level%, p_loadingString%)
     Local l_layerPlacementInterfaceBasicArrayListFactoryInterface%, l_imageCache%, l_level%
     Local l_loadingString%, l_commonStrings%, l_portion%, l_index%, l_onDemandArray%, l_onDemandResources%
-    Local l_onDemandIndex%, jfirst_N71443%
+    Local l_onDemandIndex%, jfirst_N68263%
     l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface
     l_imageCache = p_imageCache
     l_level = p_level
@@ -130,14 +130,14 @@ Function OnDemandLoader__m_initLevel_4__pOOIS%(this%, p_layerPlacementInterfaceB
     EndIf
     l_onDemandResources = 0
     l_onDemandIndex = jr_alen(l_onDemandArray)
-    jfirst_N71443 = 1
+    jfirst_N68263 = 1
     Repeat
-        jfirst_N71443 = 0
+        jfirst_N68263 = 0
         l_onDemandIndex = l_onDemandIndex - 1
         If (Not (l_onDemandIndex >= 0)) Then
             Exit
         EndIf
-        l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
+        l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
         If (jexc <> 0) Then
             Exit
         EndIf

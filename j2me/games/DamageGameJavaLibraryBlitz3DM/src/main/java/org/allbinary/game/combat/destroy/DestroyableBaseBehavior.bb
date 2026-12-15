@@ -53,7 +53,7 @@ Function DestroyableBaseBehavior__s_getInstance_0%()
     Return 0
 End Function
 Function DestroyableBaseBehavior__m_getName_0%(this%)
-    Return jr_classNameOf(this)
+    Return jm_getName_0(jr_classOfObject(this))
     Return 0
     Return 0
 End Function

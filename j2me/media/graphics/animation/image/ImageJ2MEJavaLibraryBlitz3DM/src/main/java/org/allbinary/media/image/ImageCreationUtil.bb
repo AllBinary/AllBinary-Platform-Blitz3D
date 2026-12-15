@@ -57,7 +57,7 @@ Function ImageCreationUtil__m_createImageWH_2__pII%(this%, p_width%, p_height%)
     Local l_width%, l_height%, l_image%
     l_width = p_width
     l_height = p_height
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height)
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(this)), l_width, l_height)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -71,7 +71,7 @@ Function ImageCreationUtil__m_createImage_4__pIIDD%(this%, p_width%, p_height%, 
     l_height = p_height
     l_maxScaleX = p_maxScaleX
     l_maxScaleY = p_maxScaleY
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), (jr_d2i((jd((jf(jl2d(l_width)) * jf(l_maxScaleX))))) + 1), (jr_d2i((jd((jf(jl2d(l_height)) * jf(l_maxScaleY))))) + 1))
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(this)), (jr_d2i((jd((jf(jl2d(l_width)) * jf(l_maxScaleX))))) + 1), (jr_d2i((jd((jf(jl2d(l_height)) * jf(l_maxScaleY))))) + 1))
     If (jexc <> 0) Then
         Return 0
     EndIf

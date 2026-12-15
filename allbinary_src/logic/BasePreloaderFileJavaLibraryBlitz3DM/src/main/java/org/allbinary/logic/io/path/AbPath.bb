@@ -65,14 +65,18 @@ Function AbPath__initFields%(this%)
     Return 0
 End Function
 Function AbPath__s_createAbPath_0%()
-    Local l_EMPTY_STRING%, jt_0%, l_ex%
+    Local l_EMPTY_STRING%, jreturn_N66708%, jt_0%, l_ex%
     AbPath__clinit()
     Repeat
         l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         If (jexc <> 0) Then
             Exit
         EndIf
-        Return AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+        jreturn_N66708 = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+        If (jexc <> 0) Then
+            Exit
+        EndIf
+        Return jreturn_N66708
         Exit
     Forever
     jt_0 = (jexc <> 0)
@@ -246,7 +250,7 @@ Function AbPath__m_toString_0%(this%)
             Return 0
         EndIf
     EndIf
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)))
+    jm_append_1__hO(l_stringBuffer, jm_getPath_0(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

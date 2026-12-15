@@ -29,7 +29,7 @@ Function NullUtil__initFields%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)))
+    NullUtil__uset_NULL_CLASS(this, jr_classOfObject(NullUtil__uget_NULL_OBJECT(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf

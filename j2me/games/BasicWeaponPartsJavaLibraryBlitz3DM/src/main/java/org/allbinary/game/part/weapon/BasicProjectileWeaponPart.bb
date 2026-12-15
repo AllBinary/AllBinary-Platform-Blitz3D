@@ -53,7 +53,7 @@ Function BasicProjectileWeaponPart__new_6%(p_animationInterface%, p_sourceLayerI
     Return this
     Return 0
 End Function
-Function BasicProjectileWeaponPart__m_processScore_5__pOIIOO%(this%, p_allbinaryLayerManager%, p_angle%, p_otherAngle%, p_weaponProperties%, p_scoreableInterface%)
+Function BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface%(this%, p_allbinaryLayerManager%, p_angle%, p_otherAngle%, p_weaponProperties%, p_scoreableInterface%)
     Local l_allbinaryLayerManager%, l_angle%, l_otherAngle%, l_weaponProperties%, l_scoreableInterface%
     Local l_weaponLayer%
     l_allbinaryLayerManager = p_allbinaryLayerManager
@@ -65,7 +65,7 @@ Function BasicProjectileWeaponPart__m_processScore_5__pOIIOO%(this%, p_allbinary
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+    jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
     If (jexc <> 0) Then
         Return 0
     EndIf

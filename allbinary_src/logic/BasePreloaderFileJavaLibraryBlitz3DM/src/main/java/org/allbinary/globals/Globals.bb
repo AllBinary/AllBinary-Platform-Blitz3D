@@ -58,7 +58,7 @@ Function Globals__new_0%()
     Return this
     Return 0
 End Function
-Function Globals__m_init_2__pOS%(this%, p_classLoader%, p_pathString%)
+Function Globals__m_init_2__pOS__xClassLoader_String%(this%, p_classLoader%, p_pathString%)
     Local l_classLoader%, l_pathString%, l_commonStrings%, l_appUrlGlobals%, l_stringBuffer%
     Local l_stringValidationUtil%
     l_classLoader = p_classLoader
@@ -99,7 +99,7 @@ Function Globals__m_init_2__pOS%(this%, p_classLoader%, p_pathString%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader))
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classOfObject(l_classLoader)))
     If (jexc <> 0) Then
         Return 0
     EndIf

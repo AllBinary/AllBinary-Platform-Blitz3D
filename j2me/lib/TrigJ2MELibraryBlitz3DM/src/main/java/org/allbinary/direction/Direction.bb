@@ -107,7 +107,7 @@ Function Direction__m_toString_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this)))
+    jm_append_1__hO(l_stringBuffer, jm_getOtherName_0(this))
     If (jexc <> 0) Then
         Return 0
     EndIf

@@ -82,10 +82,10 @@ Function ResourceUtil__m_setLoadingPaths_2__pSS%(this%, p_path%, p_ext%)
     Return 0
     Return 0
 End Function
-Function ResourceUtil__m_setClassLoader_1__pO%(this%, p_classLoader%)
+Function ResourceUtil__m_setClassLoader_1__pO__xClassLoader%(this%, p_classLoader%)
     Local l_classLoader%
     l_classLoader = p_classLoader
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_986e2fa346344272)), jr_classNameOf(l_classLoader))), this, jr_str(jls_10e41d24cb9bf59d))
+    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_986e2fa346344272)), jm_getName_0(jr_classOfObject(l_classLoader)))), this, jr_str(jls_10e41d24cb9bf59d))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -133,7 +133,7 @@ Function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI%(this%, p_resource%, 
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+    l_inputStream = jm_getResourceAsStream_1__hS(jr_classOfObject(l_resource), l_resourcePath)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -159,7 +159,7 @@ Function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI%(this%, p_resource%, 
     Return 0
     Return 0
 End Function
-Function ResourceUtil__m_addResource_2__pSO%(this%, p_resource%, p_value%)
+Function ResourceUtil__m_addResource_2__pSO__xString_Integer%(this%, p_resource%, p_value%)
     Local l_resource%, l_value%
     l_resource = p_resource
     l_value = p_value

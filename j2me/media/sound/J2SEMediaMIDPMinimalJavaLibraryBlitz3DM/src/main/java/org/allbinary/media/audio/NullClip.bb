@@ -46,7 +46,7 @@ Function NullClip__new_0%()
     Return this
     Return 0
 End Function
-Function NullClip__m_open_4__pOAII%(this%, p_format%, p_data%, p_offset%, p_bufferSize%)
+Function NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int%(this%, p_format%, p_data%, p_offset%, p_bufferSize%)
     Local l_format%, l_data%, l_offset%, l_bufferSize%
     l_format = p_format
     l_data = p_data
@@ -55,7 +55,7 @@ Function NullClip__m_open_4__pOAII%(this%, p_format%, p_data%, p_offset%, p_buff
     Return 0
     Return 0
 End Function
-Function NullClip__m_open_1__pO%(this%, p_stream%)
+Function NullClip__m_open_1__pO__xAudioInputStream%(this%, p_stream%)
     Local l_stream%
     l_stream = p_stream
     Return 0
@@ -158,7 +158,7 @@ Function NullClip__m_getLevel_0%(this%)
     Return 0
 End Function
 Function NullClip__m_getLineInfo_0%(this%)
-    Return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+    Return Info__new_2(jr_classOfObject(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
     Return 0
     Return 0
 End Function
@@ -180,27 +180,27 @@ Function NullClip__m_getControls_0%(this%)
     Return 0
     Return 0
 End Function
-Function NullClip__m_isControlSupported_1__pO%(this%, p_control%)
+Function NullClip__m_isControlSupported_1__pO__xType%(this%, p_control%)
     Local l_control%
     l_control = p_control
     Return 0
     Return 0
     Return 0
 End Function
-Function NullClip__m_getControl_1__pO%(this%, p_control%)
+Function NullClip__m_getControl_1__pO__xType%(this%, p_control%)
     Local l_control%
     l_control = p_control
     Return NullClip__sget_NULL_CONTROL()
     Return 0
     Return 0
 End Function
-Function NullClip__m_addLineListener_1__pO%(this%, p_listener%)
+Function NullClip__m_addLineListener_1__pO__xLineListener%(this%, p_listener%)
     Local l_listener%
     l_listener = p_listener
     Return 0
     Return 0
 End Function
-Function NullClip__m_removeLineListener_1__pO%(this%, p_listener%)
+Function NullClip__m_removeLineListener_1__pO__xLineListener%(this%, p_listener%)
     Local l_listener%
     l_listener = p_listener
     Return 0

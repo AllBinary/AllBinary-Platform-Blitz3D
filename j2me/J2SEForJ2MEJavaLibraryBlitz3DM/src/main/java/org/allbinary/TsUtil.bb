@@ -66,14 +66,14 @@ Function TsUtil__m_intBitsToFloat_1__pI%(this%, p_bits%)
     Return 0
     Return 0
 End Function
-Function TsUtil__m_hashCode_1__pO%(this%, p_anyType%)
+Function TsUtil__m_hashCode_1__pO__xAny%(this%, p_anyType%)
     Local l_anyType%
     l_anyType = p_anyType
     Return jm_hashCode_0(l_anyType)
     Return 0
     Return 0
 End Function
-Function TsUtil__m_waitFor_2__pOL%(this%, p_any%, p_timeoutMillis%)
+Function TsUtil__m_waitFor_2__pOL__xAny_long%(this%, p_any%, p_timeoutMillis%)
     Local l_any%, l_timeoutMillis%, l_anyType%
     l_any = p_any
     l_timeoutMillis = p_timeoutMillis
@@ -85,7 +85,7 @@ Function TsUtil__m_waitFor_2__pOL%(this%, p_any%, p_timeoutMillis%)
     Return 0
     Return 0
 End Function
-Function TsUtil__m_getRecord_2__pOI%(this%, p_anyType%, p_recordId%)
+Function TsUtil__m_getRecord_2__pOI__xAny_int%(this%, p_anyType%, p_recordId%)
     Local l_anyType%, l_recordId%, l_recordStore%, l_data%, jt_0%
     l_anyType = p_anyType
     l_recordId = p_recordId
@@ -95,7 +95,7 @@ Function TsUtil__m_getRecord_2__pOI%(this%, p_anyType%, p_recordId%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0)
+    jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -124,7 +124,7 @@ Function TsUtil__m_equalIgnoreCase_2__pSS%(this%, p_a%, p_b%)
     Return 0
     Return 0
 End Function
-Function TsUtil__m_equalsNotstring_2__pOO%(this%, p_anyType%, p_object2%)
+Function TsUtil__m_equalsNotstring_2__pOO__xAny_Any%(this%, p_anyType%, p_object2%)
     Local l_anyType%, l_object2%
     l_anyType = p_anyType
     l_object2 = p_object2
@@ -132,10 +132,10 @@ Function TsUtil__m_equalsNotstring_2__pOO%(this%, p_anyType%, p_object2%)
     Return 0
     Return 0
 End Function
-Function TsUtil__m_getClassClassLoader_1__pO%(this%, p_anyType%)
+Function TsUtil__m_getClassClassLoader_1__pO__xAny%(this%, p_anyType%)
     Local l_anyType%
     l_anyType = p_anyType
-    Return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+    Return jm_getClassLoader_0(jr_classOfObject(l_anyType))
     Return 0
     Return 0
 End Function
@@ -160,7 +160,7 @@ Function TsUtil__m_getByteArray_1__pS%(this%, p_string%)
     Return 0
     Return 0
 End Function
-Function TsUtil__m_isItemListener_1__pO%(this%, p_owner%)
+Function TsUtil__m_isItemListener_1__pO__xDisplayable%(this%, p_owner%)
     Local l_owner%
     l_owner = p_owner
     If jisa(jclass(l_owner), jcid_Form) Then

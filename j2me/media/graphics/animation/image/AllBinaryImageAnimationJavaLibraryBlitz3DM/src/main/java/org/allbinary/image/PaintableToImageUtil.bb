@@ -52,7 +52,7 @@ Function PaintableToImageUtil__s_getImage_3__pOII%(p_paintableInterface%, p_widt
     l_paintableInterface = p_paintableInterface
     l_width = p_width
     l_height = p_height
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height)
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(PaintableToImageUtil__sget_instance())), l_width, l_height)
     If (jexc <> 0) Then
         Return 0
     EndIf

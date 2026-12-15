@@ -82,7 +82,7 @@ Function BasicAI__new_2%(p_ownerLayerInterface%, p_gameInput%)
     Return this
     Return 0
 End Function
-Function BasicAI__m_processAI_1__pO%(this%, p_allBinaryLayerManager%)
+Function BasicAI__m_processAI_1__pO__xAllBinaryLayerManager%(this%, p_allBinaryLayerManager%)
     Local l_allBinaryLayerManager%
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))))
@@ -127,7 +127,7 @@ Function BasicAI__m_getGameInput_0%(this%)
     Return 0
 End Function
 Function BasicAI__m_getName_0%(this%)
-    Return jr_classNameOf(this)
+    Return jm_getName_0(jr_classOfObject(this))
     Return 0
     Return 0
 End Function
@@ -149,7 +149,7 @@ Function BasicAI__m_toString_0%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)))
+    jm_append_1__hU(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)))
     If (jexc <> 0) Then
         Return 0
     EndIf

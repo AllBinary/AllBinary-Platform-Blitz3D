@@ -62,7 +62,7 @@ Function LogUtil__new_0%()
     Return this
     Return 0
 End Function
-Function LogUtil__m_putL_1__pO%(this%, p_log%)
+Function LogUtil__m_putL_1__pO__xLog%(this%, p_log%)
     Local l_log%, l_specialMessage%, l_anyType%, l_functionName%, l_exception%
     l_log = p_log
     l_specialMessage = jm_getSpecialMessage_0(l_log)
@@ -88,7 +88,7 @@ Function LogUtil__m_putL_1__pO%(this%, p_log%)
     Return 0
     Return 0
 End Function
-Function LogUtil__m_putF_3__pSOS%(this%, p_specialMessage%, p_anyType%, p_functionName%)
+Function LogUtil__m_putF_3__pSOS__xString_Any_String%(this%, p_specialMessage%, p_anyType%, p_functionName%)
     Local l_specialMessage%, l_anyType%, l_functionName%, l_className%, l_message%
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
@@ -97,8 +97,8 @@ Function LogUtil__m_putF_3__pSOS%(this%, p_specialMessage%, p_anyType%, p_functi
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jr_classNameOf(l_anyType) <> 0) Then
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
+    If (jm_getName_0(jr_classOfObject(l_anyType)) <> 0) Then
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
         If (jexc <> 0) Then
             Return 0
         EndIf
@@ -138,7 +138,7 @@ Function LogUtil__m_putFS_3__pSSS%(this%, p_specialMessage%, p_className%, p_fun
     Return 0
     Return 0
 End Function
-Function LogUtil__m_put_4__pSOSO%(this%, p_specialMessage%, p_anyType%, p_functionName%, p_exception%)
+Function LogUtil__m_put_4__pSOSO__xString_Any_String_Any%(this%, p_specialMessage%, p_anyType%, p_functionName%, p_exception%)
     Local l_specialMessage%, l_anyType%, l_functionName%, l_exception%, l_className%, l_hashCodeValue%
     Local l_hexString%, l_message%
     l_specialMessage = p_specialMessage
@@ -149,7 +149,7 @@ Function LogUtil__m_put_4__pSOSO%(this%, p_specialMessage%, p_anyType%, p_functi
     If (jexc <> 0) Then
         Return 0
     EndIf
-    If (jr_classNameOf(l_anyType) <> 0) Then
+    If (jm_getName_0(jr_classOfObject(l_anyType)) <> 0) Then
         l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)
         If (jexc <> 0) Then
             Return 0
@@ -158,7 +158,7 @@ Function LogUtil__m_put_4__pSOSO%(this%, p_specialMessage%, p_anyType%, p_functi
         If (jexc <> 0) Then
             Return 0
         EndIf
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
         If (jexc <> 0) Then
             Return 0
         EndIf

@@ -71,7 +71,7 @@ Function RegistrationConfiguration__m_write_0%(this%)
     Return 0
 End Function
 Function RegistrationConfiguration__m_toString_0%(this%)
-    Return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_5dcec1eb46ab1f2e)), jr_strOf(jm_getRegistrationCode_0(this))))
+    Return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_5dcec1eb46ab1f2e)), jm_getRegistrationCode_0(this)))
     Return 0
     Return 0
 End Function

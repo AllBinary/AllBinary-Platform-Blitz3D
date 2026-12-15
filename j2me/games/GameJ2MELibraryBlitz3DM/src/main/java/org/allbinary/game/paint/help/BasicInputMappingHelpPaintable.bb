@@ -47,9 +47,9 @@ Function BasicInputMappingHelpPaintable__new_2%(p_gameInputMappingArray%, p_basi
     Return this
     Return 0
 End Function
-Function BasicInputMappingHelpPaintable__m_update_2__pOO%(this%, p_selectedGameKey%, p_selectedInput%)
+Function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input%(this%, p_selectedGameKey%, p_selectedInput%)
     Local l_selectedGameKey%, l_selectedInput%, l_gameKeyMapping%, l_EQUAL%, l_stringMaker%
-    Local l_size%, l_keyInfo%, l_gameInputMapping%, l_gameKey%, l_list%, l_index%, jfirst_N69665%
+    Local l_size%, l_keyInfo%, l_gameInputMapping%, l_gameKey%, l_list%, l_index%, jfirst_N67709%
     l_selectedGameKey = p_selectedGameKey
     l_selectedInput = p_selectedInput
     l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
@@ -70,12 +70,12 @@ Function BasicInputMappingHelpPaintable__m_update_2__pOO%(this%, p_selectedGameK
     l_gameKey = 0
     l_list = 0
     l_index = 0
-    jfirst_N69665 = 1
+    jfirst_N67709 = 1
     Repeat
-        If (Not jfirst_N69665) Then
+        If (Not jfirst_N67709) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N69665 = 0
+        jfirst_N67709 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf
@@ -95,7 +95,7 @@ Function BasicInputMappingHelpPaintable__m_update_2__pOO%(this%, p_selectedGameK
         If (jexc <> 0) Then
             Exit
         EndIf
-        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))))
+        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))))
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -103,15 +103,15 @@ Function BasicInputMappingHelpPaintable__m_update_2__pOO%(this%, p_selectedGameK
     If (jexc <> 0) Then
         Return 0
     EndIf
-    HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
     If (jexc <> 0) Then
         Return 0
     EndIf
     Return 0
     Return 0
 End Function
-Function BasicInputMappingHelpPaintable__m_get_1__pO%(this%, p_keyList%)
-    Local l_keyList%, l_commonSeps%, l_stringBuffer%, l_AND%, l_key%, l_size%, l_index%, jfirst_N70340%
+Function BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList%(this%, p_keyList%)
+    Local l_keyList%, l_commonSeps%, l_stringBuffer%, l_AND%, l_key%, l_size%, l_index%, jfirst_N68384%
     l_keyList = p_keyList
     l_commonSeps = CommonSeps__s_getInstance_0()
     If (jexc <> 0) Then
@@ -128,12 +128,12 @@ Function BasicInputMappingHelpPaintable__m_get_1__pO%(this%, p_keyList%)
         Return 0
     EndIf
     l_index = 0
-    jfirst_N70340 = 1
+    jfirst_N68384 = 1
     Repeat
-        If (Not jfirst_N70340) Then
+        If (Not jfirst_N68384) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N70340 = 0
+        jfirst_N68384 = 0
         If (Not (l_index < l_size)) Then
             Exit
         EndIf

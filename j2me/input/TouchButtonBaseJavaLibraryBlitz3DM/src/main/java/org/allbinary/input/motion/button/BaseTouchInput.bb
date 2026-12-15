@@ -49,7 +49,7 @@ Function BaseTouchInput__m_getList_0%(this%)
     Return 0
 End Function
 Function BaseTouchInput__m_toString_0%(this%)
-    Return jr_classNameOf(this)
+    Return jm_getName_0(jr_classOfObject(this))
     Return 0
     Return 0
 End Function

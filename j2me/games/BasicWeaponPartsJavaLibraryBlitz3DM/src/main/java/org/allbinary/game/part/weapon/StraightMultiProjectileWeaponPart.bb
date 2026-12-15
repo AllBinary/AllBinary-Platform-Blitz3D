@@ -59,10 +59,10 @@ Function StraightMultiProjectileWeaponPart__new_7%(p_animationInterface%, p_sour
     Return this
     Return 0
 End Function
-Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO%(this%, p_allbinaryLayerManager%, p_angle%, p_otherAngle%, p_weaponProperties%, p_scoreableInterface%)
+Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface%(this%, p_allbinaryLayerManager%, p_angle%, p_otherAngle%, p_weaponProperties%, p_scoreableInterface%)
     Local l_allbinaryLayerManager%, l_angle%, l_otherAngle%, l_weaponProperties%, l_scoreableInterface%
     Local l_sourceLayerInterface%, l_reducedWidth%, l_halfWidth%, l_x%, l_y%, l_sine%, l_beamX%
-    Local l_cosine%, l_beamY%, l_weaponLayer%, l_increment%, l_next%, l_index%, jfirst_N74369%
+    Local l_cosine%, l_beamY%, l_weaponLayer%, l_increment%, l_next%, l_index%, jfirst_N68965%
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -93,12 +93,12 @@ Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO%(this%, p_a
     l_increment = jidiv(l_reducedWidth, ((StraightMultiProjectileWeaponPart__uget_total(this) - 1)))
     l_next = (0 - l_halfWidth)
     l_index = 0
-    jfirst_N74369 = 1
+    jfirst_N68965 = 1
     Repeat
-        If (Not jfirst_N74369) Then
+        If (Not jfirst_N68965) Then
             l_index = (l_index + 1)
         EndIf
-        jfirst_N74369 = 0
+        jfirst_N68965 = 0
         If (Not (l_index < StraightMultiProjectileWeaponPart__uget_total(this))) Then
             Exit
         EndIf
@@ -116,7 +116,7 @@ Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO%(this%, p_a
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+        jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
         If (jexc <> 0) Then
             Exit
         EndIf

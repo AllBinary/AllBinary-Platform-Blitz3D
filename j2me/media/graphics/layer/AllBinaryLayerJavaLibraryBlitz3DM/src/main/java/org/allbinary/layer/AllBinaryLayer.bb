@@ -60,7 +60,7 @@ Function AllBinaryLayer__init_3%(this%, p_name%, p_rectangle%, p_viewPosition%)
     EndIf
     AllBinaryLayer__initFields(this)
     l_localName = 0
-    l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
+    l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -69,7 +69,7 @@ Function AllBinaryLayer__init_3%(this%, p_name%, p_rectangle%, p_viewPosition%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_setPosition_3__hIII(this, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point))
+    jm_setPosition_3__hUUU(this, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -164,7 +164,7 @@ Function AllBinaryLayer__m_isVisible_0%(this%)
     Return 0
     Return 0
 End Function
-Function AllBinaryLayer__m_paint_1__pO%(this%, p_graphics%)
+Function AllBinaryLayer__m_paint_1__pO__xGraphics%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
     Layer__m_paint_1__hO__xGraphics(this, l_graphics)
@@ -174,13 +174,13 @@ Function AllBinaryLayer__m_paint_1__pO%(this%, p_graphics%)
     Return 0
     Return 0
 End Function
-Function AllBinaryLayer__m_onChangeEvent_1__pO%(this%, p_layerManagerEvent%)
+Function AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent%(this%, p_layerManagerEvent%)
     Local l_layerManagerEvent%
     l_layerManagerEvent = p_layerManagerEvent
     Return 0
     Return 0
 End Function
-Function AllBinaryLayer__m_paintThreed_1__pO%(this%, p_graphics%)
+Function AllBinaryLayer__m_paintThreed_1__pO__xGraphics%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
     Return 0
@@ -240,7 +240,7 @@ Function AllBinaryLayer__m_getViewPosition_0%(this%)
     Return 0
     Return 0
 End Function
-Function AllBinaryLayer__m_setViewPosition_1__pO%(this%, p_viewPosition%)
+Function AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase%(this%, p_viewPosition%)
     Local l_viewPosition%
     l_viewPosition = p_viewPosition
     AllBinaryLayer__uset_viewPosition(this, l_viewPosition)
@@ -287,7 +287,7 @@ Function AllBinaryLayer__m_getMultiPlayerType_0%(this%)
     Return 0
     Return 0
 End Function
-Function AllBinaryLayer__m_toStringAppend_1__pO%(this%, p_stringBuffer%)
+Function AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker%(this%, p_stringBuffer%)
     Local l_stringBuffer%, l_commonSeps%, l_positionStrings%, l_commonLabels%
     l_stringBuffer = p_stringBuffer
     l_commonSeps = CommonSeps__s_getInstance_0()
@@ -310,7 +310,7 @@ Function AllBinaryLayer__m_toStringAppend_1__pO%(this%, p_stringBuffer%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()))
+    jm_append_1__hS(l_stringBuffer, AllBinaryLayer__sget_TYPE())
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -322,7 +322,7 @@ Function AllBinaryLayer__m_toStringAppend_1__pO%(this%, p_stringBuffer%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings))
+    jm_append_1__hU(l_stringBuffer, jgetf_X_LABEL(l_positionStrings))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -334,7 +334,7 @@ Function AllBinaryLayer__m_toStringAppend_1__pO%(this%, p_stringBuffer%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings))
+    jm_append_1__hU(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings))
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -346,7 +346,7 @@ Function AllBinaryLayer__m_toStringAppend_1__pO%(this%, p_stringBuffer%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings))
+    jm_append_1__hU(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings))
     If (jexc <> 0) Then
         Return 0
     EndIf
