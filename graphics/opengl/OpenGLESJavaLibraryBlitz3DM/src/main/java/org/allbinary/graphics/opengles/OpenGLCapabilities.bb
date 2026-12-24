@@ -159,10 +159,11 @@ Function OpenGLCapabilities__m_requireInitialization_0%(this%)
     Return 0
     Return 0
 End Function
-Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
+Function OpenGLCapabilities__m_initCapabilities_1__pO__xGL10%(this%, p_gl%)
     Local l_gl%, l_METHOD_NAME%, l_features%, l_openGLFeatureFactory%, l_openGLImageSpecificFactory%
-    Local l_stringBuffer%, l_GL_SHADING_LANGUAGE_VERSION%, jt_0%, l_startIndex%, jt_1%, l_e%
-    Local l_commonStrings%, jt_2%, l_stringUtil%, l_maxTextureSizeArray%, jt_3%
+    Local l_stringBuffer%, l_GL_SHADING_LANGUAGE_VERSION%, jt_0%, jt_1%, jt_2%, l_fixedES%, jt_3%
+    Local jt_4%, jt_5%, l_startIndex%, jt_6%, l_e%, l_commonStrings%, jt_7%, l_stringUtil%, l_maxTextureSizeArray%
+    Local jt_8%
     l_gl = p_gl
     l_METHOD_NAME = jr_str(jls_7dfba30ff7a805c1)
     Repeat
@@ -187,7 +188,29 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
             Exit
         EndIf
         l_GL_SHADING_LANGUAGE_VERSION = 35724
-        OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION))
+        jt_2 = (OpenGLCapabilities__uget_glVersionString(this) <> 0)
+        If jt_2 Then
+            jt_0 = (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_e46cdbc6a13ba540)) <> 0)
+            If Not jt_0 Then
+                jt_0 = (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_fd52ca6cf759c88c)) <> 0)
+            EndIf
+            jt_1 = jt_0
+            If Not jt_1 Then
+                jt_1 = (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_513eab06add22c9e)) <> 0)
+            EndIf
+            jt_2 = (jt_1)
+        EndIf
+        l_fixedES = jt_2
+        If (jexc <> 0) Then
+            Exit
+        EndIf
+        jt_4 = this
+        If (l_fixedES <> 0) Then
+            jt_3 = 0
+        Else
+            jt_3 = jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION)
+        EndIf
+        OpenGLCapabilities__uset_glShaderVersionString(jt_4, jt_3)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -195,11 +218,11 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
             OpenGLCapabilities__uset_glShaderVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
         EndIf
         Repeat
-            jt_0 = (OpenGLCapabilities__uget_glShaderVersionString(this) <> 0)
-            If jt_0 Then
-                jt_0 = (String__m_indexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 46) >= 0)
+            jt_5 = (OpenGLCapabilities__uget_glShaderVersionString(this) <> 0)
+            If jt_5 Then
+                jt_5 = (String__m_indexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 46) >= 0)
             EndIf
-            If jt_0 Then
+            If jt_5 Then
                 l_startIndex = String__m_lastIndexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 32)
                 If (jexc <> 0) Then
                     Exit
@@ -217,11 +240,11 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
             EndIf
             Exit
         Forever
-        jt_1 = (jexc <> 0)
-        If jt_1 Then
-            jt_1 = (jr_catch(jcid_Exception))
+        jt_6 = (jexc <> 0)
+        If jt_6 Then
+            jt_6 = (jr_catch(jcid_Exception))
         EndIf
-        If jt_1 Then
+        If jt_6 Then
             l_e = jexc
             jexc = 0
             l_commonStrings = CommonStrings__s_getInstance_0()
@@ -276,6 +299,14 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
             OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_0(this))
         ElseIf (jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_40d0fdf6805052b3)) >= 0) Then
             OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this))
+        ElseIf (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_77be9435cb4daf36)) <> 0) Then
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_2_0(this))
+        ElseIf (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_fb30af6ba7e58ded)) <> 0) Then
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_0(this))
+        ElseIf (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_5f4251cae7b9a1ac)) <> 0) Then
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_1(this))
+        ElseIf (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_1db36e4e58e91821)) <> 0) Then
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_2(this))
         Else
             OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
         EndIf
@@ -295,11 +326,11 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
             If (jexc <> 0) Then
                 Exit
             EndIf
-            jt_2 = (OpenGLCapabilities__uget_glInstanceVersion(this) = OpenGLCapabilities__uget_VERSION_1_1(this))
-            If Not jt_2 Then
-                jt_2 = (jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)) <> 0)
+            jt_7 = (OpenGLCapabilities__uget_glInstanceVersion(this) = OpenGLCapabilities__uget_VERSION_1_1(this))
+            If Not jt_7 Then
+                jt_7 = (jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)) <> 0)
             EndIf
-            If (jt_2) Then
+            If (jt_7) Then
                 If (AndroidUtil__s_isAndroid_0() <> 0) Then
                     PreLogUtil__s_put_3__hSOS(jr_str(jls_b96bbf2cede611d4), this, l_METHOD_NAME)
                     If (jexc <> 0) Then
@@ -367,7 +398,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
         If (jexc <> 0) Then
             Exit
         EndIf
-        jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
+        jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
         If (jexc <> 0) Then
             Exit
         EndIf
@@ -378,11 +409,11 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
         OpenGLCapabilities__uset_initialized(this, 1)
         Exit
     Forever
-    jt_3 = (jexc <> 0)
-    If jt_3 Then
-        jt_3 = (jr_catch(jcid_Exception))
+    jt_8 = (jexc <> 0)
+    If jt_8 Then
+        jt_8 = (jr_catch(jcid_Exception))
     EndIf
-    If jt_3 Then
+    If jt_8 Then
         l_e = jexc
         jexc = 0
         l_commonStrings = CommonStrings__s_getInstance_0()
@@ -400,7 +431,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO%(this%, p_gl%)
     Return 0
     Return 0
 End Function
-Function OpenGLCapabilities__m_isExtension_1__pO%(this%, p_gameFeature%)
+Function OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature%(this%, p_gameFeature%)
     Local l_gameFeature%, l_index%
     l_gameFeature = p_gameFeature
     l_index = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature))
@@ -507,7 +538,7 @@ Function OpenGLCapabilities__m_isTextureSizeValid_1__pI%(this%, p_widthAndHeight
     Return 0
 End Function
 Function OpenGLCapabilities__m_toString_0%(this%)
-    Local l_commonSeps%, l_stringBuffer%, l_tokenizer%, l_list%, l_size%, l_index%, jfirst_N80327%
+    Local l_commonSeps%, l_stringBuffer%, l_tokenizer%, l_list%, l_size%, l_index%, jfirst_N77966%
     Local jt_0%, l_e%, l_commonStrings%
     l_commonSeps = CommonSeps__s_getInstance_0()
     If (jexc <> 0) Then
@@ -607,12 +638,12 @@ Function OpenGLCapabilities__m_toString_0%(this%)
             Exit
         EndIf
         l_index = 0
-        jfirst_N80327 = 1
+        jfirst_N77966 = 1
         Repeat
-            If (Not jfirst_N80327) Then
+            If (Not jfirst_N77966) Then
                 l_index = (l_index + 1)
             EndIf
-            jfirst_N80327 = 0
+            jfirst_N77966 = 0
             If (Not (l_index < l_size)) Then
                 Exit
             EndIf
@@ -653,20 +684,24 @@ Function OpenGLCapabilities__m_toString_0%(this%)
     Return 0
     Return 0
 End Function
+; jstr jls_1db36e4e58e91821 "OpenGL ES 3.2"
 ; jstr jls_3eac68ac7312d1c4 "VBO implementation was detected, but disabled for now"
 ; jstr jls_40d0fdf6805052b3 " 1.1"
 ; jstr jls_4117059db66402b2 " was not available"
 ; jstr jls_488df53765636748 "pixelflinger"
 ; jstr jls_4ace502d8f52d8dd "GL_EXT_gpu_shader4"
 ; jstr jls_4afadba848dd3fda "Probably for "
+; jstr jls_513eab06add22c9e "OpenGL ES 1."
 ; jstr jls_55c82b601deae028 "3.0"
 ; jstr jls_5806b2f68e8bfeb4 "Probably Not for "
 ; jstr jls_5a3a3b2e0b77fb69 "GL_ARB_shading_language_100"
 ; jstr jls_5b068a95442c7d55 "3.1"
+; jstr jls_5f4251cae7b9a1ac "OpenGL ES 3.1"
 ; jstr jls_6c35e0f75bc02b90 " Is Accelerated: "
 ; jstr jls_7239569d64c8522b " GL_SHADING_LANGUAGE_VERSION: "
 ; jstr jls_7478a5f7e9d71dd7 "VBO:?"
 ; jstr jls_777d45bbbcdf50d4 "1.1"
+; jstr jls_77be9435cb4daf36 "OpenGL ES 2.0"
 ; jstr jls_7d010443693eec25 "||"
 ; jstr jls_7dfba30ff7a805c1 "initGLCapabilities"
 ; jstr jls_82f5ff3fde141d54 " VBO Support: "
@@ -682,6 +717,9 @@ End Function
 ; jstr jls_d58a4cfaebf57f80 "OpenGL is on but "
 ; jstr jls_d6104af2d6a23fc7 " is not on"
 ; jstr jls_de23ce8e646892d3 "GL_VERSION: "
+; jstr jls_e46cdbc6a13ba540 "OpenGL ES-CM 1."
 ; jstr jls_e4c2e8edac362aca "1.0"
+; jstr jls_fb30af6ba7e58ded "OpenGL ES 3.0"
 ; jstr jls_fd1f8ca572bba2d9 " Max Texture Size: "
+; jstr jls_fd52ca6cf759c88c "OpenGL ES-CL 1."
 

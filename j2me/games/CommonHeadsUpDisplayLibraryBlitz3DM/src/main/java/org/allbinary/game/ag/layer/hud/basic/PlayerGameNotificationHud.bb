@@ -108,7 +108,7 @@ Function PlayerGameNotificationHud__new_4%(p_location%, p_direction%, p_bufferZo
     Return this
     Return 0
 End Function
-Function PlayerGameNotificationHud__m_updateMeasurement_1__pO%(this%, p_graphics%)
+Function PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics%(this%, p_graphics%)
     Local l_graphics%, l_font%, jt_0%, l_e%, l_logUtil%, l_commonStrings%
     l_graphics = p_graphics
     Repeat
@@ -180,7 +180,7 @@ Function PlayerGameNotificationHud__m_getPoint_2__pII%(this%, p_x%, p_y%)
     Return 0
     Return 0
 End Function
-Function PlayerGameNotificationHud__m_add_4__pSOOO%(this%, p_string%, p_seconds%, p_basicColor%, p_permanent%)
+Function PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean%(this%, p_string%, p_seconds%, p_basicColor%, p_permanent%)
     Local l_string%, l_seconds%, l_basicColor%, l_permanent%
     l_string = p_string
     l_seconds = p_seconds
@@ -246,6 +246,7 @@ Function PlayerGameNotificationHud__m_setAndRemove_0%(this%)
         Return 0
     EndIf
     PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this))
+    PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this))
     Return 0
     Return 0
 End Function
@@ -293,6 +294,7 @@ Function PlayerGameNotificationHud__m_setNextUnremoveable_0%(this%)
         Return 0
     EndIf
     PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this))
+    PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this))
     Return 0
     Return 0
 End Function
@@ -345,7 +347,7 @@ Function PlayerGameNotificationHud__m_clear_0%(this%)
     Return 0
     Return 0
 End Function
-Function PlayerGameNotificationHud__m_paint_1__pO%(this%, p_graphics%)
+Function PlayerGameNotificationHud__m_paint_1__pO__xGraphics%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
     jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)

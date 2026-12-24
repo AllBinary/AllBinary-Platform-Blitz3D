@@ -2,12 +2,25 @@
 ; jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 ; jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 Global CommandCurrentSelectionForm__sinit% = 0
+Global CommandCurrentSelectionForm__sv_BUTTON_GAP% = 0
+Function CommandCurrentSelectionForm__sget_BUTTON_GAP%()
+    CommandCurrentSelectionForm__clinit()
+    Return CommandCurrentSelectionForm__sv_BUTTON_GAP
+    Return 0
+End Function
+Function CommandCurrentSelectionForm__sset_BUTTON_GAP%(v%)
+    CommandCurrentSelectionForm__clinit()
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = v
+    Return v
+    Return 0
+End Function
 Function CommandCurrentSelectionForm__clinit%()
     If (CommandCurrentSelectionForm__sinit <> 0) Then
         Return 0
     EndIf
     CommandCurrentSelectionForm__sinit = 1
     ScrollCurrentSelectionForm__clinit()
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = 3
     Return 0
     Return 0
 End Function
@@ -20,6 +33,37 @@ Function CommandCurrentSelectionForm__initFields%(this%)
     If (jexc <> 0) Then
         Return 0
     EndIf
+    Return 0
+    Return 0
+End Function
+Function CommandCurrentSelectionForm__m_centeredLeft_1__pI%(this%, p_width%)
+    Local l_width%
+    l_width = p_width
+    Return jidiv(((jm_getMaxX_0(CommandCurrentSelectionForm__uget_rectangle(this)) - l_width)), 2)
+    Return 0
+    Return 0
+End Function
+Function CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int%(this%, p_index%, p_item%, p_dx%, p_dy%)
+    Local l_index%, l_item%, l_dx%, l_dy%, l_buttonWidth%
+    l_index = p_index
+    l_item = p_item
+    l_dx = p_dx
+    l_dy = p_dy
+    l_buttonWidth = ((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)) - CommandCurrentSelectionForm__sget_BUTTON_GAP())
+    If (jexc <> 0) Then
+        Return 0
+    EndIf
+    Return (((jm_centeredLeft_1__hI(this, l_buttonWidth) - l_dx) + CommandCurrentSelectionForm__uget_halfBorder(this)) + CommandCurrentSelectionForm__sget_BUTTON_GAP())
+    Return 0
+    Return 0
+End Function
+Function CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int%(this%, p_index%, p_item%, p_dx%, p_dy%)
+    Local l_index%, l_item%, l_dx%, l_dy%
+    l_index = p_index
+    l_item = p_item
+    l_dx = p_dx
+    l_dy = p_dy
+    Return jm_centeredLeft_1__hU(this, (jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)))
     Return 0
     Return 0
 End Function
@@ -40,7 +84,7 @@ Function CommandCurrentSelectionForm__init_6%(this%, p_title%, p_items%, p_borde
     If (jexc <> 0) Then
         Return 0
     EndIf
-    jm_addAll_1__hA(this, l_items)
+    jm_addAll_1__hA__xABCustomItemA(this, l_items)
     If (jexc <> 0) Then
         Return 0
     EndIf
@@ -58,7 +102,7 @@ Function CommandCurrentSelectionForm__new_6%(p_title%, p_items%, p_border%, p_mo
     Return this
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_updateMeasurement_1__pO%(this%, p_graphics%)
+Function CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
     jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this))
@@ -73,15 +117,15 @@ Function CommandCurrentSelectionForm__m_updateMeasurement_1__pO%(this%, p_graphi
     Return 0
 End Function
 Function CommandCurrentSelectionForm__m_initAnimations_0%(this%)
-    Local l_nullAnimation%, l_index%, jfirst_N75437%, jfirst_N75551%
+    Local l_nullAnimation%, l_index%, jfirst_N78812%, jfirst_N78926%
     l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
     If (jexc <> 0) Then
         Return 0
     EndIf
     l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-    jfirst_N75437 = 1
+    jfirst_N78812 = 1
     Repeat
-        jfirst_N75437 = 0
+        jfirst_N78812 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -95,9 +139,9 @@ Function CommandCurrentSelectionForm__m_initAnimations_0%(this%)
         Return 0
     EndIf
     l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-    jfirst_N75551 = 1
+    jfirst_N78926 = 1
     Repeat
-        jfirst_N75551 = 0
+        jfirst_N78926 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -113,13 +157,13 @@ Function CommandCurrentSelectionForm__m_initAnimations_0%(this%)
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_addAll_1__pA%(this%, p_items%)
-    Local l_items%, l_index%, jfirst_N75690%
+Function CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA%(this%, p_items%)
+    Local l_items%, l_index%, jfirst_N79065%
     l_items = p_items
     l_index = jr_alen(l_items)
-    jfirst_N75690 = 1
+    jfirst_N79065 = 1
     Repeat
-        jfirst_N75690 = 0
+        jfirst_N79065 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -135,7 +179,7 @@ Function CommandCurrentSelectionForm__m_addAll_1__pA%(this%, p_items%)
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_addAt_2__pIO%(this%, p_index%, p_item%)
+Function CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem%(this%, p_index%, p_item%)
     Local l_index%, l_item%, l_basicColorFactory%, l_buttonColor%, l_selectedButtonColor%, l_width%
     Local l_height%, l_adjustedBorder%, l_offset%, l_rectWidth%, l_rectHeight%, jt_0%, jt_1%
     l_index = p_index
@@ -154,7 +198,7 @@ Function CommandCurrentSelectionForm__m_addAt_2__pIO%(this%, p_index%, p_item%)
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_adjustedBorder = 3
+    l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP()
     l_offset = (0 - ((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))
     l_rectWidth = ((l_width + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
     l_rectHeight = ((l_height + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
@@ -192,14 +236,14 @@ Function CommandCurrentSelectionForm__m_addAt_2__pIO%(this%, p_index%, p_item%)
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_updateAll_2__pOA%(this%, p_graphics%, p_items%)
-    Local l_graphics%, l_items%, l_index%, jfirst_N76875%
+Function CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA%(this%, p_graphics%, p_items%)
+    Local l_graphics%, l_items%, l_index%, jfirst_N80262%
     l_graphics = p_graphics
     l_items = p_items
     l_index = jr_alen(l_items)
-    jfirst_N76875 = 1
+    jfirst_N80262 = 1
     Repeat
-        jfirst_N76875 = 0
+        jfirst_N80262 = 0
         l_index = l_index - 1
         If (Not (l_index >= 0)) Then
             Exit
@@ -219,7 +263,7 @@ Function CommandCurrentSelectionForm__m_updateAll_2__pOA%(this%, p_graphics%, p_
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_updateAt_2__pIO%(this%, p_index%, p_item%)
+Function CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem%(this%, p_index%, p_item%)
     Local l_index%, l_item%, l_basicColorFactory%, l_buttonColor%, l_selectedButtonColor%, l_width%
     Local l_height%, l_adjustedBorder%, l_offset%, l_rectWidth%, l_rectHeight%, jt_0%, l_rectangleAdjustedAnimation%
     Local jt_1%
@@ -239,7 +283,7 @@ Function CommandCurrentSelectionForm__m_updateAt_2__pIO%(this%, p_index%, p_item
     If (jexc <> 0) Then
         Return 0
     EndIf
-    l_adjustedBorder = 3
+    l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP()
     l_offset = (0 - ((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))
     l_rectWidth = ((l_width + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
     l_rectHeight = ((l_height + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
@@ -371,7 +415,7 @@ Function CommandCurrentSelectionForm__m_getSelectedCommand_0%(this%)
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_append_1__pO%(this%, p_item%)
+Function CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem%(this%, p_item%)
     Local l_item%, l_result%
     l_item = p_item
     l_result = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item)
@@ -408,7 +452,7 @@ Function CommandCurrentSelectionForm__m_deleteAll_0%(this%)
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_insert_2__pIO%(this%, p_itemNum%, p_item%)
+Function CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem%(this%, p_itemNum%, p_item%)
     Local l_itemNum%, l_item%
     l_itemNum = p_itemNum
     l_item = p_item
@@ -419,7 +463,7 @@ Function CommandCurrentSelectionForm__m_insert_2__pIO%(this%, p_itemNum%, p_item
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_set_2__pIO%(this%, p_itemNum%, p_item%)
+Function CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem%(this%, p_itemNum%, p_item%)
     Local l_itemNum%, l_item%
     l_itemNum = p_itemNum
     l_item = p_item
@@ -430,7 +474,7 @@ Function CommandCurrentSelectionForm__m_set_2__pIO%(this%, p_itemNum%, p_item%)
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_paint_1__pO%(this%, p_graphics%)
+Function CommandCurrentSelectionForm__m_paint_1__pO__xGraphics%(this%, p_graphics%)
     Local l_graphics%
     l_graphics = p_graphics
     jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
@@ -444,7 +488,7 @@ Function CommandCurrentSelectionForm__m_paint_1__pO%(this%, p_graphics%)
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_paintItem_5__pOIOII%(this%, p_graphics%, p_index%, p_item%, p_x%, p_y%)
+Function CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int%(this%, p_graphics%, p_index%, p_item%, p_x%, p_y%)
     Local l_graphics%, l_index%, l_item%, l_x%, l_y%
     l_graphics = p_graphics
     l_index = p_index
@@ -459,7 +503,7 @@ Function CommandCurrentSelectionForm__m_paintItem_5__pOIOII%(this%, p_graphics%,
     Return 0
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII%(this%, p_graphics%, p_index%, p_item%, p_x%, p_y%)
+Function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int%(this%, p_graphics%, p_index%, p_item%, p_x%, p_y%)
     Local l_graphics%, l_index%, l_item%, l_x%, l_y%
     l_graphics = p_graphics
     l_index = p_index

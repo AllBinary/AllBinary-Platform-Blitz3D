@@ -92,7 +92,7 @@ Function AllBinaryMidlet__new_0%()
     Return this
     Return 0
 End Function
-Function AllBinaryMidlet__m_setDisplay_1__pO%(this%, p_newDisplay%)
+Function AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable%(this%, p_newDisplay%)
     Local l_newDisplay%, l_title%, l_display%
     l_newDisplay = p_newDisplay
     l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
@@ -103,6 +103,12 @@ Function AllBinaryMidlet__m_setDisplay_1__pO%(this%, p_newDisplay%)
         l_title = jm_getTitle_0(l_newDisplay)
         If (jexc <> 0) Then
             Return 0
+        EndIf
+        If (l_title = 0) Then
+            l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+            If (jexc <> 0) Then
+                Return 0
+            EndIf
         EndIf
         jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this))
         If (jexc <> 0) Then
@@ -202,7 +208,7 @@ Function AllBinaryMidlet__m_destroyApp_1__pZ%(this%, p_unconditional%)
     Return 0
     Return 0
 End Function
-Function AllBinaryMidlet__m_setStartStateHashtable_1__pO%(this%, p_hashtable%)
+Function AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable%(this%, p_hashtable%)
     Local l_hashtable%
     l_hashtable = p_hashtable
     jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str(jls_9b021bdb92734e2e))
@@ -231,7 +237,7 @@ Function AllBinaryMidlet__m_getCurrentStateHashtable_0%(this%)
     Return 0
     Return 0
 End Function
-Function AllBinaryMidlet__m_commandAction_2__pOO%(this%, p_command%, p_displayable%)
+Function AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable%(this%, p_command%, p_displayable%)
     Local l_command%, l_displayable%
     l_command = p_command
     l_displayable = p_displayable

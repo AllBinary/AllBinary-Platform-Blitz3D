@@ -25,7 +25,7 @@ Function FullScreenPaintableFactory__clinit%()
     Return 0
 End Function
 Function FullScreenPaintableFactory__initFields%(this%)
-    FullScreenPaintableFactory__uset_paintable(this, NullPaintable__s_getInstance_0())
+    FullScreenPaintableFactory__uset_paintable(this, FullScreenPaintable__s_getInstance_0())
     If (jexc <> 0) Then
         Return 0
     EndIf
